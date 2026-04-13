@@ -2,7 +2,7 @@ const { Telegraf, Scenes, session } = require('telegraf');
 const { addCarScene } = require('./scenes/addCarScene');
 const { addMotoScene } = require('./scenes/addMotoScene');
 const { myFilterScene } = require('./scenes/myFilterScene');
-const { menu } = require('./controllers/command');
+const commands = require('./controllers/command');
 const { menuButton } = require('./utils/buttons');
 const { getUserData } = require('./DB/getUserData');
 const User = require('./DB/userSchema');
@@ -54,7 +54,9 @@ const setupBot = () => {
         }
     });
 
-    bot.command('menu', menu);
+    Object.keys(commands).forEach(cmd => {
+        bot.command(cmd, commands[cmd]);
+    });
 
     bot.action('addCar', async (ctx) => {
         try {
