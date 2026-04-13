@@ -12,7 +12,7 @@ const bot = new Telegraf(process.env.TOKEN);
 const stage = new Scenes.Stage([addCarScene, addMotoScene, myFilterScene]);
 
 const setupBot = () => {
-    bot.use(session({ ttl: 7 * 60})); 
+    bot.use(session()); 
     bot.use(stage.middleware());
 
     bot.start(async (ctx) => {
@@ -43,7 +43,8 @@ const setupBot = () => {
             console.error('Ошибка при разблокировке:', e);
         }
     });
-    bot.hears('/menu', menu);
+    
+    bot.command('/menu', menu);
 
     bot.action('addCar', async (ctx) => {
         try {

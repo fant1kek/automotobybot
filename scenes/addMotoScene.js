@@ -2,6 +2,7 @@ const { Scenes, Markup } = require('telegraf');
 const { cancelButton, motoModelButton, menuButton, skipButton } = require('../utils/buttons');
 const { getMotoBrandId } = require('../services/getMotoBrandId');
 const { setUserData } = require('../DB/setUserData');
+const { menu } = require('../controllers/command');
 
 const addMotoScene = new Scenes.WizardScene('addMotoScene',
     async (ctx) => {
@@ -263,6 +264,11 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
         }
     }
 );
+
+addMotoScene.command('menu', async (ctx) => {
+    await menu();
+    await ctx.scene.leave();
+})
 
 module.exports = { 
     addMotoScene 

@@ -2,6 +2,7 @@ const { Scenes, Markup } = require('telegraf');
 const { cancelButton, carModelButton, menuButton, skipButton, generationButton } = require('../utils/buttons');
 const { getCarBrandId } = require('../services/getCarBrandId');
 const { setUserData } = require('../DB/setUserData');
+const { menu } = require('../controllers/command');
 
 const addCarScene = new Scenes.WizardScene('addCarScene',
     async (ctx) => {
@@ -358,6 +359,11 @@ const addCarScene = new Scenes.WizardScene('addCarScene',
         }
     }
 );
+
+addCarScene.command('menu', async (ctx) => {
+    await menu();
+    await ctx.scene.leave();
+})
 
 module.exports = { 
     addCarScene 

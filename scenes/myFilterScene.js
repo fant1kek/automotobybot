@@ -1,6 +1,7 @@
 const { Scenes, Markup } = require('telegraf');
 const { getUserDataButton, menuButton, backButton, deleteButton } = require('../utils/buttons');
 const { deleteUserData } = require('../DB/deleteUserData');
+const { menu } = require('../controllers/command');
 
 const myFilterScene = new Scenes.WizardScene('myFilterScene',
     async (ctx) => {
@@ -159,6 +160,11 @@ const myFilterScene = new Scenes.WizardScene('myFilterScene',
         }
     }
 );
+
+myFilterScene.command('menu', async (ctx) => {
+    await menu();
+    await ctx.scene.leave();
+})
 
 module.exports = { 
     myFilterScene 
