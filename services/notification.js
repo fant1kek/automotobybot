@@ -8,7 +8,8 @@ async function notification(newItem) {
     let errorCount = 0;
 
     try {
-        const itemType = newItem.advertType || 'car';
+        console.log(newItem.type)
+        const itemType = newItem.type || 'car';
         const brandId = Number(newItem.brandId) || 0;
         const modelId = Number(newItem.modelId) || 0;
         const price = Number(newItem.price) || 0;
