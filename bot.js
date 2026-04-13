@@ -18,7 +18,18 @@ const setupBot = () => {
     bot.start(async (ctx) => {
         try {
             const userId = ctx.from.id;
-            
+            const user = await getUserData(userId);
+            if (user.isBanned) {
+                return await ctx.telegram.editMessageText(
+                    ctx.chat.id, 
+                    ctx.callbackQuery.message.message_id, 
+                    null,
+                    `Вы были заблокированы.\nПричина: ${user.reasonBan}`, { 
+                        parse_mode: 'HTML', 
+                        ...menuButton 
+                    }
+                )
+            }
             await User.findOneAndUpdate(
                 { userId: userId }, 
                 { isBlocked: false }, 
@@ -34,7 +45,6 @@ const setupBot = () => {
                 `3️⃣ Присылаю уведомление сразу, как только техника появляется в продаже.\n\n` +
                 `💡 <i>Хочешь отслеживать что-то еще? Просто напиши команду</i> /menu.\n\n` +
                 `Жми на кнопку ниже, чтобы начать!`;
-
             ctx.reply(welcomeText, {
                 parse_mode: 'HTML',
                 ...menuButton
@@ -48,11 +58,29 @@ const setupBot = () => {
 
     bot.action('addCar', async (ctx) => {
         try {
-            const user = await getUserData(String(ctx.from.id));
+            const user = await getUserData(ctx.from.id);
             await ctx.answerCbQuery();
-
-            if (user  && user.length >= 5) {
-                await ctx.reply('⚠️ <b>Достигнут лимит!</b>\nМаксимум можно добавить 5 объявлений.\n\nУдалить лишние: <b>Мои фильтры</b> ⚙️', { parse_mode: 'HTML', ...menuButton });
+            if (user.isBanned) {
+                return await ctx.telegram.editMessageText(
+                    ctx.chat.id, 
+                    ctx.callbackQuery.message.message_id, 
+                    null,
+                    `Вы были заблокированы.\nПричина: ${user.reasonBan}`, { 
+                        parse_mode: 'HTML', 
+                        ...menuButton 
+                    }
+                )
+            }
+            if (user  && (user.subscriptions).length >= 5) {
+                await ctx.telegram.editMessageText(
+                    ctx.chat.id, 
+                    ctx.callbackQuery.message.message_id, 
+                    null,
+                    '⚠️ <b>Достигнут лимит!</b>\nМаксимум можно добавить 5 объявлений.\n\nУдалить лишние: <b>Мои фильтры</b> ⚙️', { 
+                        parse_mode: 'HTML', 
+                        ...menuButton 
+                    }
+                )
             } else {
                 return await ctx.scene.enter('addCarScene', { lastMessageId: ctx.callbackQuery.message.message_id });
             }
@@ -63,11 +91,29 @@ const setupBot = () => {
 
     bot.action('addMoto', async (ctx) => {
         try {
-            const user = await getUserData(String(ctx.from.id)); 
+            const user = await getUserData(ctx.from.id); 
             await ctx.answerCbQuery();
-
-            if (user && user.length >= 5) {
-                await ctx.reply('⚠️ <b>Достигнут лимит!</b>\nМаксимум можно добавить 5 объявлений.\n\nУдалить лишние: <b>Мои фильтры</b> ⚙️', { parse_mode: 'HTML', ...menuButton });
+            if (user.isBanned) {
+                return await ctx.telegram.editMessageText(
+                    ctx.chat.id, 
+                    ctx.callbackQuery.message.message_id, 
+                    null,
+                    `Вы были заблокированы.\nПричина: ${user.reasonBan}`, { 
+                        parse_mode: 'HTML', 
+                        ...menuButton 
+                    }
+                )
+            }
+            if (user  && (user.subscriptions).length >= 5) {
+                await ctx.telegram.editMessageText(
+                    ctx.chat.id, 
+                    ctx.callbackQuery.message.message_id, 
+                    null,
+                    '⚠️ <b>Достигнут лимит!</b>\nМаксимум можно добавить 5 объявлений.\n\nУдалить лишние: <b>Мои фильтры</b> ⚙️', { 
+                        parse_mode: 'HTML', 
+                        ...menuButton 
+                    }
+                )
             } else {
                 return await ctx.scene.enter('addMotoScene', { lastMessageId: ctx.callbackQuery.message.message_id });
             }
@@ -78,7 +124,19 @@ const setupBot = () => {
 
     bot.action('myFilter', async (ctx) => {
         try {
+            const user = await getUserData(ctx.from.id); 
             await ctx.answerCbQuery();
+            if (user.isBanned) {
+                return await ctx.telegram.editMessageText(
+                    ctx.chat.id, 
+                    ctx.callbackQuery.message.message_id, 
+                    null,
+                    `Вы были заблокированы.\nПричина: ${user.reasonBan}`, { 
+                        parse_mode: 'HTML', 
+                        ...menuButton 
+                    }
+                )
+            }
             return await ctx.scene.enter('myFilterScene', {lastMessageId: ctx.callbackQuery.message.message_id});
         } catch (e) {
             console.error(e);

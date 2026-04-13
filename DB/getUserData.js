@@ -8,10 +8,10 @@ async function getUserData(userId) {
         }
         const user = await User.findOne({ userId: userId }).lean();
 
-        if (!user || !user.subscriptions || user.subscriptions.length === 0) {
+        if (!user) {
             return null;
         }
-        return user.subscriptions;
+        return user;
     } catch (err) {
         console.error('Ошибка при чтении MongoDB:', err.message);
         return null;
