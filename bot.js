@@ -5,7 +5,7 @@ const { myFilterScene } = require('./scenes/myFilterScene');
 const { menu } = require('./controllers/command');
 const { menuButton } = require('./utils/buttons');
 const { getUserData } = require('./DB/getUserData');
-
+const User = require('./DB/userSchema');
 
 const bot = new Telegraf(process.env.TOKEN);
 
