@@ -23,7 +23,9 @@ const menu = async (ctx) => {
 const ban = async (ctx) => {
     if (await isAdmin(ctx.from.id)) {
         await ctx.deleteMessage().catch(() => {});
-        const banId = Number(ctx.payload);
+        const args = ctx.payload.trim().split(/\s+/);
+        const banId = Number(args[0]);
+        const reason = args.slice(1).join(' ') || 'Причина не указана';
         if (!banId) {
             return ctx.reply('Введите корректный ID');
         }
@@ -33,15 +35,16 @@ const ban = async (ctx) => {
         const user = await User.findOneAndUpdate(
             { userId: banId }, 
             { isBanned: true },
+            { reasonBan: reason},
             { new: true }
         );
         if (user) {
             await ctx.reply(
-                `Пользователь [ID ${banId}](tg://user?id=${banId}) заблокирован.`, { 
+                `Пользователь [ID ${banId}](tg://user?id=${banId}) заблокирован по причине: ${reason}.`, { 
                     parse_mode: 'Markdown' 
                 }
             );
-            console.log(`[BAN] Админ ${ctx.from.id} забанил пользователя ${banId} (${mskTime})`);
+            console.log(`[BAN] Админ ${ctx.from.id} забанил пользователя ${banId} по причине: ${reason} (${mskTime})`);
         } else {
             await ctx.reply(`ID ${banId} не найден в базе.`);
         }
