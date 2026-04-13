@@ -7,7 +7,7 @@ async function notification(newItem) {
     let successCount = 0;
     let errorCount = 0;
 
-    try { 
+    try {
         const itemType = newItem.type || 'car';
         const brandId = Number(newItem.brandId) || 0;
         const modelId = Number(newItem.modelId) || 0;
