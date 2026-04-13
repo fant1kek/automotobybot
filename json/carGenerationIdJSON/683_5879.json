@@ -1,0 +1,257 @@
+[
+  {
+    "name": "W206, S206",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 11718,
+    "yearFrom": 2021,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "W205, S205, C205, A205 · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 11717,
+    "yearFrom": 2018,
+    "yearTo": 2023,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "W205, S205, C205, A205",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4514,
+    "yearFrom": 2014,
+    "yearTo": 2018,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "W204, S204 · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 11753,
+    "yearFrom": 2011,
+    "yearTo": 2015,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "W204, S204",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4512,
+    "yearFrom": 2006,
+    "yearTo": 2011,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "W203, S203, CL203 · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12399,
+    "yearFrom": 2004,
+    "yearTo": 2007,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "хэтчбек 3 дв.",
+        "id": 24
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "W203, S203, CL203",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4510,
+    "yearFrom": 2000,
+    "yearTo": 2004,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "хэтчбек 3 дв.",
+        "id": 24
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "W202, S202 · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12398,
+    "yearFrom": 1997,
+    "yearTo": 2001,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "W202, S202",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4508,
+    "yearFrom": 1993,
+    "yearTo": 1997,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

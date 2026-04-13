@@ -1,0 +1,42 @@
+[
+  {
+    "name": "II",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 384,
+    "yearFrom": 2005,
+    "yearTo": 2010,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 385,
+    "yearFrom": 2004,
+    "yearTo": 2005,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

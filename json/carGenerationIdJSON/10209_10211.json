@@ -1,0 +1,41 @@
+[
+  {
+    "name": "I · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": true,
+    "id": 13733,
+    "yearFrom": 2024,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": true,
+    "id": 12677,
+    "yearFrom": 2022,
+    "yearTo": 2024,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

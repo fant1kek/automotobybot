@@ -1,0 +1,73 @@
+[
+  {
+    "name": "II ",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4958,
+    "yearFrom": 2018,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1263,
+    "yearFrom": 2015,
+    "yearTo": 2018,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      },
+      {
+        "name": "внедорожник 3 дв.",
+        "id": 23
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1262,
+    "yearFrom": 2011,
+    "yearTo": 2015,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      },
+      {
+        "name": "внедорожник 3 дв.",
+        "id": 23
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

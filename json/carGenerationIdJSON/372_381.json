@@ -1,0 +1,22 @@
+[
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3695,
+    "yearFrom": 1971,
+    "yearTo": 1995,
+    "carBodyTypes": [
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

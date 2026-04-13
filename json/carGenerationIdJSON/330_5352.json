@@ -1,0 +1,49 @@
+[
+  {
+    "name": "I · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 12095,
+    "yearFrom": 2017,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      },
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 769,
+    "yearFrom": 2012,
+    "yearTo": 2018,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      },
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": false
+    }
+  }
+]

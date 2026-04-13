@@ -1,0 +1,97 @@
+[
+  {
+    "name": "ADX",
+    "id": 11030,
+    "slug": "adx"
+  },
+  {
+    "name": "CL",
+    "id": 1445,
+    "slug": "cl"
+  },
+  {
+    "name": "CSX",
+    "id": 2168,
+    "slug": "csx"
+  },
+  {
+    "name": "EL",
+    "id": 1446,
+    "slug": "el"
+  },
+  {
+    "name": "ILX",
+    "id": 2416,
+    "slug": "ilx"
+  },
+  {
+    "name": "Integra",
+    "id": 1447,
+    "slug": "integra"
+  },
+  {
+    "name": "Legend",
+    "id": 1448,
+    "slug": "legend"
+  },
+  {
+    "name": "MDX",
+    "id": 1449,
+    "slug": "mdx"
+  },
+  {
+    "name": "NSX",
+    "id": 1450,
+    "slug": "nsx"
+  },
+  {
+    "name": "RDX",
+    "id": 2133,
+    "slug": "rdx"
+  },
+  {
+    "name": "RL",
+    "id": 1451,
+    "slug": "rl"
+  },
+  {
+    "name": "RLX",
+    "id": 10228,
+    "slug": "rlx"
+  },
+  {
+    "name": "RSX",
+    "id": 1452,
+    "slug": "rsx"
+  },
+  {
+    "name": "SLX",
+    "id": 1453,
+    "slug": "slx"
+  },
+  {
+    "name": "TL",
+    "id": 1764,
+    "slug": "tl"
+  },
+  {
+    "name": "TLX",
+    "id": 5542,
+    "slug": "tlx"
+  },
+  {
+    "name": "TSX",
+    "id": 1454,
+    "slug": "tsx"
+  },
+  {
+    "name": "Vigor",
+    "id": 1455,
+    "slug": "vigor"
+  },
+  {
+    "name": "ZDX",
+    "id": 2131,
+    "slug": "zdx"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "name": "II",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 3580,
+    "yearFrom": 2016,
+    "carBodyTypes": [
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": true
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3579,
+    "yearFrom": 1989,
+    "yearTo": 1994,
+    "carBodyTypes": [
+      {
+        "name": "легковой фургон",
+        "id": 20
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

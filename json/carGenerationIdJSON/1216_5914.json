@@ -1,0 +1,160 @@
+[
+  {
+    "name": "T7",
+    "hasSevenSeats": true,
+    "hasSixSeats": true,
+    "id": 12150,
+    "yearFrom": 2021,
+    "carBodyTypes": [
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "T6.1",
+    "hasSevenSeats": true,
+    "hasSixSeats": true,
+    "id": 12808,
+    "yearFrom": 2019,
+    "carBodyTypes": [
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "T6",
+    "hasSevenSeats": true,
+    "hasSixSeats": true,
+    "id": 4765,
+    "yearFrom": 2015,
+    "yearTo": 2020,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      },
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "T5 · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12119,
+    "yearFrom": 2009,
+    "yearTo": 2015,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      },
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "T5",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4763,
+    "yearFrom": 2003,
+    "yearTo": 2009,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      },
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "T4",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4762,
+    "yearFrom": 1992,
+    "yearTo": 2003,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      },
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "T3",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4761,
+    "yearFrom": 1984,
+    "yearTo": 1992,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      },
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

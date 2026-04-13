@@ -1,0 +1,62 @@
+[
+  {
+    "name": "B4",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4296,
+    "yearFrom": 1992,
+    "yearTo": 1995,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "89, B3",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 34,
+    "yearFrom": 1987,
+    "yearTo": 1991,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "B2",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4295,
+    "yearFrom": 1984,
+    "yearTo": 1986,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

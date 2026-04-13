@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Carbon",
+    "id": 5093,
+    "slug": "carbon"
+  },
+  {
+    "name": "Cobra",
+    "id": 5094,
+    "slug": "cobra"
+  },
+  {
+    "name": "Hummer",
+    "id": 5091,
+    "slug": "hummer"
+  },
+  {
+    "name": "Hunter",
+    "id": 5744,
+    "slug": "hunter"
+  },
+  {
+    "name": "Tornado",
+    "id": 5708,
+    "slug": "tornado"
+  },
+  {
+    "name": "Warrior Quad",
+    "id": 5092,
+    "slug": "warrior-quad"
+  }
+]

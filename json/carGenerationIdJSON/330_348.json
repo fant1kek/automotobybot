@@ -1,0 +1,261 @@
+[
+  {
+    "name": "VII",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3611,
+    "yearFrom": 2017,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "хэтчбек 3 дв.",
+        "id": 24
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "VI · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 685,
+    "yearFrom": 2013,
+    "yearTo": 2020,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "хэтчбек 3 дв.",
+        "id": 24
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "VI",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 691,
+    "yearFrom": 2008,
+    "yearTo": 2013,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "хэтчбек 3 дв.",
+        "id": 24
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "V · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 694,
+    "yearFrom": 2005,
+    "yearTo": 2008,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "хэтчбек 3 дв.",
+        "id": 24
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "V",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 686,
+    "yearFrom": 2001,
+    "yearTo": 2007,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "хэтчбек 3 дв.",
+        "id": 24
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "IV · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 692,
+    "yearFrom": 1999,
+    "yearTo": 2002,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "хэтчбек 3 дв.",
+        "id": 24
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "IV",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 687,
+    "yearFrom": 1995,
+    "yearTo": 1999,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "хэтчбек 3 дв.",
+        "id": 24
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "III",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 688,
+    "yearFrom": 1989,
+    "yearTo": 1996,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "хэтчбек 3 дв.",
+        "id": 24
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 689,
+    "yearFrom": 1983,
+    "yearTo": 1989,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "хэтчбек 3 дв.",
+        "id": 24
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 690,
+    "yearFrom": 1976,
+    "yearTo": 1983,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "хэтчбек 3 дв.",
+        "id": 24
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

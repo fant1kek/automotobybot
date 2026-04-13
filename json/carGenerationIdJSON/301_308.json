@@ -1,0 +1,42 @@
+[
+  {
+    "name": "I · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3559,
+    "yearFrom": 2003,
+    "yearTo": 2005,
+    "carBodyTypes": [
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 612,
+    "yearFrom": 1995,
+    "yearTo": 2003,
+    "carBodyTypes": [
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

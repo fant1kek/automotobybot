@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Arena",
+    "id": 5674,
+    "slug": "arena"
+  },
+  {
+    "name": "Exora",
+    "id": 5678,
+    "slug": "exora"
+  },
+  {
+    "name": "Gen2",
+    "id": 5675,
+    "slug": "gen2"
+  },
+  {
+    "name": "Perdana",
+    "id": 1617,
+    "slug": "perdana"
+  },
+  {
+    "name": "Persona",
+    "id": 1618,
+    "slug": "persona"
+  },
+  {
+    "name": "Preve",
+    "id": 5679,
+    "slug": "preve"
+  },
+  {
+    "name": "Putra",
+    "id": 5676,
+    "slug": "putra"
+  },
+  {
+    "name": "Saga",
+    "id": 5673,
+    "slug": "saga"
+  },
+  {
+    "name": "Satria",
+    "id": 1620,
+    "slug": "satria"
+  },
+  {
+    "name": "Savvy",
+    "id": 5680,
+    "slug": "savvy"
+  },
+  {
+    "name": "Waja",
+    "id": 1621,
+    "slug": "waja"
+  },
+  {
+    "name": "Wira",
+    "id": 1622,
+    "slug": "wira"
+  }
+]

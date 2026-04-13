@@ -1,0 +1,177 @@
+[
+  {
+    "name": "G80 · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 13963,
+    "yearFrom": 2024,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "G80",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 11814,
+    "yearFrom": 2020,
+    "yearTo": 2024,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "F80",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 107,
+    "yearFrom": 2013,
+    "yearTo": 2020,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "E90, E92, E93",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 108,
+    "yearFrom": 2007,
+    "yearTo": 2013,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "E46",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 109,
+    "yearFrom": 1999,
+    "yearTo": 2006,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "E36",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 110,
+    "yearFrom": 1992,
+    "yearTo": 1999,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "E30",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 111,
+    "yearFrom": 1986,
+    "yearTo": 1992,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

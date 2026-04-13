@@ -1,0 +1,129 @@
+[
+  {
+    "name": "III · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 11966,
+    "yearFrom": 2020,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "III",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4354,
+    "yearFrom": 2016,
+    "yearTo": 2020,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 428,
+    "yearFrom": 2013,
+    "yearTo": 2016,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 429,
+    "yearFrom": 2009,
+    "yearTo": 2013,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4353,
+    "yearFrom": 2005,
+    "yearTo": 2010,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 430,
+    "yearFrom": 2002,
+    "yearTo": 2006,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

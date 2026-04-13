@@ -1,0 +1,58 @@
+[
+  {
+    "name": "AP2",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 899,
+    "yearFrom": 2003,
+    "yearTo": 2009,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      },
+      {
+        "name": "родстер",
+        "id": 18
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "AP1",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 900,
+    "yearFrom": 1999,
+    "yearTo": 2003,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      },
+      {
+        "name": "родстер",
+        "id": 18
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

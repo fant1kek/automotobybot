@@ -1,0 +1,42 @@
+[
+  {
+    "name": "II",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3931,
+    "yearFrom": 1998,
+    "yearTo": 2002,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1455,
+    "yearFrom": 1992,
+    "yearTo": 1998,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

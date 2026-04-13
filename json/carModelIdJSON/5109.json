@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Antelope",
+    "id": 5580,
+    "slug": "antelope"
+  },
+  {
+    "name": "Aurora",
+    "id": 5186,
+    "slug": "aurora"
+  },
+  {
+    "name": "Cowboy",
+    "id": 5110,
+    "slug": "cowboy"
+  },
+  {
+    "name": "H3",
+    "id": 6021,
+    "slug": "h3"
+  },
+  {
+    "name": "Land Crown",
+    "id": 5581,
+    "slug": "land-crown"
+  },
+  {
+    "name": "Plutus",
+    "id": 5582,
+    "slug": "plutus"
+  },
+  {
+    "name": "Saladin",
+    "id": 5583,
+    "slug": "saladin"
+  },
+  {
+    "name": "Shuttle",
+    "id": 5584,
+    "slug": "shuttle"
+  }
+]

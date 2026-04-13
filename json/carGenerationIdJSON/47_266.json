@@ -1,0 +1,82 @@
+[
+  {
+    "name": "I · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 555,
+    "yearFrom": 1997,
+    "yearTo": 2000,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "лифтбек",
+        "id": 26
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I · 2-й рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 11996,
+    "yearFrom": 1997,
+    "yearTo": 1999,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "лифтбек",
+        "id": 26
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 557,
+    "yearFrom": 1989,
+    "yearTo": 1992,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "лифтбек",
+        "id": 26
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

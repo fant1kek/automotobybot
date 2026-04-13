@@ -1,0 +1,42 @@
+[
+  {
+    "name": "II",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12326,
+    "yearFrom": 2010,
+    "yearTo": 2014,
+    "carBodyTypes": [
+      {
+        "name": "пикап",
+        "id": 8
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1321,
+    "yearFrom": 2004,
+    "yearTo": 2010,
+    "carBodyTypes": [
+      {
+        "name": "пикап",
+        "id": 8
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

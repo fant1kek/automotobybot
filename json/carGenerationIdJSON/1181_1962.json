@@ -1,0 +1,117 @@
+[
+  {
+    "name": "III (E210)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4800,
+    "yearFrom": 2018,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II (E180) · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3206,
+    "yearFrom": 2015,
+    "yearTo": 2019,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II (E180)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2539,
+    "yearFrom": 2012,
+    "yearTo": 2015,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I (E150) · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2541,
+    "yearFrom": 2010,
+    "yearTo": 2012,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "хэтчбек 3 дв.",
+        "id": 24
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I (E150)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2540,
+    "yearFrom": 2006,
+    "yearTo": 2010,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "хэтчбек 3 дв.",
+        "id": 24
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

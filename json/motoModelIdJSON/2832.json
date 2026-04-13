@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Aspen Quad",
+    "id": 4120,
+    "slug": "aspen-quad"
+  },
+  {
+    "name": "Chopper",
+    "id": 5903,
+    "slug": "chopper"
+  },
+  {
+    "name": "Concordia",
+    "id": 5433,
+    "slug": "concordia"
+  },
+  {
+    "name": "Elektro",
+    "id": 4121,
+    "slug": "elektro"
+  },
+  {
+    "name": "Monza Race",
+    "id": 4122,
+    "slug": "monza-race"
+  },
+  {
+    "name": "Silverstreet",
+    "id": 4123,
+    "slug": "silverstreet"
+  }
+]

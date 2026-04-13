@@ -1,0 +1,132 @@
+[
+  {
+    "name": "ADV MAX",
+    "id": 10907,
+    "slug": "avd-max"
+  },
+  {
+    "name": "Alpha",
+    "id": 10829,
+    "slug": "alpha"
+  },
+  {
+    "name": "Alpha Cross",
+    "id": 10830,
+    "slug": "alpha-cross"
+  },
+  {
+    "name": "Alpha NEW",
+    "id": 10831,
+    "slug": "alpha-new"
+  },
+  {
+    "name": "CITY MAX",
+    "id": 10906,
+    "slug": "city-max"
+  },
+  {
+    "name": "Cross Road-1",
+    "id": 10826,
+    "slug": "cross-road-1"
+  },
+  {
+    "name": "Cross Road-200",
+    "id": 10832,
+    "slug": "cross-road-200"
+  },
+  {
+    "name": "Cross Road-3",
+    "id": 10827,
+    "slug": "cross-road-3"
+  },
+  {
+    "name": "Cross Road-300max",
+    "id": 10828,
+    "slug": "cross-road-300max"
+  },
+  {
+    "name": "Cube-2",
+    "id": 11182,
+    "slug": "cube-2"
+  },
+  {
+    "name": "Force",
+    "id": 10821,
+    "slug": "force"
+  },
+  {
+    "name": "Forte",
+    "id": 10833,
+    "slug": "forte"
+  },
+  {
+    "name": "FS",
+    "id": 10817,
+    "slug": "fs"
+  },
+  {
+    "name": "Hurricane",
+    "id": 10834,
+    "slug": "hurricane"
+  },
+  {
+    "name": "Mini Cross",
+    "id": 10822,
+    "slug": "mini-cross"
+  },
+  {
+    "name": "Mini Cross L",
+    "id": 10824,
+    "slug": "mini-cross-l"
+  },
+  {
+    "name": "Mini Cross V2 MAX",
+    "id": 10825,
+    "slug": "mini-cross-v2-max"
+  },
+  {
+    "name": "Mini Cross-2",
+    "id": 10823,
+    "slug": "mini-cross-2"
+  },
+  {
+    "name": "SPORT FS",
+    "id": 10816,
+    "slug": "sport-fs"
+  },
+  {
+    "name": "Street",
+    "id": 11071,
+    "slug": "street"
+  },
+  {
+    "name": "TANK",
+    "id": 10818,
+    "slug": "tank"
+  },
+  {
+    "name": "TRAVEL MAX",
+    "id": 10908,
+    "slug": "travel-max"
+  },
+  {
+    "name": "Vespa",
+    "id": 10820,
+    "slug": "vespa"
+  },
+  {
+    "name": "Wolf 300 WC",
+    "id": 11058,
+    "slug": "wolf-300-wc"
+  },
+  {
+    "name": "Zoom-10",
+    "id": 11181,
+    "slug": "zoom-10"
+  },
+  {
+    "name": "Zoom-9",
+    "id": 10819,
+    "slug": "zoom-9"
+  }
+]

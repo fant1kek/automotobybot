@@ -1,0 +1,42 @@
+[
+  {
+    "name": "I · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4814,
+    "yearFrom": 2012,
+    "yearTo": 2016,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4813,
+    "yearFrom": 2009,
+    "yearTo": 2013,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

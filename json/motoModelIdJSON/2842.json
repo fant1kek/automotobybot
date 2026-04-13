@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Champion",
+    "id": 4191,
+    "slug": "champion"
+  },
+  {
+    "name": "City Corp",
+    "id": 4192,
+    "slug": "city-corp"
+  },
+  {
+    "name": "Enduro",
+    "id": 4193,
+    "slug": "enduro"
+  },
+  {
+    "name": "Ipone",
+    "id": 4194,
+    "slug": "ipone"
+  },
+  {
+    "name": "Kid",
+    "id": 4195,
+    "slug": "kid"
+  },
+  {
+    "name": "SE",
+    "id": 4196,
+    "slug": "se"
+  },
+  {
+    "name": "Shark",
+    "id": 4197,
+    "slug": "shark"
+  },
+  {
+    "name": "SM",
+    "id": 4198,
+    "slug": "sm"
+  },
+  {
+    "name": "ST",
+    "id": 4199,
+    "slug": "st"
+  },
+  {
+    "name": "SU",
+    "id": 4200,
+    "slug": "su"
+  },
+  {
+    "name": "Supermotard",
+    "id": 4201,
+    "slug": "supermotard"
+  },
+  {
+    "name": "Trial",
+    "id": 4202,
+    "slug": "trial"
+  },
+  {
+    "name": "Urban",
+    "id": 4203,
+    "slug": "urban"
+  }
+]

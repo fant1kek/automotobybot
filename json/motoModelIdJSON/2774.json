@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Breakout",
+    "id": 10041,
+    "slug": "breakout"
+  },
+  {
+    "name": "CVO",
+    "id": 3522,
+    "slug": "cvo"
+  },
+  {
+    "name": "Dyna",
+    "id": 3523,
+    "slug": "dyna"
+  },
+  {
+    "name": "Electra Glide",
+    "id": 5612,
+    "slug": "electra-glide"
+  },
+  {
+    "name": "Fat Bob",
+    "id": 10037,
+    "slug": "fat-bob"
+  },
+  {
+    "name": "Fat Boy",
+    "id": 10025,
+    "slug": "fat-boy"
+  },
+  {
+    "name": "LiveWire",
+    "id": 10148,
+    "slug": "livewire"
+  },
+  {
+    "name": "Nightster",
+    "id": 10574,
+    "slug": "nightster"
+  },
+  {
+    "name": "Pan America",
+    "id": 10017,
+    "slug": "pan-america"
+  },
+  {
+    "name": "Road Glide",
+    "id": 5652,
+    "slug": "road-glide"
+  },
+  {
+    "name": "Road King",
+    "id": 5640,
+    "slug": "road-king-classic"
+  },
+  {
+    "name": "Roadster",
+    "id": 5728,
+    "slug": "roadster"
+  },
+  {
+    "name": "Softail",
+    "id": 3524,
+    "slug": "softail"
+  },
+  {
+    "name": "Sport Glide",
+    "id": 10018,
+    "slug": "sport-glide"
+  },
+  {
+    "name": "Sportster",
+    "id": 3525,
+    "slug": "sportster"
+  },
+  {
+    "name": "Street",
+    "id": 3526,
+    "slug": "street"
+  },
+  {
+    "name": "Street Glide",
+    "id": 5880,
+    "slug": "street-glide"
+  },
+  {
+    "name": "Street Rod",
+    "id": 11268,
+    "slug": "street-rod"
+  },
+  {
+    "name": "Superlow",
+    "id": 5658,
+    "slug": "superlow"
+  },
+  {
+    "name": "Touring",
+    "id": 3527,
+    "slug": "touring"
+  },
+  {
+    "name": "Trike",
+    "id": 3528,
+    "slug": "trike"
+  },
+  {
+    "name": "V-Rod",
+    "id": 3529,
+    "slug": "v-rod"
+  }
+]

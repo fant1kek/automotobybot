@@ -1,0 +1,16 @@
+# Зависимости
+node_modules/
+
+# Конфигурация и секреты
+.env
+config/.env
+
+# Логи
+*.log
+npm-debug.log*
+
+# Системные файлы и IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

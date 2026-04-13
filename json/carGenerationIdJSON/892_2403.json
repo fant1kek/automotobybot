@@ -1,0 +1,81 @@
+[
+  {
+    "name": "II · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12368,
+    "yearFrom": 2019,
+    "carBodyTypes": [
+      {
+        "name": "пикап",
+        "id": 8
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1891,
+    "yearFrom": 2015,
+    "yearTo": 2019,
+    "carBodyTypes": [
+      {
+        "name": "пикап",
+        "id": 8
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12367,
+    "yearFrom": 2007,
+    "yearTo": 2015,
+    "carBodyTypes": [
+      {
+        "name": "пикап",
+        "id": 8
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1892,
+    "yearFrom": 2003,
+    "yearTo": 2007,
+    "carBodyTypes": [
+      {
+        "name": "пикап",
+        "id": 8
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

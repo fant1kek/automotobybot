@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Apache",
+    "id": 3062,
+    "slug": "apache"
+  },
+  {
+    "name": "CM",
+    "id": 3064,
+    "slug": "cm"
+  },
+  {
+    "name": "Cobra",
+    "id": 3063,
+    "slug": "cobra"
+  },
+  {
+    "name": "Delta",
+    "id": 3065,
+    "slug": "delta"
+  },
+  {
+    "name": "Huntaway",
+    "id": 3066,
+    "slug": "huntaway"
+  },
+  {
+    "name": "KPT",
+    "id": 10287,
+    "slug": "kpt"
+  },
+  {
+    "name": "KPV",
+    "id": 10224,
+    "slug": "kpv"
+  },
+  {
+    "name": "LF",
+    "id": 3067,
+    "slug": "lf"
+  },
+  {
+    "name": "Matrix",
+    "id": 3068,
+    "slug": "matrix"
+  },
+  {
+    "name": "Metro",
+    "id": 3069,
+    "slug": "metro"
+  },
+  {
+    "name": "Pony",
+    "id": 5649,
+    "slug": "pony"
+  },
+  {
+    "name": "Road Wanderer",
+    "id": 3070,
+    "slug": "road-wanderer"
+  },
+  {
+    "name": "SG",
+    "id": 3071,
+    "slug": "sg"
+  },
+  {
+    "name": "Smart",
+    "id": 3072,
+    "slug": "smart"
+  },
+  {
+    "name": "Turin",
+    "id": 3073,
+    "slug": "turin"
+  }
+]

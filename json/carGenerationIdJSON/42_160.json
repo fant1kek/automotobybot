@@ -1,0 +1,142 @@
+[
+  {
+    "name": "V · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 401,
+    "yearFrom": 2011,
+    "yearTo": 2015,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "V",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 402,
+    "yearFrom": 2007,
+    "yearTo": 2010,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "IV · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 11951,
+    "yearFrom": 2004,
+    "yearTo": 2007,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "IV",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 403,
+    "yearFrom": 2000,
+    "yearTo": 2004,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "III",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 404,
+    "yearFrom": 1995,
+    "yearTo": 2000,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 405,
+    "yearFrom": 1990,
+    "yearTo": 1995,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 4876,
+    "yearFrom": 1988,
+    "yearTo": 1990,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

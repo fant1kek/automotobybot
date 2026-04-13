@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Aventador",
+    "id": 2441,
+    "slug": "aventador"
+  },
+  {
+    "name": "Countach",
+    "id": 2442,
+    "slug": "countach"
+  },
+  {
+    "name": "Diablo",
+    "id": 2440,
+    "slug": "diablo"
+  },
+  {
+    "name": "Espada",
+    "id": 2443,
+    "slug": "espada"
+  },
+  {
+    "name": "Gallardo",
+    "id": 2438,
+    "slug": "gallardo"
+  },
+  {
+    "name": "Huracan",
+    "id": 5264,
+    "slug": "huracan"
+  },
+  {
+    "name": "Murcielago",
+    "id": 2439,
+    "slug": "murcielago"
+  },
+  {
+    "name": "Urus",
+    "id": 5983,
+    "slug": "urus"
+  }
+]

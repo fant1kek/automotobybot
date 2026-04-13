@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Avenger",
+    "id": 11160,
+    "slug": "avenger"
+  },
+  {
+    "name": "DAZZLE",
+    "id": 10485,
+    "slug": "dazzle"
+  },
+  {
+    "name": "Dragon",
+    "id": 11159,
+    "slug": "dragon"
+  },
+  {
+    "name": "E008",
+    "id": 10489,
+    "slug": "e008"
+  },
+  {
+    "name": "E009",
+    "id": 10493,
+    "slug": "e009"
+  },
+  {
+    "name": "Explorer",
+    "id": 11161,
+    "slug": "explorer"
+  },
+  {
+    "name": "Hecht",
+    "id": 11162,
+    "slug": "hecht"
+  },
+  {
+    "name": "Hummer 200 L",
+    "id": 10490,
+    "slug": "hummer-200-l"
+  },
+  {
+    "name": "Hummer 200cc",
+    "id": 10488,
+    "slug": "hummer-200cc"
+  },
+  {
+    "name": "Hummer 200D",
+    "id": 10487,
+    "slug": "hummer-200d"
+  },
+  {
+    "name": "Racing PRO",
+    "id": 10491,
+    "slug": "racing-pro"
+  },
+  {
+    "name": "Raptor",
+    "id": 11158,
+    "slug": "raptor"
+  },
+  {
+    "name": "RFZ Thunder  140",
+    "id": 10884,
+    "slug": "rfz-thunder-140"
+  },
+  {
+    "name": "Shark 125",
+    "id": 10492,
+    "slug": "shark-125"
+  },
+  {
+    "name": "Shark 125cc",
+    "id": 10486,
+    "slug": "shark-125cc"
+  },
+  {
+    "name": "Shark 200cc",
+    "id": 10484,
+    "slug": "shark-200cc"
+  },
+  {
+    "name": "Thunder 125cc E",
+    "id": 10883,
+    "slug": "thunder-125cc-e"
+  },
+  {
+    "name": "TITAN",
+    "id": 10893,
+    "slug": "titan"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "ATV 1000",
+    "id": 10134,
+    "slug": "atv-1000"
+  },
+  {
+    "name": "ATV 525",
+    "id": 10938,
+    "slug": "atv-525"
+  },
+  {
+    "name": "ATV 650",
+    "id": 10132,
+    "slug": "atv-650"
+  },
+  {
+    "name": "ATV 800",
+    "id": 10133,
+    "slug": "atv-800"
+  },
+  {
+    "name": "Snowcross 1000 SWT",
+    "id": 10940,
+    "slug": "snowcross-1000-swt"
+  },
+  {
+    "name": "Snowcross 1000 WT",
+    "id": 10939,
+    "slug": "snowcross-1000-wt"
+  }
+]

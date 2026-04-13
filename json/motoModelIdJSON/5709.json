@@ -1,0 +1,277 @@
+[
+  {
+    "name": "ADV",
+    "id": 10318,
+    "slug": "adv"
+  },
+  {
+    "name": "Alien Monster",
+    "id": 5847,
+    "slug": "alien-monster"
+  },
+  {
+    "name": "Allroad",
+    "id": 10749,
+    "slug": "allroad"
+  },
+  {
+    "name": "Alpha",
+    "id": 5719,
+    "slug": "alpha"
+  },
+  {
+    "name": "Aqua",
+    "id": 5867,
+    "slug": "aqua"
+  },
+  {
+    "name": "Athlete",
+    "id": 5905,
+    "slug": "athlete"
+  },
+  {
+    "name": "ATV 220",
+    "id": 10056,
+    "slug": "atv-220"
+  },
+  {
+    "name": "BWS 125",
+    "id": 11238,
+    "slug": "bws-125"
+  },
+  {
+    "name": "BWX",
+    "id": 10704,
+    "slug": "bwx"
+  },
+  {
+    "name": "CR-X",
+    "id": 10415,
+    "slug": "cr-x"
+  },
+  {
+    "name": "CR-Z 300",
+    "id": 10027,
+    "slug": "cr-z-300"
+  },
+  {
+    "name": "CR-Z 350",
+    "id": 10979,
+    "slug": "cr-z-350"
+  },
+  {
+    "name": "Crosstrec 300",
+    "id": 10129,
+    "slug": "crosstrec-300"
+  },
+  {
+    "name": "Crosstrec 350",
+    "id": 10944,
+    "slug": "crosstrec-350"
+  },
+  {
+    "name": "Cyclone",
+    "id": 10947,
+    "slug": "cyclone"
+  },
+  {
+    "name": "Digita",
+    "id": 5713,
+    "slug": "digita"
+  },
+  {
+    "name": "Discovery",
+    "id": 10340,
+    "slug": "discovery"
+  },
+  {
+    "name": "Duke 300",
+    "id": 10412,
+    "slug": "duke-300"
+  },
+  {
+    "name": "DYNA",
+    "id": 10031,
+    "slug": "dyna"
+  },
+  {
+    "name": "Eagle",
+    "id": 5714,
+    "slug": "eagle"
+  },
+  {
+    "name": "Estate",
+    "id": 5710,
+    "slug": "estate"
+  },
+  {
+    "name": "Fargo",
+    "id": 10788,
+    "slug": "fargo"
+  },
+  {
+    "name": "FIVE",
+    "id": 10028,
+    "slug": "five"
+  },
+  {
+    "name": "FLY",
+    "id": 11059,
+    "slug": "fly"
+  },
+  {
+    "name": "Formula",
+    "id": 5712,
+    "slug": "formula"
+  },
+  {
+    "name": "Grido",
+    "id": 10314,
+    "slug": "grido"
+  },
+  {
+    "name": "Grizzly",
+    "id": 10913,
+    "slug": "grizzly"
+  },
+  {
+    "name": "GT",
+    "id": 10914,
+    "slug": "gt"
+  },
+  {
+    "name": "Holeshot",
+    "id": 10135,
+    "slug": "holeshot"
+  },
+  {
+    "name": "Insetto",
+    "id": 5711,
+    "slug": "insetto"
+  },
+  {
+    "name": "Lanza",
+    "id": 10813,
+    "slug": "lanza"
+  },
+  {
+    "name": "LEGEND 300",
+    "id": 10026,
+    "slug": "legend-300"
+  },
+  {
+    "name": "Legend PRO",
+    "id": 10978,
+    "slug": "legend-pro"
+  },
+  {
+    "name": "Monster",
+    "id": 10414,
+    "slug": "monster"
+  },
+  {
+    "name": "Nibbi",
+    "id": 10465,
+    "slug": "nibbi"
+  },
+  {
+    "name": "Norden",
+    "id": 10312,
+    "slug": "norden"
+  },
+  {
+    "name": "ONE",
+    "id": 10911,
+    "slug": "one"
+  },
+  {
+    "name": "PILOT",
+    "id": 10029,
+    "slug": "pilot"
+  },
+  {
+    "name": "Raptor",
+    "id": 5846,
+    "slug": "raptor"
+  },
+  {
+    "name": "RM",
+    "id": 5721,
+    "slug": "rm"
+  },
+  {
+    "name": "SEVEN",
+    "id": 10030,
+    "slug": "seven"
+  },
+  {
+    "name": "SIX DAYS",
+    "id": 10943,
+    "slug": "six-days"
+  },
+  {
+    "name": "SK",
+    "id": 5716,
+    "slug": "sk"
+  },
+  {
+    "name": "SPITFIRE",
+    "id": 11060,
+    "slug": "spitfire"
+  },
+  {
+    "name": "Sport",
+    "id": 5718,
+    "slug": "sport"
+  },
+  {
+    "name": "T-Leopard",
+    "id": 5720,
+    "slug": "t-leopard"
+  },
+  {
+    "name": "TE PR",
+    "id": 10130,
+    "slug": "te-pr"
+  },
+  {
+    "name": "TE Pro",
+    "id": 10774,
+    "slug": "te-pro"
+  },
+  {
+    "name": "THOR 400",
+    "id": 10456,
+    "slug": "thor-400"
+  },
+  {
+    "name": "Trevis",
+    "id": 5715,
+    "slug": "trevis"
+  },
+  {
+    "name": "V-Bob",
+    "id": 10789,
+    "slug": "v-bob"
+  },
+  {
+    "name": "XDV ADVENTURE",
+    "id": 10438,
+    "slug": "xdv-adventure"
+  },
+  {
+    "name": "XDV TRAVELER",
+    "id": 10437,
+    "slug": "xdv-traveler"
+  },
+  {
+    "name": "XMR 200",
+    "id": 10055,
+    "slug": "xmr-200"
+  },
+  {
+    "name": "ZR",
+    "id": 5717,
+    "slug": "zr"
+  }
+]

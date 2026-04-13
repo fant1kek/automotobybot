@@ -1,0 +1,452 @@
+[
+  {
+    "name": "150 GF150 E",
+    "id": 10892,
+    "slug": "150-gf150-e"
+  },
+  {
+    "name": "200 All Road",
+    "id": 10137,
+    "slug": "200-all-road"
+  },
+  {
+    "name": "200 All Road Х",
+    "id": 10123,
+    "slug": "200-all-road-x"
+  },
+  {
+    "name": "200 SPRINT",
+    "id": 10361,
+    "slug": "200-sprint"
+  },
+  {
+    "name": "200 Wild Track",
+    "id": 11222,
+    "slug": "200-wild-track"
+  },
+  {
+    "name": "501",
+    "id": 10198,
+    "slug": "501"
+  },
+  {
+    "name": "Adventure",
+    "id": 5774,
+    "slug": "adventure"
+  },
+  {
+    "name": "Alpha",
+    "id": 10020,
+    "slug": "alpha"
+  },
+  {
+    "name": "Alpha RS",
+    "id": 10255,
+    "slug": "alpha-rs"
+  },
+  {
+    "name": "Alpha RX 125",
+    "id": 10149,
+    "slug": "alpha-rx-125"
+  },
+  {
+    "name": "Alpine 200",
+    "id": 11065,
+    "slug": "alpine-200"
+  },
+  {
+    "name": "ATV E008",
+    "id": 10127,
+    "slug": "atv-e008"
+  },
+  {
+    "name": "ATV Fox 125",
+    "id": 10203,
+    "slug": "atv-fox-125"
+  },
+  {
+    "name": "Bandit",
+    "id": 5747,
+    "slug": "bandit"
+  },
+  {
+    "name": "Bars 200",
+    "id": 11066,
+    "slug": "bars-200"
+  },
+  {
+    "name": "BLAZER 250 ENDURO",
+    "id": 10973,
+    "slug": "blazer-250-enduro"
+  },
+  {
+    "name": "CB 250",
+    "id": 10095,
+    "slug": "cb-250"
+  },
+  {
+    "name": "CBR",
+    "id": 5455,
+    "slug": "cbr"
+  },
+  {
+    "name": "Country",
+    "id": 5751,
+    "slug": "country"
+  },
+  {
+    "name": "Coyote",
+    "id": 5776,
+    "slug": "coyote"
+  },
+  {
+    "name": "CRF",
+    "id": 5670,
+    "slug": "crf"
+  },
+  {
+    "name": "CRICKET 150",
+    "id": 10861,
+    "slug": "cricket-150"
+  },
+  {
+    "name": "Cross Apex",
+    "id": 5749,
+    "slug": "cross-apex"
+  },
+  {
+    "name": "Cross WRX",
+    "id": 5750,
+    "slug": "cross-wrx"
+  },
+  {
+    "name": "Dakar",
+    "id": 5773,
+    "slug": "dakar"
+  },
+  {
+    "name": "Delta",
+    "id": 10124,
+    "slug": "delta"
+  },
+  {
+    "name": "DF 250",
+    "id": 10197,
+    "slug": "df-250"
+  },
+  {
+    "name": "DF 300",
+    "id": 10482,
+    "slug": "df-300"
+  },
+  {
+    "name": "Eagle",
+    "id": 5771,
+    "slug": "eagle"
+  },
+  {
+    "name": "Enduro",
+    "id": 5908,
+    "slug": "enduro"
+  },
+  {
+    "name": "F22",
+    "id": 10142,
+    "slug": "f22"
+  },
+  {
+    "name": "FC 150",
+    "id": 10718,
+    "slug": "fc-150"
+  },
+  {
+    "name": "FC 250",
+    "id": 10091,
+    "slug": "fc-250"
+  },
+  {
+    "name": "Flash",
+    "id": 5745,
+    "slug": "flash"
+  },
+  {
+    "name": "Forester",
+    "id": 5457,
+    "slug": "forester"
+  },
+  {
+    "name": "FX 300",
+    "id": 10504,
+    "slug": "fx-300"
+  },
+  {
+    "name": "FX 300 NC",
+    "id": 10501,
+    "slug": "fx-300-nc"
+  },
+  {
+    "name": "FX 450 EFI",
+    "id": 10502,
+    "slug": "fx-450-efi"
+  },
+  {
+    "name": "FX 450 NC",
+    "id": 10503,
+    "slug": "fx-450-nc"
+  },
+  {
+    "name": "GARET 300",
+    "id": 10900,
+    "slug": "garet-300"
+  },
+  {
+    "name": "Gokart",
+    "id": 5769,
+    "slug": "gokart"
+  },
+  {
+    "name": "GS ENDURO",
+    "id": 10384,
+    "slug": "gs-enduro"
+  },
+  {
+    "name": "LABEI",
+    "id": 10862,
+    "slug": "labei"
+  },
+  {
+    "name": "Leader",
+    "id": 10330,
+    "slug": "leader"
+  },
+  {
+    "name": "LEGEND 300",
+    "id": 10755,
+    "slug": "legend-300"
+  },
+  {
+    "name": "LT 250",
+    "id": 10410,
+    "slug": "lt-250"
+  },
+  {
+    "name": "MATRIX 150",
+    "id": 10863,
+    "slug": "matrix-150"
+  },
+  {
+    "name": "MAX 300 X EFI",
+    "id": 10461,
+    "slug": "max-300-x-efi"
+  },
+  {
+    "name": "Miami",
+    "id": 5661,
+    "slug": "miami"
+  },
+  {
+    "name": "Mini",
+    "id": 5917,
+    "slug": "mini"
+  },
+  {
+    "name": "MT 250",
+    "id": 10096,
+    "slug": "mt-250"
+  },
+  {
+    "name": "MX",
+    "id": 5454,
+    "slug": "mx"
+  },
+  {
+    "name": "NVH 150",
+    "id": 10864,
+    "slug": "nvh-150"
+  },
+  {
+    "name": "NX",
+    "id": 10013,
+    "slug": "nx"
+  },
+  {
+    "name": "Paladin ",
+    "id": 10019,
+    "slug": "paladin"
+  },
+  {
+    "name": "R1 300",
+    "id": 10462,
+    "slug": "r1-300"
+  },
+  {
+    "name": "Raptor 110",
+    "id": 10494,
+    "slug": "raptor-110"
+  },
+  {
+    "name": "Raptor 125",
+    "id": 10457,
+    "slug": "raptor-125"
+  },
+  {
+    "name": "Rider",
+    "id": 5772,
+    "slug": "rider"
+  },
+  {
+    "name": "RZ200",
+    "id": 11265,
+    "slug": "rz200"
+  },
+  {
+    "name": "S200",
+    "id": 10274,
+    "slug": "s200"
+  },
+  {
+    "name": "Scorpion 50",
+    "id": 10128,
+    "slug": "scorpion-50"
+  },
+  {
+    "name": "Scout 11",
+    "id": 10346,
+    "slug": "scout-11"
+  },
+  {
+    "name": "Scrambler ",
+    "id": 10196,
+    "slug": "scrambler"
+  },
+  {
+    "name": "SD",
+    "id": 5916,
+    "slug": "sd"
+  },
+  {
+    "name": "Shark",
+    "id": 10227,
+    "slug": "shark"
+  },
+  {
+    "name": "SMX300 S4",
+    "id": 10753,
+    "slug": "smx300-s4"
+  },
+  {
+    "name": "Sport 300 R",
+    "id": 10879,
+    "slug": "sport-300-r"
+  },
+  {
+    "name": "STRIKER 200",
+    "id": 10711,
+    "slug": "striker-200"
+  },
+  {
+    "name": "T-MAX 150",
+    "id": 10865,
+    "slug": "t-max-150"
+  },
+  {
+    "name": "TANK 150",
+    "id": 10866,
+    "slug": "tank-150"
+  },
+  {
+    "name": "TCX",
+    "id": 5910,
+    "slug": "tcx"
+  },
+  {
+    "name": "TEXAS 300",
+    "id": 10477,
+    "slug": "texas-300"
+  },
+  {
+    "name": "Tour",
+    "id": 5456,
+    "slug": "tour"
+  },
+  {
+    "name": "TT",
+    "id": 5912,
+    "slug": "tt"
+  },
+  {
+    "name": "V-Raptor",
+    "id": 5748,
+    "slug": "v-raptor"
+  },
+  {
+    "name": "VOX 250 RALLY",
+    "id": 10473,
+    "slug": "vox-250-rally"
+  },
+  {
+    "name": "VOX200 RANGER",
+    "id": 11140,
+    "slug": "vox200-ranger"
+  },
+  {
+    "name": "Voyage",
+    "id": 5746,
+    "slug": "voyage"
+  },
+  {
+    "name": "VR 150",
+    "id": 10790,
+    "slug": "vr-150"
+  },
+  {
+    "name": "VULKAN 150",
+    "id": 10860,
+    "slug": "vulkan-150"
+  },
+  {
+    "name": "WAVE ",
+    "id": 10143,
+    "slug": "wave"
+  },
+  {
+    "name": "Wild",
+    "id": 5770,
+    "slug": "wild"
+  },
+  {
+    "name": "Wild Track",
+    "id": 5775,
+    "slug": "wild-track"
+  },
+  {
+    "name": "Wolf",
+    "id": 5888,
+    "slug": "wolf"
+  },
+  {
+    "name": "X-MAX 150",
+    "id": 10867,
+    "slug": "x-max-150"
+  },
+  {
+    "name": "X3",
+    "id": 10014,
+    "slug": "x3"
+  },
+  {
+    "name": "XR",
+    "id": 5453,
+    "slug": "xr"
+  },
+  {
+    "name": "XR 250",
+    "id": 10094,
+    "slug": "xr-250"
+  },
+  {
+    "name": "XT",
+    "id": 5659,
+    "slug": "xt"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "ATV",
+    "id": 4390,
+    "slug": "atv"
+  },
+  {
+    "name": "Classic",
+    "id": 4391,
+    "slug": "classic"
+  },
+  {
+    "name": "Cuv",
+    "id": 4392,
+    "slug": "cuv"
+  },
+  {
+    "name": "Demon",
+    "id": 4393,
+    "slug": "demon"
+  },
+  {
+    "name": "Muddy",
+    "id": 4394,
+    "slug": "muddy"
+  },
+  {
+    "name": "V-Twin",
+    "id": 4395,
+    "slug": "v-twin"
+  }
+]

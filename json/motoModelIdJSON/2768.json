@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Chrono",
+    "id": 3494,
+    "slug": "chrono"
+  },
+  {
+    "name": "Desert",
+    "id": 3495,
+    "slug": "desert"
+  },
+  {
+    "name": "Mini Desert",
+    "id": 3496,
+    "slug": "mini-desert"
+  },
+  {
+    "name": "Phantom",
+    "id": 3497,
+    "slug": "phantom"
+  }
+]

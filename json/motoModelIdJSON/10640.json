@@ -1,0 +1,407 @@
+[
+  {
+    "name": "1100",
+    "id": 10680,
+    "slug": "1100"
+  },
+  {
+    "name": "180 Cross",
+    "id": 10642,
+    "slug": "180-cross"
+  },
+  {
+    "name": "250 Activator",
+    "id": 11151,
+    "slug": "250-activator"
+  },
+  {
+    "name": "280",
+    "id": 10678,
+    "slug": "280"
+  },
+  {
+    "name": "280 RX Activator",
+    "id": 11004,
+    "slug": "280-rx-activator"
+  },
+  {
+    "name": "300 FJ Cruiser",
+    "id": 10645,
+    "slug": "300-fj-cruiser"
+  },
+  {
+    "name": "300 Hummer",
+    "id": 11152,
+    "slug": "300-hummer"
+  },
+  {
+    "name": "320 Hummer SRT",
+    "id": 10644,
+    "slug": "320-hummer-srt"
+  },
+  {
+    "name": "350 GX Cruiser",
+    "id": 10647,
+    "slug": "350-gx-cruiser"
+  },
+  {
+    "name": "420 Force",
+    "id": 10742,
+    "slug": "420-force"
+  },
+  {
+    "name": "500",
+    "id": 10679,
+    "slug": "500"
+  },
+  {
+    "name": "550 GX Cruiser",
+    "id": 10648,
+    "slug": "550-gx-cruiser"
+  },
+  {
+    "name": "600 Ranger",
+    "id": 11153,
+    "slug": "600-ranger"
+  },
+  {
+    "name": "650 Force EFI EPS",
+    "id": 10649,
+    "slug": "650-force-efi-eps"
+  },
+  {
+    "name": "Ace 1000",
+    "id": 11013,
+    "slug": "ace-1000"
+  },
+  {
+    "name": "Activator 250",
+    "id": 10643,
+    "slug": "activator-250"
+  },
+  {
+    "name": "E-200 Cross",
+    "id": 10641,
+    "slug": "e-200-cross"
+  },
+  {
+    "name": "E-GP 501 Ultra",
+    "id": 11024,
+    "slug": "e-gp-501-ultra"
+  },
+  {
+    "name": "Expert Pro 280",
+    "id": 10853,
+    "slug": "expert-pro-280"
+  },
+  {
+    "name": "Expert Pro 300",
+    "id": 10855,
+    "slug": "expert-pro-300"
+  },
+  {
+    "name": "Expert Pro 300 2T",
+    "id": 10858,
+    "slug": "expert-pro-300-2t"
+  },
+  {
+    "name": "Expert Pro 300 air",
+    "id": 10854,
+    "slug": "expert-pro-300-air"
+  },
+  {
+    "name": "Expert Pro 320",
+    "id": 10856,
+    "slug": "expert-pro-320"
+  },
+  {
+    "name": "Expert Pro 450",
+    "id": 10857,
+    "slug": "expert-pro-450"
+  },
+  {
+    "name": "Expert Pro RXP 450",
+    "id": 10673,
+    "slug": "expert-pro-rxp-450"
+  },
+  {
+    "name": "Force 1100cc",
+    "id": 10653,
+    "slug": "force-1100cc"
+  },
+  {
+    "name": "Force 400",
+    "id": 10646,
+    "slug": "force-400"
+  },
+  {
+    "name": "Force 420 Cyber EFI",
+    "id": 10743,
+    "slug": "force-420-cyber-efi"
+  },
+  {
+    "name": "Force 700",
+    "id": 10650,
+    "slug": "force-700"
+  },
+  {
+    "name": "Force 720 Rage",
+    "id": 11149,
+    "slug": "force-720-rage"
+  },
+  {
+    "name": "Force Challenger 800",
+    "id": 10651,
+    "slug": "force-challenger-800"
+  },
+  {
+    "name": "GL 250",
+    "id": 10666,
+    "slug": "gl-250"
+  },
+  {
+    "name": "GL 601 Ultra",
+    "id": 10667,
+    "slug": "gl-601-ultra"
+  },
+  {
+    "name": "GL 801 Ultra",
+    "id": 10668,
+    "slug": "gl-801-ultra"
+  },
+  {
+    "name": "GP 301",
+    "id": 10664,
+    "slug": "gp-301"
+  },
+  {
+    "name": "GP 601 Ultra",
+    "id": 10665,
+    "slug": "gp-601-ultra"
+  },
+  {
+    "name": "GX Cruiser 320",
+    "id": 10748,
+    "slug": "gx-cruiser-320"
+  },
+  {
+    "name": "Junior 200 pro",
+    "id": 10654,
+    "slug": "junior-200-pro"
+  },
+  {
+    "name": "Junior 250",
+    "id": 10655,
+    "slug": "junior-250"
+  },
+  {
+    "name": "Power Max 140 mini",
+    "id": 10677,
+    "slug": "power-max-140-mini"
+  },
+  {
+    "name": "Power Max 145",
+    "id": 10676,
+    "slug": "power-max-145"
+  },
+  {
+    "name": "Power Max 190",
+    "id": 10674,
+    "slug": "power-max-190"
+  },
+  {
+    "name": "Power max 250",
+    "id": 10671,
+    "slug": "power-max-250"
+  },
+  {
+    "name": "Power Max 300 air",
+    "id": 10850,
+    "slug": "power-max-300-air"
+  },
+  {
+    "name": "Power max 320",
+    "id": 10672,
+    "slug": "power-max-320"
+  },
+  {
+    "name": "Power Max 330",
+    "id": 10859,
+    "slug": "power-max-330"
+  },
+  {
+    "name": "Power Max CB280RL",
+    "id": 10851,
+    "slug": "power-max-cb280rl"
+  },
+  {
+    "name": "Power Max CB300RL",
+    "id": 10852,
+    "slug": "power-max-cb300rl"
+  },
+  {
+    "name": "Predator 420 2 seat",
+    "id": 10658,
+    "slug": "predator-420-2-seat"
+  },
+  {
+    "name": "Predator 900 2S",
+    "id": 10656,
+    "slug": "predator-900-2s"
+  },
+  {
+    "name": "Predator 900 4S",
+    "id": 10657,
+    "slug": "predator-900-4s"
+  },
+  {
+    "name": "Ranger 1000",
+    "id": 10652,
+    "slug": "ranger-1000"
+  },
+  {
+    "name": "RR 240 Ultra",
+    "id": 10660,
+    "slug": "rr-240-ultra"
+  },
+  {
+    "name": "RR 351",
+    "id": 10659,
+    "slug": "rr-351"
+  },
+  {
+    "name": "RR 801",
+    "id": 10661,
+    "slug": "rr-801"
+  },
+  {
+    "name": "RST 240",
+    "id": 10663,
+    "slug": "rst-240"
+  },
+  {
+    "name": "RST 501 Ultra",
+    "id": 10662,
+    "slug": "rst-501-ultra"
+  },
+  {
+    "name": "S380 1250 HP8 Max",
+    "id": 11033,
+    "slug": "s380-1250-hp8-max"
+  },
+  {
+    "name": "S500 1450 HP18 Enduro",
+    "id": 11034,
+    "slug": "s500-1450-hp18-enduro"
+  },
+  {
+    "name": "S500 1450 HP20 Enduro",
+    "id": 11035,
+    "slug": "s500-1450-hp20-enduro"
+  },
+  {
+    "name": "SE600 1450 HP23 Enduro",
+    "id": 11036,
+    "slug": "se600-1450-hp23-enduro"
+  },
+  {
+    "name": "SE600RR 1450 HP23 Enduro",
+    "id": 11037,
+    "slug": "se600rr-1450-hp23-enduro"
+  },
+  {
+    "name": "SHP-1000",
+    "id": 11048,
+    "slug": "shp-1000"
+  },
+  {
+    "name": "SHP-680 Luxe",
+    "id": 11038,
+    "slug": "shp-680-luxe"
+  },
+  {
+    "name": "SHP-880",
+    "id": 11039,
+    "slug": "shp-880"
+  },
+  {
+    "name": "SN-280",
+    "id": 11040,
+    "slug": "sn-280"
+  },
+  {
+    "name": "SN-380",
+    "id": 11041,
+    "slug": "sn-380"
+  },
+  {
+    "name": "SN-480 Ultra",
+    "id": 11047,
+    "slug": "sn-480-ultra"
+  },
+  {
+    "name": "SN-500",
+    "id": 11042,
+    "slug": "sn-500"
+  },
+  {
+    "name": "SN-650 Tafgai",
+    "id": 11043,
+    "slug": "sn-650-tafgai"
+  },
+  {
+    "name": "Sport 230",
+    "id": 10847,
+    "slug": "sport-230"
+  },
+  {
+    "name": "Sport 240",
+    "id": 10848,
+    "slug": "sport-240"
+  },
+  {
+    "name": "Sport 250",
+    "id": 10669,
+    "slug": "sport-250"
+  },
+  {
+    "name": "Sport 280 PR",
+    "id": 10849,
+    "slug": "sport-280-pr"
+  },
+  {
+    "name": "Sport 300 air",
+    "id": 10670,
+    "slug": "sport-300-air"
+  },
+  {
+    "name": "Sport 320",
+    "id": 11156,
+    "slug": "sport-320"
+  },
+  {
+    "name": "TIGER",
+    "id": 11212,
+    "slug": "tiger"
+  },
+  {
+    "name": "Tour Enduro 300",
+    "id": 11023,
+    "slug": "tour-enduro-300"
+  },
+  {
+    "name": "Tour Enduro 310",
+    "id": 10675,
+    "slug": "tour-enduro-310"
+  },
+  {
+    "name": "XForce 1100 Sport",
+    "id": 11003,
+    "slug": "xforce-1100-sport"
+  },
+  {
+    "name": "XForce 320 Sport",
+    "id": 11002,
+    "slug": "xforce-320-sport"
+  }
+]

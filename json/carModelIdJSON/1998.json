@@ -1,0 +1,217 @@
+[
+  {
+    "name": "A1",
+    "id": 2000,
+    "slug": "a1"
+  },
+  {
+    "name": "A13",
+    "id": 5096,
+    "slug": "a13"
+  },
+  {
+    "name": "A19",
+    "id": 2629,
+    "slug": "a19"
+  },
+  {
+    "name": "A5",
+    "id": 2003,
+    "slug": "a5"
+  },
+  {
+    "name": "Amulet",
+    "id": 5515,
+    "slug": "amulet"
+  },
+  {
+    "name": "Arrizo 6",
+    "id": 10806,
+    "slug": "arrizo-6"
+  },
+  {
+    "name": "Arrizo 7",
+    "id": 2707,
+    "slug": "arrizo-7"
+  },
+  {
+    "name": "Arrizo 8",
+    "id": 10388,
+    "slug": "arrizo-8"
+  },
+  {
+    "name": "Cowin",
+    "id": 2002,
+    "slug": "cowin"
+  },
+  {
+    "name": "CrossEastar",
+    "id": 5157,
+    "slug": "crosseastar"
+  },
+  {
+    "name": "CrossEastar B14",
+    "id": 10037,
+    "slug": "crosseastar-b14"
+  },
+  {
+    "name": "Eastar",
+    "id": 5558,
+    "slug": "eastar"
+  },
+  {
+    "name": "EQ1",
+    "id": 10523,
+    "slug": "eq1"
+  },
+  {
+    "name": "EQ5",
+    "id": 10140,
+    "slug": "eq5"
+  },
+  {
+    "name": "Fora",
+    "id": 5263,
+    "slug": "fora"
+  },
+  {
+    "name": "Fulwin X3",
+    "id": 11061,
+    "slug": "fulwin-x3"
+  },
+  {
+    "name": "Fulwin X3 Plus",
+    "id": 11062,
+    "slug": "fulwin-x3-plus"
+  },
+  {
+    "name": "iCar 03",
+    "id": 10579,
+    "slug": "icar-03"
+  },
+  {
+    "name": "iCar 03T",
+    "id": 10870,
+    "slug": "icar-03t"
+  },
+  {
+    "name": "iCar V23",
+    "id": 10808,
+    "slug": "icar-v23"
+  },
+  {
+    "name": "Indis",
+    "id": 2679,
+    "slug": "indis"
+  },
+  {
+    "name": "Kimo",
+    "id": 5337,
+    "slug": "kimo"
+  },
+  {
+    "name": "M11",
+    "id": 2678,
+    "slug": "m11"
+  },
+  {
+    "name": "QQ",
+    "id": 1999,
+    "slug": "qq"
+  },
+  {
+    "name": "QQ6",
+    "id": 2029,
+    "slug": "qq6"
+  },
+  {
+    "name": "Tiggo",
+    "id": 2005,
+    "slug": "tiggo"
+  },
+  {
+    "name": "Tiggo 2",
+    "id": 5934,
+    "slug": "tiggo-2"
+  },
+  {
+    "name": "Tiggo 3",
+    "id": 5929,
+    "slug": "tiggo-3"
+  },
+  {
+    "name": "Tiggo 3xe",
+    "id": 10684,
+    "slug": "tiggo-3xe"
+  },
+  {
+    "name": "Tiggo 4",
+    "id": 10066,
+    "slug": "tiggo-4"
+  },
+  {
+    "name": "Tiggo 4 Pro",
+    "id": 10331,
+    "slug": "tiggo-4-pro"
+  },
+  {
+    "name": "Tiggo 5",
+    "id": 5787,
+    "slug": "tiggo-5"
+  },
+  {
+    "name": "Tiggo 5x",
+    "id": 11002,
+    "slug": "tiggo-5x"
+  },
+  {
+    "name": "Tiggo 7",
+    "id": 10111,
+    "slug": "tiggo-7"
+  },
+  {
+    "name": "Tiggo 7 PRO",
+    "id": 10109,
+    "slug": "tiggo-7-pro"
+  },
+  {
+    "name": "Tiggo 7 Pro Max",
+    "id": 10406,
+    "slug": "tiggo-7-pro-max"
+  },
+  {
+    "name": "Tiggo 7L",
+    "id": 11005,
+    "slug": "tiggo-7l"
+  },
+  {
+    "name": "Tiggo 8",
+    "id": 10049,
+    "slug": "tiggo-8"
+  },
+  {
+    "name": "Tiggo 8 PRO",
+    "id": 10126,
+    "slug": "tiggo-8-pro"
+  },
+  {
+    "name": "Tiggo 8 PRO MAX",
+    "id": 10330,
+    "slug": "tiggo-8-pro-max"
+  },
+  {
+    "name": "Tiggo 9",
+    "id": 10700,
+    "slug": "tiggo-9"
+  },
+  {
+    "name": "V5",
+    "id": 2004,
+    "slug": "v5"
+  },
+  {
+    "name": "Very",
+    "id": 5300,
+    "slug": "very"
+  }
+]

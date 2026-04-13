@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Acclaim",
+    "id": 1013,
+    "slug": "acclaim"
+  },
+  {
+    "name": "Breeze",
+    "id": 1014,
+    "slug": "breeze"
+  },
+  {
+    "name": "Grand Voyager",
+    "id": 1015,
+    "slug": "grand-voyager"
+  },
+  {
+    "name": "Laser",
+    "id": 1016,
+    "slug": "laser"
+  },
+  {
+    "name": "Neon",
+    "id": 1017,
+    "slug": "neon"
+  },
+  {
+    "name": "Prowler",
+    "id": 1018,
+    "slug": "prowler"
+  },
+  {
+    "name": "Reliant",
+    "id": 1019,
+    "slug": "reliant"
+  },
+  {
+    "name": "Sundance",
+    "id": 1020,
+    "slug": "sundance"
+  },
+  {
+    "name": "Voyager",
+    "id": 1021,
+    "slug": "voyager"
+  }
+]

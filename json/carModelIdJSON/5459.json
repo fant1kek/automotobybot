@@ -1,0 +1,227 @@
+[
+  {
+    "name": "D1",
+    "id": 10633,
+    "slug": "d1"
+  },
+  {
+    "name": "Destroyer 05",
+    "id": 10707,
+    "slug": "destroyer-05"
+  },
+  {
+    "name": "Dolphin",
+    "id": 10272,
+    "slug": "dolphin"
+  },
+  {
+    "name": "e2",
+    "id": 10087,
+    "slug": "e2"
+  },
+  {
+    "name": "e3",
+    "id": 10088,
+    "slug": "e3"
+  },
+  {
+    "name": "e5",
+    "id": 10182,
+    "slug": "e5"
+  },
+  {
+    "name": "E6",
+    "id": 10002,
+    "slug": "e6"
+  },
+  {
+    "name": "e7",
+    "id": 10899,
+    "slug": "e7"
+  },
+  {
+    "name": "F0",
+    "id": 5460,
+    "slug": "f0"
+  },
+  {
+    "name": "F3",
+    "id": 5461,
+    "slug": "f3"
+  },
+  {
+    "name": "F6",
+    "id": 5462,
+    "slug": "f6"
+  },
+  {
+    "name": "Flyer",
+    "id": 5463,
+    "slug": "flyer"
+  },
+  {
+    "name": "Han",
+    "id": 10089,
+    "slug": "han"
+  },
+  {
+    "name": "Han L",
+    "id": 10845,
+    "slug": "han-l"
+  },
+  {
+    "name": "Qin",
+    "id": 10198,
+    "slug": "qin"
+  },
+  {
+    "name": "Qin L",
+    "id": 10838,
+    "slug": "qin-l"
+  },
+  {
+    "name": "Qin Plus DM",
+    "id": 10881,
+    "slug": "qin-plus-dm"
+  },
+  {
+    "name": "Qin Plus EV",
+    "id": 10880,
+    "slug": "qin-plus-ev"
+  },
+  {
+    "name": "S2",
+    "id": 10580,
+    "slug": "s2"
+  },
+  {
+    "name": "S6",
+    "id": 10234,
+    "slug": "s6"
+  },
+  {
+    "name": "Sea Lion 05 DM",
+    "id": 10840,
+    "slug": "sea-lion-05-dm"
+  },
+  {
+    "name": "Sea Lion 05 EV",
+    "id": 10839,
+    "slug": "sea-lion-05-ev"
+  },
+  {
+    "name": "Sea Lion 06 EV",
+    "id": 10956,
+    "slug": "sea-lion-06-ev"
+  },
+  {
+    "name": "Sea Lion 07",
+    "id": 10616,
+    "slug": "sea-lion-07"
+  },
+  {
+    "name": "Seagull",
+    "id": 10376,
+    "slug": "seagull"
+  },
+  {
+    "name": "Seal",
+    "id": 10273,
+    "slug": "seal"
+  },
+  {
+    "name": "Seal 05",
+    "id": 11023,
+    "slug": "seal-05"
+  },
+  {
+    "name": "Seal 06",
+    "id": 10736,
+    "slug": "seal-06"
+  },
+  {
+    "name": "Seal 06 GT",
+    "id": 10726,
+    "slug": "seal-06-gt"
+  },
+  {
+    "name": "Song",
+    "id": 10085,
+    "slug": "song"
+  },
+  {
+    "name": "Song L",
+    "id": 10514,
+    "slug": "song-l"
+  },
+  {
+    "name": "Song Max",
+    "id": 10481,
+    "slug": "song-max"
+  },
+  {
+    "name": "Song Plus DM",
+    "id": 10788,
+    "slug": "song-plus-dm"
+  },
+  {
+    "name": "Song Plus EV",
+    "id": 10164,
+    "slug": "song-plus-ev"
+  },
+  {
+    "name": "Song Pro",
+    "id": 10381,
+    "slug": "song-pro"
+  },
+  {
+    "name": "Tang",
+    "id": 10018,
+    "slug": "tang"
+  },
+  {
+    "name": "Tang L",
+    "id": 10844,
+    "slug": "tang-l"
+  },
+  {
+    "name": "Xia",
+    "id": 10796,
+    "slug": "xia"
+  },
+  {
+    "name": "Yangwang U7",
+    "id": 10932,
+    "slug": "yangwang-u7"
+  },
+  {
+    "name": "Yangwang U8",
+    "id": 10475,
+    "slug": "yangwang-u8"
+  },
+  {
+    "name": "Yangwang U9",
+    "id": 10636,
+    "slug": "yangwang-u9"
+  },
+  {
+    "name": "Yuan",
+    "id": 10040,
+    "slug": "yuan"
+  },
+  {
+    "name": "Yuan Plus",
+    "id": 10262,
+    "slug": "yuan-plus"
+  },
+  {
+    "name": "Yuan Pro",
+    "id": 10142,
+    "slug": "yuan-pro"
+  },
+  {
+    "name": "Yuan Up",
+    "id": 10586,
+    "slug": "yuan-up"
+  }
+]

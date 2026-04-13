@@ -1,0 +1,22 @@
+[
+  {
+    "name": "S51",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2791,
+    "yearFrom": 2013,
+    "yearTo": 2019,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

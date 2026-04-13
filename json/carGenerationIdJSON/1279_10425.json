@@ -1,0 +1,25 @@
+[
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 13070,
+    "yearFrom": 2013,
+    "carBodyTypes": [
+      {
+        "name": "пикап",
+        "id": 8
+      },
+      {
+        "name": "легковой фургон",
+        "id": 20
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

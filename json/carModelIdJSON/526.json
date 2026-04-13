@@ -1,0 +1,77 @@
+[
+  {
+    "name": "E-Pace",
+    "id": 5988,
+    "slug": "e-pace"
+  },
+  {
+    "name": "E-Type",
+    "id": 528,
+    "slug": "e-type"
+  },
+  {
+    "name": "F-Pace",
+    "id": 5291,
+    "slug": "f-pace"
+  },
+  {
+    "name": "F-Type",
+    "id": 2713,
+    "slug": "f-type"
+  },
+  {
+    "name": "I-Pace",
+    "id": 5925,
+    "slug": "i-pace"
+  },
+  {
+    "name": "S-Type",
+    "id": 529,
+    "slug": "s-type"
+  },
+  {
+    "name": "X-Type",
+    "id": 531,
+    "slug": "x-type"
+  },
+  {
+    "name": "XE",
+    "id": 2697,
+    "slug": "xe"
+  },
+  {
+    "name": "XF",
+    "id": 2095,
+    "slug": "xf"
+  },
+  {
+    "name": "XFR",
+    "id": 10631,
+    "slug": "xfr"
+  },
+  {
+    "name": "XJ",
+    "id": 532,
+    "slug": "xj"
+  },
+  {
+    "name": "XJR",
+    "id": 536,
+    "slug": "xjr"
+  },
+  {
+    "name": "XJS",
+    "id": 537,
+    "slug": "xjs"
+  },
+  {
+    "name": "XK",
+    "id": 5624,
+    "slug": "xk"
+  },
+  {
+    "name": "XKR",
+    "id": 539,
+    "slug": "xkr"
+  }
+]

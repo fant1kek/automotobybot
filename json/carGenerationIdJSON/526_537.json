@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Series 3",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1078,
+    "yearFrom": 1991,
+    "yearTo": 1996,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "Series 2",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3796,
+    "yearFrom": 1981,
+    "yearTo": 1991,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "Series 1",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3795,
+    "yearFrom": 1975,
+    "yearTo": 1981,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

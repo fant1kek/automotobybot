@@ -1,0 +1,61 @@
+[
+  {
+    "name": "II ",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4962,
+    "yearFrom": 2018,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2782,
+    "yearFrom": 2013,
+    "yearTo": 2019,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2783,
+    "yearFrom": 2010,
+    "yearTo": 2013,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

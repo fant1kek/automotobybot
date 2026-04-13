@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Avenger",
+    "id": 11017,
+    "slug": "avenger"
+  },
+  {
+    "name": "Cherokee",
+    "id": 541,
+    "slug": "cherokee"
+  },
+  {
+    "name": "Commander",
+    "id": 2200,
+    "slug": "commander"
+  },
+  {
+    "name": "Compass",
+    "id": 1973,
+    "slug": "compass"
+  },
+  {
+    "name": "Gladiator",
+    "id": 10267,
+    "slug": "gladiator"
+  },
+  {
+    "name": "Grand Cherokee",
+    "id": 542,
+    "slug": "grand-cherokee"
+  },
+  {
+    "name": "Liberty",
+    "id": 543,
+    "slug": "liberty"
+  },
+  {
+    "name": "Patriot",
+    "id": 2354,
+    "slug": "patriot"
+  },
+  {
+    "name": "Renegade",
+    "id": 5008,
+    "slug": "renegade"
+  },
+  {
+    "name": "Wagoneer",
+    "id": 10219,
+    "slug": "wagoneer"
+  },
+  {
+    "name": "Wrangler",
+    "id": 544,
+    "slug": "wrangler"
+  }
+]

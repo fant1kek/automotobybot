@@ -1,0 +1,21 @@
+[
+  {
+    "name": "G70",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 13153,
+    "yearFrom": 2022,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

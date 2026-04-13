@@ -1,0 +1,47 @@
+[
+  {
+    "name": "200 Wild Track",
+    "id": 11221,
+    "slug": "200-wild-track"
+  },
+  {
+    "name": "KTM-01",
+    "id": 10752,
+    "slug": "ktm-01"
+  },
+  {
+    "name": "MAX 300 X",
+    "id": 10709,
+    "slug": "max-300-x"
+  },
+  {
+    "name": "MX 250 KKE",
+    "id": 10968,
+    "slug": "mx-250-kke"
+  },
+  {
+    "name": "Select 250CC",
+    "id": 10796,
+    "slug": "select-250cc"
+  },
+  {
+    "name": "STRIKER 500 MAX",
+    "id": 10710,
+    "slug": "striker-500-max"
+  },
+  {
+    "name": "STRIKER 700 EFI",
+    "id": 11225,
+    "slug": "striker-700-efi"
+  },
+  {
+    "name": "XT-50",
+    "id": 10969,
+    "slug": "xt-50"
+  },
+  {
+    "name": "Маугли 50 MAX",
+    "id": 10924,
+    "slug": "maugli-50-max"
+  }
+]

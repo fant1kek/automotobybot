@@ -1,0 +1,97 @@
+[
+  {
+    "name": "America",
+    "id": 4396,
+    "slug": "america"
+  },
+  {
+    "name": "Bonneville",
+    "id": 4397,
+    "slug": "bonneville"
+  },
+  {
+    "name": "Daytona",
+    "id": 4398,
+    "slug": "daytona"
+  },
+  {
+    "name": "Rocket 3",
+    "id": 10144,
+    "slug": "rocket-3"
+  },
+  {
+    "name": "Rocket III",
+    "id": 4399,
+    "slug": "rocket-iii"
+  },
+  {
+    "name": "Scrambler",
+    "id": 4400,
+    "slug": "scrambler"
+  },
+  {
+    "name": "Speed 400",
+    "id": 10720,
+    "slug": "speed-400"
+  },
+  {
+    "name": "Speed Triple",
+    "id": 4401,
+    "slug": "speed-triple"
+  },
+  {
+    "name": "Speed Twin",
+    "id": 10036,
+    "slug": "speed-twin"
+  },
+  {
+    "name": "Speedmaster",
+    "id": 4402,
+    "slug": "speedmaster"
+  },
+  {
+    "name": "Sprint",
+    "id": 4403,
+    "slug": "sprint"
+  },
+  {
+    "name": "Street Triple",
+    "id": 4404,
+    "slug": "street-triple"
+  },
+  {
+    "name": "Street Twin",
+    "id": 5752,
+    "slug": "street-twin"
+  },
+  {
+    "name": "Thruxton",
+    "id": 4405,
+    "slug": "thruxton"
+  },
+  {
+    "name": "Thunderbird",
+    "id": 4406,
+    "slug": "thunderbird"
+  },
+  {
+    "name": "Tiger",
+    "id": 4407,
+    "slug": "tiger"
+  },
+  {
+    "name": "Trident 660",
+    "id": 10052,
+    "slug": "trident-660"
+  },
+  {
+    "name": "Trophy",
+    "id": 4408,
+    "slug": "trophy"
+  },
+  {
+    "name": "TT",
+    "id": 4409,
+    "slug": "tt"
+  }
+]

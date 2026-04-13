@@ -1,0 +1,74 @@
+[
+  {
+    "name": "C",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4379,
+    "yearFrom": 1978,
+    "yearTo": 1982,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "B",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4378,
+    "yearFrom": 1972,
+    "yearTo": 1978,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "A",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4377,
+    "yearFrom": 1967,
+    "yearTo": 1971,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

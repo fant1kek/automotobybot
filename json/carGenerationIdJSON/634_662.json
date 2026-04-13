@@ -1,0 +1,162 @@
+[
+  {
+    "name": "HE",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3316,
+    "yearFrom": 1996,
+    "yearTo": 1997,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "HD",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3315,
+    "yearFrom": 1991,
+    "yearTo": 1995,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "HC",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3314,
+    "yearFrom": 1986,
+    "yearTo": 1991,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "HB",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3313,
+    "yearFrom": 1982,
+    "yearTo": 1986,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "LA4",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3312,
+    "yearFrom": 1978,
+    "yearTo": 1981,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "LA3",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3311,
+    "yearFrom": 1976,
+    "yearTo": 1977,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "LA2",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3310,
+    "yearFrom": 1973,
+    "yearTo": 1976,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

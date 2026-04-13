@@ -1,0 +1,47 @@
+[
+  {
+    "name": "ATV",
+    "id": 3540,
+    "slug": "atv"
+  },
+  {
+    "name": "Forge",
+    "id": 3541,
+    "slug": "forge"
+  },
+  {
+    "name": "GUARDIAN 750 L",
+    "id": 11210,
+    "slug": "guardian-750-l"
+  },
+  {
+    "name": "HS",
+    "id": 3542,
+    "slug": "hs"
+  },
+  {
+    "name": "Sector",
+    "id": 3543,
+    "slug": "sector"
+  },
+  {
+    "name": "Strike",
+    "id": 3544,
+    "slug": "strike"
+  },
+  {
+    "name": "Tactic",
+    "id": 3545,
+    "slug": "tactic"
+  },
+  {
+    "name": "UTV",
+    "id": 3547,
+    "slug": "utv"
+  },
+  {
+    "name": "Vetturino",
+    "id": 3546,
+    "slug": "vetturino"
+  }
+]

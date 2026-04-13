@@ -1,0 +1,57 @@
+[
+  {
+    "name": "AWO",
+    "id": 4208,
+    "slug": "awo"
+  },
+  {
+    "name": "Habicht",
+    "id": 4209,
+    "slug": "habicht"
+  },
+  {
+    "name": "KR",
+    "id": 4210,
+    "slug": "kr"
+  },
+  {
+    "name": "S",
+    "id": 4211,
+    "slug": "s"
+  },
+  {
+    "name": "Schikra",
+    "id": 4212,
+    "slug": "schikra"
+  },
+  {
+    "name": "Schwalbe",
+    "id": 4213,
+    "slug": "schwalbe"
+  },
+  {
+    "name": "SL",
+    "id": 4214,
+    "slug": "sl"
+  },
+  {
+    "name": "Spatz",
+    "id": 4215,
+    "slug": "spatz"
+  },
+  {
+    "name": "Sperber",
+    "id": 4216,
+    "slug": "sperber"
+  },
+  {
+    "name": "SR",
+    "id": 4217,
+    "slug": "sr"
+  },
+  {
+    "name": "Star",
+    "id": 4218,
+    "slug": "star"
+  }
+]

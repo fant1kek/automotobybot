@@ -1,0 +1,22 @@
+[
+  {
+    "name": "937",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 26,
+    "yearFrom": 2003,
+    "yearTo": 2010,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

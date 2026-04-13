@@ -1,0 +1,49 @@
+[
+  {
+    "name": "W420",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12402,
+    "yearFrom": 2021,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      },
+      {
+        "name": "легковой фургон",
+        "id": 20
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "W415",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1444,
+    "yearFrom": 2012,
+    "yearTo": 2021,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      },
+      {
+        "name": "легковой фургон",
+        "id": 20
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

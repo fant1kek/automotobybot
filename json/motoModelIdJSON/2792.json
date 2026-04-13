@@ -1,0 +1,82 @@
+[
+  {
+    "name": "ATV",
+    "id": 3690,
+    "slug": "atv"
+  },
+  {
+    "name": "Breton",
+    "id": 3691,
+    "slug": "breton"
+  },
+  {
+    "name": "Caracal",
+    "id": 3692,
+    "slug": "caracal"
+  },
+  {
+    "name": "Cross",
+    "id": 3693,
+    "slug": "cross"
+  },
+  {
+    "name": "Diablo",
+    "id": 5411,
+    "slug": "diablo"
+  },
+  {
+    "name": "Edge",
+    "id": 3694,
+    "slug": "edge"
+  },
+  {
+    "name": "Elite",
+    "id": 3695,
+    "slug": "elite"
+  },
+  {
+    "name": "Enduro",
+    "id": 3696,
+    "slug": "enduro"
+  },
+  {
+    "name": "Leap",
+    "id": 5614,
+    "slug": "leap"
+  },
+  {
+    "name": "Racer",
+    "id": 3697,
+    "slug": "racer"
+  },
+  {
+    "name": "Revolt",
+    "id": 3698,
+    "slug": "revolt"
+  },
+  {
+    "name": "Seyhan",
+    "id": 3699,
+    "slug": "seyhan"
+  },
+  {
+    "name": "Tiger",
+    "id": 3700,
+    "slug": "tiger"
+  },
+  {
+    "name": "Tigrina",
+    "id": 3701,
+    "slug": "tigrina"
+  },
+  {
+    "name": "Windy",
+    "id": 3702,
+    "slug": "windy"
+  },
+  {
+    "name": "Zebra",
+    "id": 3703,
+    "slug": "zebra"
+  }
+]

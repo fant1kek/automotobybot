@@ -1,0 +1,127 @@
+[
+  {
+    "name": "ATV",
+    "id": 3943,
+    "slug": "atv"
+  },
+  {
+    "name": "Batman",
+    "id": 3944,
+    "slug": "batman"
+  },
+  {
+    "name": "Bird",
+    "id": 3945,
+    "slug": "bird"
+  },
+  {
+    "name": "Blaster",
+    "id": 3946,
+    "slug": "blaster"
+  },
+  {
+    "name": "Booster",
+    "id": 3947,
+    "slug": "booster"
+  },
+  {
+    "name": "BW'S",
+    "id": 3948,
+    "slug": "bw-s"
+  },
+  {
+    "name": "Classic",
+    "id": 3949,
+    "slug": "classic"
+  },
+  {
+    "name": "F22",
+    "id": 3950,
+    "slug": "f22"
+  },
+  {
+    "name": "F35",
+    "id": 3951,
+    "slug": "f35"
+  },
+  {
+    "name": "Falcon",
+    "id": 3952,
+    "slug": "falcon"
+  },
+  {
+    "name": "Fantom",
+    "id": 3953,
+    "slug": "fantom"
+  },
+  {
+    "name": "Jet",
+    "id": 3954,
+    "slug": "jet"
+  },
+  {
+    "name": "JXR",
+    "id": 3955,
+    "slug": "jxr"
+  },
+  {
+    "name": "Matrix",
+    "id": 3956,
+    "slug": "matrix"
+  },
+  {
+    "name": "Roar",
+    "id": 3957,
+    "slug": "roar"
+  },
+  {
+    "name": "Shift",
+    "id": 3958,
+    "slug": "shift"
+  },
+  {
+    "name": "Splash",
+    "id": 3959,
+    "slug": "splash"
+  },
+  {
+    "name": "Street",
+    "id": 3960,
+    "slug": "street"
+  },
+  {
+    "name": "Town",
+    "id": 3961,
+    "slug": "town"
+  },
+  {
+    "name": "Vector",
+    "id": 3962,
+    "slug": "vector"
+  },
+  {
+    "name": "Viper",
+    "id": 3963,
+    "slug": "viper"
+  },
+  {
+    "name": "X1",
+    "id": 3964,
+    "slug": "x1"
+  },
+  {
+    "name": "XR",
+    "id": 3965,
+    "slug": "xr"
+  },
+  {
+    "name": "XT",
+    "id": 3966,
+    "slug": "xt"
+  },
+  {
+    "name": "Zoom",
+    "id": 3967,
+    "slug": "zoom"
+  }
+]

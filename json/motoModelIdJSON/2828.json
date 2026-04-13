@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Adventure",
+    "id": 4055,
+    "slug": "adventure"
+  },
+  {
+    "name": "Assault",
+    "id": 4056,
+    "slug": "assault"
+  },
+  {
+    "name": "Dragon",
+    "id": 4057,
+    "slug": "dragon"
+  },
+  {
+    "name": "Edge",
+    "id": 4058,
+    "slug": "edge"
+  },
+  {
+    "name": "Fusion",
+    "id": 4059,
+    "slug": "fusion"
+  },
+  {
+    "name": "General ",
+    "id": 10195,
+    "slug": "general"
+  },
+  {
+    "name": "Hawkeye",
+    "id": 4060,
+    "slug": "hawkeye"
+  },
+  {
+    "name": "Indy",
+    "id": 4061,
+    "slug": "indy"
+  },
+  {
+    "name": "IQ",
+    "id": 4062,
+    "slug": "iq"
+  },
+  {
+    "name": "Magnum",
+    "id": 4063,
+    "slug": "magnum"
+  },
+  {
+    "name": "Outlaw",
+    "id": 4064,
+    "slug": "outlaw"
+  },
+  {
+    "name": "Phoenix",
+    "id": 4065,
+    "slug": "phoenix"
+  },
+  {
+    "name": "Predator",
+    "id": 4067,
+    "slug": "predator"
+  },
+  {
+    "name": "ProX",
+    "id": 4066,
+    "slug": "prox"
+  },
+  {
+    "name": "Ranger",
+    "id": 4068,
+    "slug": "ranger"
+  },
+  {
+    "name": "RMK",
+    "id": 4069,
+    "slug": "rmk"
+  },
+  {
+    "name": "Rush",
+    "id": 4070,
+    "slug": "rush"
+  },
+  {
+    "name": "RZR",
+    "id": 4071,
+    "slug": "rzr"
+  },
+  {
+    "name": "Sawtooth",
+    "id": 4072,
+    "slug": "sawtooth"
+  },
+  {
+    "name": "Scrambler",
+    "id": 4073,
+    "slug": "scrambler"
+  },
+  {
+    "name": "Shift",
+    "id": 4074,
+    "slug": "shift"
+  },
+  {
+    "name": "Slingshot",
+    "id": 10331,
+    "slug": "slingshot"
+  },
+  {
+    "name": "Sportsman",
+    "id": 4075,
+    "slug": "sportsman"
+  },
+  {
+    "name": "Switchback",
+    "id": 4076,
+    "slug": "switchback"
+  },
+  {
+    "name": "Titan",
+    "id": 10273,
+    "slug": "titan"
+  },
+  {
+    "name": "Trail Blazer",
+    "id": 4077,
+    "slug": "trail-blazer"
+  },
+  {
+    "name": "Trail Boss",
+    "id": 4078,
+    "slug": "trail-boss"
+  },
+  {
+    "name": "Trail Touring",
+    "id": 4079,
+    "slug": "trail-touring"
+  },
+  {
+    "name": "Transport",
+    "id": 4080,
+    "slug": "transport"
+  },
+  {
+    "name": "Widetrak",
+    "id": 4081,
+    "slug": "widetrak"
+  },
+  {
+    "name": "Xpedition",
+    "id": 4082,
+    "slug": "xpedition"
+  },
+  {
+    "name": "Xplorer",
+    "id": 4083,
+    "slug": "xplorer"
+  }
+]

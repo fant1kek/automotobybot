@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Beta",
+    "id": 573,
+    "slug": "beta"
+  },
+  {
+    "name": "Dedra",
+    "id": 574,
+    "slug": "dedra"
+  },
+  {
+    "name": "Delta",
+    "id": 575,
+    "slug": "delta"
+  },
+  {
+    "name": "Gamma",
+    "id": 576,
+    "slug": "gamma"
+  },
+  {
+    "name": "Kappa",
+    "id": 578,
+    "slug": "kappa"
+  },
+  {
+    "name": "Lybra",
+    "id": 579,
+    "slug": "lybra"
+  },
+  {
+    "name": "Musa",
+    "id": 2368,
+    "slug": "musa"
+  },
+  {
+    "name": "Phedra",
+    "id": 1915,
+    "slug": "phedra"
+  },
+  {
+    "name": "Prisma",
+    "id": 580,
+    "slug": "prisma"
+  },
+  {
+    "name": "Thema",
+    "id": 581,
+    "slug": "thema"
+  },
+  {
+    "name": "Thesis",
+    "id": 1558,
+    "slug": "thesis"
+  },
+  {
+    "name": "Trevi",
+    "id": 5627,
+    "slug": "trevi"
+  },
+  {
+    "name": "Voyager",
+    "id": 5864,
+    "slug": "voyager"
+  },
+  {
+    "name": "Y10",
+    "id": 5982,
+    "slug": "y10"
+  },
+  {
+    "name": "Ypsilon",
+    "id": 5628,
+    "slug": "ypsilon"
+  },
+  {
+    "name": "Zeta",
+    "id": 5525,
+    "slug": "zeta"
+  }
+]

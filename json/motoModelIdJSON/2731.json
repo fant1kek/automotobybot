@@ -1,0 +1,167 @@
+[
+  {
+    "name": "AF1",
+    "id": 3104,
+    "slug": "af1"
+  },
+  {
+    "name": "Atlantic",
+    "id": 3105,
+    "slug": "atlantic"
+  },
+  {
+    "name": "Caponord",
+    "id": 3106,
+    "slug": "caponord"
+  },
+  {
+    "name": "Classic",
+    "id": 3107,
+    "slug": "classic"
+  },
+  {
+    "name": "Dorsoduro",
+    "id": 3108,
+    "slug": "dorsoduro"
+  },
+  {
+    "name": "ETX",
+    "id": 3109,
+    "slug": "etx"
+  },
+  {
+    "name": "Leonardo",
+    "id": 3110,
+    "slug": "leonardo"
+  },
+  {
+    "name": "Mana 850",
+    "id": 3111,
+    "slug": "mana-850"
+  },
+  {
+    "name": "Mojito",
+    "id": 3112,
+    "slug": "mojito"
+  },
+  {
+    "name": "Moto 6.5",
+    "id": 3113,
+    "slug": "moto-6-5"
+  },
+  {
+    "name": "MX",
+    "id": 3114,
+    "slug": "mx"
+  },
+  {
+    "name": "MXV",
+    "id": 3115,
+    "slug": "mxv"
+  },
+  {
+    "name": "Pegaso",
+    "id": 3116,
+    "slug": "pegaso"
+  },
+  {
+    "name": "RC",
+    "id": 3117,
+    "slug": "rc"
+  },
+  {
+    "name": "Red Rose",
+    "id": 5961,
+    "slug": "red-rose"
+  },
+  {
+    "name": "RS",
+    "id": 3118,
+    "slug": "rs"
+  },
+  {
+    "name": "RS4",
+    "id": 3119,
+    "slug": "rs4"
+  },
+  {
+    "name": "RST",
+    "id": 3120,
+    "slug": "rst"
+  },
+  {
+    "name": "RSV",
+    "id": 3121,
+    "slug": "rsv"
+  },
+  {
+    "name": "RSV4",
+    "id": 3122,
+    "slug": "rsv4"
+  },
+  {
+    "name": "RX",
+    "id": 3123,
+    "slug": "rx"
+  },
+  {
+    "name": "RXV",
+    "id": 3124,
+    "slug": "rxv"
+  },
+  {
+    "name": "Scarabeo",
+    "id": 3125,
+    "slug": "scarabeo"
+  },
+  {
+    "name": "Shiver",
+    "id": 3126,
+    "slug": "shiver"
+  },
+  {
+    "name": "SL",
+    "id": 3127,
+    "slug": "sl"
+  },
+  {
+    "name": "Sonic",
+    "id": 3128,
+    "slug": "sonic"
+  },
+  {
+    "name": "SportCity",
+    "id": 3129,
+    "slug": "sportcity"
+  },
+  {
+    "name": "SR",
+    "id": 3130,
+    "slug": "sr"
+  },
+  {
+    "name": "SRV",
+    "id": 3131,
+    "slug": "srv"
+  },
+  {
+    "name": "SX",
+    "id": 3132,
+    "slug": "sx"
+  },
+  {
+    "name": "SXV",
+    "id": 3133,
+    "slug": "sxv"
+  },
+  {
+    "name": "Tuareg",
+    "id": 3134,
+    "slug": "tuareg"
+  },
+  {
+    "name": "Tuono",
+    "id": 3135,
+    "slug": "tuono"
+  }
+]

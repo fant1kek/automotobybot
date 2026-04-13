@@ -1,0 +1,62 @@
+[
+  {
+    "name": "ET",
+    "id": 4436,
+    "slug": "et"
+  },
+  {
+    "name": "Granturismo",
+    "id": 4437,
+    "slug": "granturismo"
+  },
+  {
+    "name": "GT",
+    "id": 4438,
+    "slug": "gt"
+  },
+  {
+    "name": "GTS",
+    "id": 4439,
+    "slug": "gts"
+  },
+  {
+    "name": "GTV",
+    "id": 4440,
+    "slug": "gtv"
+  },
+  {
+    "name": "LX",
+    "id": 4441,
+    "slug": "lx"
+  },
+  {
+    "name": "LXV",
+    "id": 4442,
+    "slug": "lxv"
+  },
+  {
+    "name": "Primavera",
+    "id": 4443,
+    "slug": "primavera"
+  },
+  {
+    "name": "PX",
+    "id": 4444,
+    "slug": "px"
+  },
+  {
+    "name": "S",
+    "id": 4445,
+    "slug": "s"
+  },
+  {
+    "name": "Sprint",
+    "id": 4446,
+    "slug": "sprint"
+  },
+  {
+    "name": "Zafferano",
+    "id": 4447,
+    "slug": "zafferano"
+  }
+]

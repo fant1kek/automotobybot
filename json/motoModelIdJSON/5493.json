@@ -1,0 +1,47 @@
+[
+  {
+    "name": "EC",
+    "id": 5494,
+    "slug": "ec"
+  },
+  {
+    "name": "Halley",
+    "id": 5498,
+    "slug": "halley"
+  },
+  {
+    "name": "MC",
+    "id": 5500,
+    "slug": "mc"
+  },
+  {
+    "name": "Pampera",
+    "id": 5501,
+    "slug": "pampera"
+  },
+  {
+    "name": "Raga Factory Replica",
+    "id": 5497,
+    "slug": "raga-factory-replica"
+  },
+  {
+    "name": "SM",
+    "id": 5499,
+    "slug": "sm"
+  },
+  {
+    "name": "TX",
+    "id": 5495,
+    "slug": "tx"
+  },
+  {
+    "name": "TXT",
+    "id": 5496,
+    "slug": "txt"
+  },
+  {
+    "name": "Wild HP",
+    "id": 5502,
+    "slug": "wild-hp"
+  }
+]

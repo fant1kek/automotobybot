@@ -1,0 +1,24 @@
+const mongoose = require('mongoose');
+
+const carSubscriptionSchema = new mongoose.Schema({
+    subId: { type: String, required: true },
+    brandName: String,
+    brandId: Number,
+    modelName: String,
+    modelId: Number,
+    generationName: String,
+    generationId: Number,
+    price: Number,
+    type: { type: String, enum: ['car', 'moto'], default: 'car' },
+    updatedAt: { type: Date, default: Date.now }
+});
+
+const userSchema = new mongoose.Schema({
+    userId: { type: Number, required: true, unique: true, index: true },
+    isAdmin: { type: Boolean, default: false },
+    isBanned: { type: Boolean, default: false },
+    isBlocked: { type: Boolean, default: false },
+    subscriptions: [carSubscriptionSchema]
+});
+
+module.exports = mongoose.models.User || mongoose.model('User', userSchema);

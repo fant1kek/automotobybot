@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Black Classic",
+    "id": 4490,
+    "slug": "black-classic"
+  },
+  {
+    "name": "Black Magic",
+    "id": 4491,
+    "slug": "black-magic"
+  },
+  {
+    "name": "Cafe Racer 05",
+    "id": 4492,
+    "slug": "cafe-racer-05"
+  },
+  {
+    "name": "Charade Racing",
+    "id": 4493,
+    "slug": "charade-racing"
+  },
+  {
+    "name": "Noveau Roadster",
+    "id": 4494,
+    "slug": "noveau-roadster"
+  },
+  {
+    "name": "Roadster",
+    "id": 4495,
+    "slug": "roadster"
+  },
+  {
+    "name": "Scrambler",
+    "id": 4496,
+    "slug": "scrambler"
+  },
+  {
+    "name": "Street Scrambler",
+    "id": 4497,
+    "slug": "street-scrambler"
+  },
+  {
+    "name": "VX-10",
+    "id": 4498,
+    "slug": "vx-10"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "name": "I",
+    "hasSevenSeats": true,
+    "hasSixSeats": true,
+    "id": 13236,
+    "yearFrom": 2022,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Adventure",
+    "id": 3279,
+    "slug": "adventure"
+  },
+  {
+    "name": "Alpine",
+    "id": 3280,
+    "slug": "alpine"
+  },
+  {
+    "name": "Expedition",
+    "id": 3281,
+    "slug": "expedition"
+  },
+  {
+    "name": "Freeride",
+    "id": 3283,
+    "slug": "freeride"
+  },
+  {
+    "name": "Ranger",
+    "id": 3287,
+    "slug": "ranger"
+  }
+]

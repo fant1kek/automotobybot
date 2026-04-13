@@ -1,0 +1,22 @@
+[
+  {
+    "name": "JU30",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1623,
+    "yearFrom": 1999,
+    "yearTo": 2003,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

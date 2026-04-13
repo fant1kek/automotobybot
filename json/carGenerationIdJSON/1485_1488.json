@@ -1,0 +1,22 @@
+[
+  {
+    "name": "GTS",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2854,
+    "yearFrom": 1977,
+    "yearTo": 1995,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

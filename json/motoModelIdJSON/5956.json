@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Endurance 300 EFI",
+    "id": 10634,
+    "slug": "endurance-300-efi"
+  },
+  {
+    "name": "Endurance 300 X EFI",
+    "id": 10633,
+    "slug": "endurance-300-x-efi"
+  },
+  {
+    "name": "Endurance 450 EFI",
+    "id": 10635,
+    "slug": "endurance-450-efi"
+  },
+  {
+    "name": "Fun Station 200",
+    "id": 10959,
+    "slug": "fun-station-200"
+  },
+  {
+    "name": "Gaudi",
+    "id": 5957,
+    "slug": "gaudi"
+  },
+  {
+    "name": "GAUDI 300",
+    "id": 10629,
+    "slug": "gaudi-300"
+  },
+  {
+    "name": "Hardcore",
+    "id": 10262,
+    "slug": "hardcore"
+  },
+  {
+    "name": "Hardcore 450",
+    "id": 10636,
+    "slug": "hardcore-450"
+  },
+  {
+    "name": "Hardcore 450 EFI",
+    "id": 10637,
+    "slug": "hardcore-450-efi"
+  },
+  {
+    "name": "Ibiza",
+    "id": 5958,
+    "slug": "ibiza"
+  },
+  {
+    "name": "IBIZA 300",
+    "id": 10628,
+    "slug": "ibiza-300"
+  },
+  {
+    "name": "Jumbo 125",
+    "id": 10391,
+    "slug": "jumbo-125"
+  },
+  {
+    "name": "Jumbo 150",
+    "id": 10446,
+    "slug": "jumbo-150"
+  },
+  {
+    "name": "Jumbo 150 pro",
+    "id": 10621,
+    "slug": "jumbo-150-pro"
+  },
+  {
+    "name": "KIDS 110",
+    "id": 10618,
+    "slug": "kids-110"
+  },
+  {
+    "name": "Palma",
+    "id": 10263,
+    "slug": "palma"
+  },
+  {
+    "name": "PALMA 250",
+    "id": 10623,
+    "slug": "palma-250"
+  },
+  {
+    "name": "PALMA 250 SE",
+    "id": 10622,
+    "slug": "palma-250-se"
+  },
+  {
+    "name": "PALMA 300",
+    "id": 10624,
+    "slug": "palma-300"
+  },
+  {
+    "name": "Race",
+    "id": 10261,
+    "slug": "race"
+  },
+  {
+    "name": "RACE 300",
+    "id": 10632,
+    "slug": "race-300"
+  },
+  {
+    "name": "RACE 300 AIR",
+    "id": 10630,
+    "slug": "race-300-air"
+  },
+  {
+    "name": "RACE 300 WAIF",
+    "id": 10631,
+    "slug": "race-300-waif"
+  },
+  {
+    "name": "Race Jumper 200",
+    "id": 10956,
+    "slug": "race-jumper-200"
+  },
+  {
+    "name": "Race Jumper 200 Max Power",
+    "id": 10958,
+    "slug": "race-jumper-200-max-power"
+  },
+  {
+    "name": "Race Jumper 200 SE",
+    "id": 10957,
+    "slug": "race-jumper-200-se"
+  },
+  {
+    "name": "Smart",
+    "id": 10229,
+    "slug": "smart"
+  },
+  {
+    "name": "SMART 125",
+    "id": 10619,
+    "slug": "smart-125"
+  },
+  {
+    "name": "SMART 150",
+    "id": 10620,
+    "slug": "smart-150"
+  },
+  {
+    "name": "Smart Max",
+    "id": 5959,
+    "slug": "smart-max"
+  },
+  {
+    "name": "SMART MAX 150",
+    "id": 10638,
+    "slug": "smart-max-150"
+  },
+  {
+    "name": "Super Max",
+    "id": 10290,
+    "slug": "super-max"
+  },
+  {
+    "name": "SUPER MAX 250",
+    "id": 10625,
+    "slug": "super-max-250"
+  },
+  {
+    "name": "SUPER MAX 300",
+    "id": 10626,
+    "slug": "super-max-300"
+  },
+  {
+    "name": "SUPER MAX 300 PRO",
+    "id": 10627,
+    "slug": "super-max-300-pro"
+  }
+]

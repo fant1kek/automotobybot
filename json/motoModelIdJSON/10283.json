@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Chinchilla",
+    "id": 10285,
+    "slug": "chinchilla"
+  },
+  {
+    "name": "DarkFlag 500",
+    "id": 11025,
+    "slug": "darkflag-500"
+  },
+  {
+    "name": "DarkFlag 950",
+    "id": 11237,
+    "slug": "darkflag-950"
+  },
+  {
+    "name": "Funrider",
+    "id": 10284,
+    "slug": "funrider"
+  },
+  {
+    "name": "LFC",
+    "id": 10286,
+    "slug": "lfc"
+  },
+  {
+    "name": "LFS 700",
+    "id": 11274,
+    "slug": "lfs-700"
+  },
+  {
+    "name": "Redstone 1000",
+    "id": 11267,
+    "slug": "redstone-1000"
+  },
+  {
+    "name": "Redstone 550",
+    "id": 11266,
+    "slug": "redstone-550"
+  },
+  {
+    "name": "Rock 300",
+    "id": 11215,
+    "slug": "rock-300"
+  }
+]

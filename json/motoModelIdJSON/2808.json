@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Bellagio",
+    "id": 3883,
+    "slug": "bellagio"
+  },
+  {
+    "name": "Breva",
+    "id": 3884,
+    "slug": "breva"
+  },
+  {
+    "name": "California",
+    "id": 3885,
+    "slug": "california"
+  },
+  {
+    "name": "Daytona",
+    "id": 3886,
+    "slug": "daytona"
+  },
+  {
+    "name": "Griso",
+    "id": 3887,
+    "slug": "griso"
+  },
+  {
+    "name": "Le Mans",
+    "id": 3888,
+    "slug": "le-mans"
+  },
+  {
+    "name": "Mille GT",
+    "id": 3889,
+    "slug": "mille-gt"
+  },
+  {
+    "name": "Nevada",
+    "id": 3890,
+    "slug": "nevada"
+  },
+  {
+    "name": "Norge",
+    "id": 3891,
+    "slug": "norge"
+  },
+  {
+    "name": "Quota",
+    "id": 3892,
+    "slug": "quota"
+  },
+  {
+    "name": "Stelvio",
+    "id": 3893,
+    "slug": "stelvio"
+  },
+  {
+    "name": "V",
+    "id": 3894,
+    "slug": "v"
+  }
+]

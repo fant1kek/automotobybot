@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Aion I60",
+    "id": 11064,
+    "slug": "aion-i60"
+  },
+  {
+    "name": "Aion LX",
+    "id": 10320,
+    "slug": "aion-lx"
+  },
+  {
+    "name": "Aion RT",
+    "id": 10810,
+    "slug": "aion-rt"
+  },
+  {
+    "name": "Aion S",
+    "id": 10247,
+    "slug": "aion-s"
+  },
+  {
+    "name": "Aion UT",
+    "id": 10964,
+    "slug": "aion-ut"
+  },
+  {
+    "name": "Aion V",
+    "id": 10591,
+    "slug": "aion-v"
+  },
+  {
+    "name": "Aion Y",
+    "id": 10132,
+    "slug": "aion-y"
+  },
+  {
+    "name": "Trumpchi Emkoo",
+    "id": 10442,
+    "slug": "trumpchi-emkoo"
+  },
+  {
+    "name": "Trumpchi GE3",
+    "id": 10146,
+    "slug": "trumpchi-ge3"
+  },
+  {
+    "name": "Trumpchi GS4",
+    "id": 10703,
+    "slug": "trumpchi-gs4"
+  },
+  {
+    "name": "Trumpchi GS8",
+    "id": 10443,
+    "slug": "trumpchi-gs8"
+  },
+  {
+    "name": "Trumpchi M6 Pro",
+    "id": 11016,
+    "slug": "trumpchi-m6-pro"
+  },
+  {
+    "name": "Trumpchi M8",
+    "id": 10444,
+    "slug": "trumpchi-m8"
+  },
+  {
+    "name": "Trumpchi S7",
+    "id": 10894,
+    "slug": "trumpchi-s7"
+  }
+]

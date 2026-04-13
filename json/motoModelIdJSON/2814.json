@@ -1,0 +1,27 @@
+[
+  {
+    "name": "EX",
+    "id": 3937,
+    "slug": "ex"
+  },
+  {
+    "name": "Grand Prix",
+    "id": 3938,
+    "slug": "grand-prix"
+  },
+  {
+    "name": "MX",
+    "id": 3939,
+    "slug": "mx"
+  },
+  {
+    "name": "TMX",
+    "id": 3940,
+    "slug": "tmx"
+  },
+  {
+    "name": "TXM",
+    "id": 3941,
+    "slug": "txm"
+  }
+]

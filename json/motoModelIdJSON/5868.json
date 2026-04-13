@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Asterix",
+    "id": 5871,
+    "slug": "asterix"
+  },
+  {
+    "name": "Cross",
+    "id": 5870,
+    "slug": "cross"
+  },
+  {
+    "name": "Ermak",
+    "id": 5886,
+    "slug": "ermak"
+  },
+  {
+    "name": "Offroad",
+    "id": 10147,
+    "slug": "offroad"
+  },
+  {
+    "name": "Optimus",
+    "id": 5883,
+    "slug": "optimus"
+  },
+  {
+    "name": "Phantom",
+    "id": 5885,
+    "slug": "phantom"
+  },
+  {
+    "name": "Sport",
+    "id": 5869,
+    "slug": "sport"
+  }
+]

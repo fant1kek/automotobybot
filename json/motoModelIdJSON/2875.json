@@ -1,0 +1,442 @@
+[
+  {
+    "name": "Aerox",
+    "id": 4562,
+    "slug": "aerox"
+  },
+  {
+    "name": "Apex",
+    "id": 4563,
+    "slug": "apex"
+  },
+  {
+    "name": "Aprio",
+    "id": 4564,
+    "slug": "aprio"
+  },
+  {
+    "name": "Axis",
+    "id": 4565,
+    "slug": "axis"
+  },
+  {
+    "name": "Beluga",
+    "id": 5536,
+    "slug": "beluga"
+  },
+  {
+    "name": "Big Bear",
+    "id": 5727,
+    "slug": "big-bear"
+  },
+  {
+    "name": "BJ",
+    "id": 5590,
+    "slug": "bj"
+  },
+  {
+    "name": "Blaster",
+    "id": 4566,
+    "slug": "blaster"
+  },
+  {
+    "name": "BT",
+    "id": 4567,
+    "slug": "bt"
+  },
+  {
+    "name": "BWS",
+    "id": 4568,
+    "slug": "bws"
+  },
+  {
+    "name": "Champ",
+    "id": 4569,
+    "slug": "champ"
+  },
+  {
+    "name": "CT50",
+    "id": 5575,
+    "slug": "ct50"
+  },
+  {
+    "name": "Cygnus",
+    "id": 4570,
+    "slug": "cygnus"
+  },
+  {
+    "name": "DT",
+    "id": 4572,
+    "slug": "dt"
+  },
+  {
+    "name": "Eagle",
+    "id": 4573,
+    "slug": "eagle"
+  },
+  {
+    "name": "FJ",
+    "id": 4575,
+    "slug": "fj"
+  },
+  {
+    "name": "FJR",
+    "id": 4576,
+    "slug": "fjr"
+  },
+  {
+    "name": "FXNytro",
+    "id": 4580,
+    "slug": "fxnytro"
+  },
+  {
+    "name": "FZ",
+    "id": 4577,
+    "slug": "fz"
+  },
+  {
+    "name": "FZR",
+    "id": 4578,
+    "slug": "fzr"
+  },
+  {
+    "name": "FZS",
+    "id": 4579,
+    "slug": "fzs"
+  },
+  {
+    "name": "Gear",
+    "id": 5742,
+    "slug": "gear"
+  },
+  {
+    "name": "Grizzly",
+    "id": 4581,
+    "slug": "grizzly"
+  },
+  {
+    "name": "GTS",
+    "id": 5564,
+    "slug": "gts"
+  },
+  {
+    "name": "Jog",
+    "id": 4582,
+    "slug": "jog"
+  },
+  {
+    "name": "Kodiak",
+    "id": 5582,
+    "slug": "kodiak"
+  },
+  {
+    "name": "Majesty",
+    "id": 4583,
+    "slug": "majesty"
+  },
+  {
+    "name": "Maxam",
+    "id": 5167,
+    "slug": "maxam"
+  },
+  {
+    "name": "Mint",
+    "id": 5542,
+    "slug": "mint"
+  },
+  {
+    "name": "Morphous",
+    "id": 5558,
+    "slug": "morphous"
+  },
+  {
+    "name": "MT",
+    "id": 4585,
+    "slug": "mt"
+  },
+  {
+    "name": "N-Max",
+    "id": 5731,
+    "slug": "n-max"
+  },
+  {
+    "name": "Neos",
+    "id": 4586,
+    "slug": "neos"
+  },
+  {
+    "name": "Pasetta",
+    "id": 4587,
+    "slug": "pasetta"
+  },
+  {
+    "name": "Phazer",
+    "id": 4588,
+    "slug": "phazer"
+  },
+  {
+    "name": "Raider",
+    "id": 5563,
+    "slug": "raider"
+  },
+  {
+    "name": "Raptor",
+    "id": 4590,
+    "slug": "raptor"
+  },
+  {
+    "name": "Rhino",
+    "id": 4591,
+    "slug": "rhino"
+  },
+  {
+    "name": "RS Venture",
+    "id": 4595,
+    "slug": "rs-venture"
+  },
+  {
+    "name": "RS Viking",
+    "id": 4596,
+    "slug": "rs-viking"
+  },
+  {
+    "name": "S-Max",
+    "id": 5801,
+    "slug": "s-max"
+  },
+  {
+    "name": "SCR",
+    "id": 5817,
+    "slug": "scr"
+  },
+  {
+    "name": "Sidewinder S-TX",
+    "id": 11214,
+    "slug": "sidewinder-s-tx"
+  },
+  {
+    "name": "Slider",
+    "id": 5323,
+    "slug": "slider"
+  },
+  {
+    "name": "SR",
+    "id": 4597,
+    "slug": "sr"
+  },
+  {
+    "name": "SRViper",
+    "id": 4598,
+    "slug": "srviper"
+  },
+  {
+    "name": "SRX",
+    "id": 4599,
+    "slug": "srx"
+  },
+  {
+    "name": "SZR",
+    "id": 5631,
+    "slug": "szr"
+  },
+  {
+    "name": "T-Max",
+    "id": 4602,
+    "slug": "t-max"
+  },
+  {
+    "name": "TDM",
+    "id": 4603,
+    "slug": "tdm"
+  },
+  {
+    "name": "TDR",
+    "id": 5524,
+    "slug": "tdr"
+  },
+  {
+    "name": "Tracer",
+    "id": 10193,
+    "slug": "tracer"
+  },
+  {
+    "name": "TRX",
+    "id": 5260,
+    "slug": "trx"
+  },
+  {
+    "name": "TT",
+    "id": 4604,
+    "slug": "tt"
+  },
+  {
+    "name": "TT-R",
+    "id": 4605,
+    "slug": "tt-r"
+  },
+  {
+    "name": "TW",
+    "id": 10016,
+    "slug": "tw"
+  },
+  {
+    "name": "TZR",
+    "id": 4606,
+    "slug": "tzr"
+  },
+  {
+    "name": "V-Max",
+    "id": 4608,
+    "slug": "v-max"
+  },
+  {
+    "name": "Venture",
+    "id": 4610,
+    "slug": "venture"
+  },
+  {
+    "name": "Versity",
+    "id": 4611,
+    "slug": "versity"
+  },
+  {
+    "name": "Viking",
+    "id": 5618,
+    "slug": "viking"
+  },
+  {
+    "name": "Vino",
+    "id": 4612,
+    "slug": "vino"
+  },
+  {
+    "name": "VK",
+    "id": 4607,
+    "slug": "vk"
+  },
+  {
+    "name": "VOX",
+    "id": 10950,
+    "slug": "vox"
+  },
+  {
+    "name": "Wolverine",
+    "id": 4615,
+    "slug": "wolverine"
+  },
+  {
+    "name": "WR",
+    "id": 4616,
+    "slug": "wr"
+  },
+  {
+    "name": "X-City",
+    "id": 5436,
+    "slug": "x-city"
+  },
+  {
+    "name": "X-Max",
+    "id": 5274,
+    "slug": "x-max"
+  },
+  {
+    "name": "XG",
+    "id": 5653,
+    "slug": "xg"
+  },
+  {
+    "name": "XJ",
+    "id": 4617,
+    "slug": "xj"
+  },
+  {
+    "name": "XJR",
+    "id": 4618,
+    "slug": "xjr"
+  },
+  {
+    "name": "XS",
+    "id": 4619,
+    "slug": "xs"
+  },
+  {
+    "name": "XSR",
+    "id": 5704,
+    "slug": "xsr"
+  },
+  {
+    "name": "XT",
+    "id": 4620,
+    "slug": "xt"
+  },
+  {
+    "name": "XTZ",
+    "id": 4621,
+    "slug": "xtz"
+  },
+  {
+    "name": "XV",
+    "id": 4622,
+    "slug": "xv"
+  },
+  {
+    "name": "XVS",
+    "id": 4623,
+    "slug": "xvs"
+  },
+  {
+    "name": "XVZ",
+    "id": 4624,
+    "slug": "xvz"
+  },
+  {
+    "name": "XZ",
+    "id": 10066,
+    "slug": "xz"
+  },
+  {
+    "name": "YBR",
+    "id": 4625,
+    "slug": "ybr"
+  },
+  {
+    "name": "YFM",
+    "id": 4626,
+    "slug": "yfm"
+  },
+  {
+    "name": "YFZ",
+    "id": 4627,
+    "slug": "yfz"
+  },
+  {
+    "name": "YS",
+    "id": 5707,
+    "slug": "ys"
+  },
+  {
+    "name": "YSR",
+    "id": 5904,
+    "slug": "ysr"
+  },
+  {
+    "name": "YX",
+    "id": 5560,
+    "slug": "yx"
+  },
+  {
+    "name": "YXZ",
+    "id": 5890,
+    "slug": "yxz"
+  },
+  {
+    "name": "YZ",
+    "id": 4628,
+    "slug": "yz"
+  },
+  {
+    "name": "YZF",
+    "id": 4629,
+    "slug": "yzf"
+  }
+]

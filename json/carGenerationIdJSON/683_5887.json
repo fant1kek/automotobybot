@@ -1,0 +1,22 @@
+[
+  {
+    "name": "X166",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4584,
+    "yearFrom": 2012,
+    "yearTo": 2016,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

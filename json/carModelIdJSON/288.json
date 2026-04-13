@@ -1,0 +1,132 @@
+[
+  {
+    "name": "250 GTO",
+    "id": 10648,
+    "slug": "250-gto"
+  },
+  {
+    "name": "308",
+    "id": 5590,
+    "slug": "308"
+  },
+  {
+    "name": "328",
+    "id": 289,
+    "slug": "328"
+  },
+  {
+    "name": "348",
+    "id": 5591,
+    "slug": "348"
+  },
+  {
+    "name": "360",
+    "id": 291,
+    "slug": "360"
+  },
+  {
+    "name": "400",
+    "id": 5592,
+    "slug": "400"
+  },
+  {
+    "name": "412",
+    "id": 5593,
+    "slug": "412"
+  },
+  {
+    "name": "456",
+    "id": 293,
+    "slug": "456"
+  },
+  {
+    "name": "458 Italia",
+    "id": 2342,
+    "slug": "458-italia"
+  },
+  {
+    "name": "488 GTB",
+    "id": 10159,
+    "slug": "488-gtb"
+  },
+  {
+    "name": "512 TR",
+    "id": 5596,
+    "slug": "512-tr"
+  },
+  {
+    "name": "512M",
+    "id": 294,
+    "slug": "512m"
+  },
+  {
+    "name": "550",
+    "id": 300,
+    "slug": "550"
+  },
+  {
+    "name": "575M Maranello",
+    "id": 295,
+    "slug": "575m-maranello"
+  },
+  {
+    "name": "599 GTB Fiorano",
+    "id": 2343,
+    "slug": "599-gtb-fiorano"
+  },
+  {
+    "name": "612 Scaglietti",
+    "id": 5594,
+    "slug": "612-scaglietti"
+  },
+  {
+    "name": "California",
+    "id": 2456,
+    "slug": "california"
+  },
+  {
+    "name": "F12",
+    "id": 2553,
+    "slug": "f12"
+  },
+  {
+    "name": "F355",
+    "id": 297,
+    "slug": "f355"
+  },
+  {
+    "name": "F40",
+    "id": 298,
+    "slug": "f40"
+  },
+  {
+    "name": "F430",
+    "id": 2457,
+    "slug": "f430"
+  },
+  {
+    "name": "F50",
+    "id": 299,
+    "slug": "f50"
+  },
+  {
+    "name": "FF",
+    "id": 2552,
+    "slug": "ff"
+  },
+  {
+    "name": "Mondial",
+    "id": 1585,
+    "slug": "mondial"
+  },
+  {
+    "name": "Portofino",
+    "id": 10313,
+    "slug": "portofino"
+  },
+  {
+    "name": "Purosangue",
+    "id": 10551,
+    "slug": "purosangue"
+  }
+]

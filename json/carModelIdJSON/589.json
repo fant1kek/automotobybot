@@ -1,0 +1,97 @@
+[
+  {
+    "name": "CT",
+    "id": 2335,
+    "slug": "ct"
+  },
+  {
+    "name": "ES",
+    "id": 590,
+    "slug": "es"
+  },
+  {
+    "name": "GS",
+    "id": 591,
+    "slug": "gs"
+  },
+  {
+    "name": "GX",
+    "id": 592,
+    "slug": "gx"
+  },
+  {
+    "name": "HS",
+    "id": 2096,
+    "slug": "hs"
+  },
+  {
+    "name": "IS",
+    "id": 593,
+    "slug": "is"
+  },
+  {
+    "name": "LBX",
+    "id": 10663,
+    "slug": "lbx"
+  },
+  {
+    "name": "LC",
+    "id": 5976,
+    "slug": "lc"
+  },
+  {
+    "name": "LM",
+    "id": 10489,
+    "slug": "lm"
+  },
+  {
+    "name": "LS",
+    "id": 594,
+    "slug": "ls"
+  },
+  {
+    "name": "LX",
+    "id": 595,
+    "slug": "lx"
+  },
+  {
+    "name": "NX",
+    "id": 2584,
+    "slug": "nx"
+  },
+  {
+    "name": "RC",
+    "id": 5099,
+    "slug": "rc"
+  },
+  {
+    "name": "RC F",
+    "id": 5631,
+    "slug": "rc-f"
+  },
+  {
+    "name": "RX",
+    "id": 596,
+    "slug": "rx"
+  },
+  {
+    "name": "RZ",
+    "id": 10583,
+    "slug": "rz"
+  },
+  {
+    "name": "SC",
+    "id": 597,
+    "slug": "sc"
+  },
+  {
+    "name": "TX",
+    "id": 10667,
+    "slug": "tx"
+  },
+  {
+    "name": "UX",
+    "id": 10033,
+    "slug": "ux"
+  }
+]

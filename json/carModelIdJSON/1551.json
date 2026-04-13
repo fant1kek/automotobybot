@@ -1,0 +1,62 @@
+[
+  {
+    "name": "1102 Таврия",
+    "id": 1552,
+    "slug": "1102-tavriya"
+  },
+  {
+    "name": "1103 Slavuta",
+    "id": 5251,
+    "slug": "1103-slavuta"
+  },
+  {
+    "name": "1105 Дана",
+    "id": 1556,
+    "slug": "1105-dana"
+  },
+  {
+    "name": "965",
+    "id": 1553,
+    "slug": "965"
+  },
+  {
+    "name": "966",
+    "id": 1554,
+    "slug": "966"
+  },
+  {
+    "name": "968",
+    "id": 1555,
+    "slug": "968"
+  },
+  {
+    "name": "Chance",
+    "id": 2422,
+    "slug": "chance"
+  },
+  {
+    "name": "Forza",
+    "id": 2393,
+    "slug": "forza"
+  },
+  {
+    "name": "Lanos",
+    "id": 2394,
+    "slug": "lanos"
+  },
+  {
+    "name": "Pick-Up",
+    "id": 2395,
+    "slug": "pick-up"
+  },
+  {
+    "name": "Sens",
+    "id": 2420,
+    "slug": "sens"
+  },
+  {
+    "name": "Vida",
+    "id": 2418,
+    "slug": "vida"
+  }
+]

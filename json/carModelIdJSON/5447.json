@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Estate",
+    "id": 5707,
+    "slug": "estate"
+  },
+  {
+    "name": "Indica",
+    "id": 5448,
+    "slug": "indica"
+  },
+  {
+    "name": "Safari",
+    "id": 5449,
+    "slug": "safari"
+  },
+  {
+    "name": "Sierra",
+    "id": 5708,
+    "slug": "sierra"
+  },
+  {
+    "name": "Sumo",
+    "id": 5450,
+    "slug": "sumo"
+  },
+  {
+    "name": "Telcoline",
+    "id": 5932,
+    "slug": "telcoline"
+  },
+  {
+    "name": "Xenon",
+    "id": 10203,
+    "slug": "xenon"
+  }
+]

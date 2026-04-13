@@ -1,0 +1,42 @@
+[
+  {
+    "name": "ATV",
+    "id": 4664,
+    "slug": "atv"
+  },
+  {
+    "name": "Boxer",
+    "id": 4665,
+    "slug": "boxer"
+  },
+  {
+    "name": "Gans",
+    "id": 4666,
+    "slug": "gans"
+  },
+  {
+    "name": "Gudwin",
+    "id": 4667,
+    "slug": "gudwin"
+  },
+  {
+    "name": "Joker",
+    "id": 4668,
+    "slug": "joker"
+  },
+  {
+    "name": "Titan",
+    "id": 4669,
+    "slug": "titan"
+  },
+  {
+    "name": "Winner",
+    "id": 4670,
+    "slug": "winner"
+  },
+  {
+    "name": "Wolf",
+    "id": 4671,
+    "slug": "wolf"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "BB",
+    "id": 3261,
+    "slug": "bb"
+  },
+  {
+    "name": "DB",
+    "id": 3262,
+    "slug": "db"
+  },
+  {
+    "name": "Disabike",
+    "id": 3263,
+    "slug": "disabike"
+  },
+  {
+    "name": "Mantra",
+    "id": 3264,
+    "slug": "mantra"
+  },
+  {
+    "name": "SB",
+    "id": 3265,
+    "slug": "sb"
+  },
+  {
+    "name": "Supermono",
+    "id": 3266,
+    "slug": "supermono"
+  },
+  {
+    "name": "Tesi",
+    "id": 3267,
+    "slug": "tesi"
+  },
+  {
+    "name": "Vdue",
+    "id": 3268,
+    "slug": "vdue"
+  },
+  {
+    "name": "YB",
+    "id": 3269,
+    "slug": "yb"
+  }
+]

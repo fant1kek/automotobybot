@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Adventure",
+    "id": 5475,
+    "slug": "adventure"
+  },
+  {
+    "name": "Ciclon",
+    "id": 5481,
+    "slug": "ciclon"
+  },
+  {
+    "name": "Cobra",
+    "id": 5477,
+    "slug": "cobra"
+  },
+  {
+    "name": "Depredador",
+    "id": 5483,
+    "slug": "depredador"
+  },
+  {
+    "name": "Falcon",
+    "id": 5484,
+    "slug": "falcon"
+  },
+  {
+    "name": "Fusion",
+    "id": 5482,
+    "slug": "fusion"
+  },
+  {
+    "name": "Legend",
+    "id": 5476,
+    "slug": "legend"
+  },
+  {
+    "name": "Powerboy",
+    "id": 5485,
+    "slug": "powerboy"
+  },
+  {
+    "name": "Road King",
+    "id": 5478,
+    "slug": "road-king"
+  },
+  {
+    "name": "Thunder",
+    "id": 5479,
+    "slug": "thunder"
+  },
+  {
+    "name": "XF",
+    "id": 5487,
+    "slug": "xf"
+  },
+  {
+    "name": "Xroad",
+    "id": 5480,
+    "slug": "xroad"
+  },
+  {
+    "name": "Xtasis",
+    "id": 5486,
+    "slug": "xtasis"
+  }
+]

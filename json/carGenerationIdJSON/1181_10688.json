@@ -1,0 +1,21 @@
+[
+  {
+    "name": "XG10",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 13427,
+    "yearFrom": 2021,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

@@ -1,0 +1,292 @@
+[
+  {
+    "name": "Adventure 250",
+    "id": 10548,
+    "slug": "adventure-250"
+  },
+  {
+    "name": "Alpha",
+    "id": 11101,
+    "slug": "alpha"
+  },
+  {
+    "name": "Alpha OFFROAD",
+    "id": 11102,
+    "slug": "alpha-offroad"
+  },
+  {
+    "name": "Avenger",
+    "id": 11014,
+    "slug": "avenger"
+  },
+  {
+    "name": "Bear 300",
+    "id": 11242,
+    "slug": "bear-300"
+  },
+  {
+    "name": "BisonX 250",
+    "id": 10721,
+    "slug": "bisonx-250"
+  },
+  {
+    "name": "BisonX 300",
+    "id": 10719,
+    "slug": "bisonx-300"
+  },
+  {
+    "name": "Blaze 125",
+    "id": 10872,
+    "slug": "blaze-125"
+  },
+  {
+    "name": "Blaze 125E",
+    "id": 10873,
+    "slug": "blaze-125E"
+  },
+  {
+    "name": "BULLDOG",
+    "id": 11007,
+    "slug": "bulldog"
+  },
+  {
+    "name": "Busel 300",
+    "id": 11243,
+    "slug": "busel-300"
+  },
+  {
+    "name": "CANYON 300",
+    "id": 11016,
+    "slug": "canyon-300"
+  },
+  {
+    "name": "Cargo 1500",
+    "id": 10575,
+    "slug": "cargo-1500"
+  },
+  {
+    "name": "Cargo mini",
+    "id": 10792,
+    "slug": "cargo-mini"
+  },
+  {
+    "name": "CITY 24",
+    "id": 10703,
+    "slug": "city-24"
+  },
+  {
+    "name": "City 650",
+    "id": 10572,
+    "slug": "city-650"
+  },
+  {
+    "name": "CITY FAT",
+    "id": 11168,
+    "slug": "city-fat"
+  },
+  {
+    "name": "CITY MINI",
+    "id": 11167,
+    "slug": "city-mini"
+  },
+  {
+    "name": "Citycoco",
+    "id": 10301,
+    "slug": "citycoco"
+  },
+  {
+    "name": "Cybertruck",
+    "id": 10757,
+    "slug": "cybertruck"
+  },
+  {
+    "name": "Delta",
+    "id": 10302,
+    "slug": "delta"
+  },
+  {
+    "name": "DELTA TRIKE",
+    "id": 11166,
+    "slug": "delta-trike"
+  },
+  {
+    "name": "Discovery 250",
+    "id": 11103,
+    "slug": "discovery-250"
+  },
+  {
+    "name": "E-ALFA 18",
+    "id": 10373,
+    "slug": "e-alfa-18"
+  },
+  {
+    "name": "E-ALFA 20",
+    "id": 10372,
+    "slug": "e-alfa-20"
+  },
+  {
+    "name": "E-ALFA 20 Pro",
+    "id": 10374,
+    "slug": "e-alfa-20-pro"
+  },
+  {
+    "name": "E-ALFA Fat",
+    "id": 10430,
+    "slug": "e-alfa-fat"
+  },
+  {
+    "name": "E-Alfa MINI",
+    "id": 11017,
+    "slug": "e-alfa-mini"
+  },
+  {
+    "name": "E-ALFA Travel",
+    "id": 10431,
+    "slug": "e-alfa-travel"
+  },
+  {
+    "name": "E-ALFA TRIKE 24",
+    "id": 11020,
+    "slug": "e-alfa-trike-24"
+  },
+  {
+    "name": "E-ALFA Vector",
+    "id": 10432,
+    "slug": "e-alfa-vector"
+  },
+  {
+    "name": "GRAND 26",
+    "id": 11018,
+    "slug": "grand-26"
+  },
+  {
+    "name": "Grizlik 49",
+    "id": 10449,
+    "slug": "grizlik-49"
+  },
+  {
+    "name": "Grizlik 49 МАХ",
+    "id": 10450,
+    "slug": "grizlik-49-max"
+  },
+  {
+    "name": "HAWK 250",
+    "id": 11100,
+    "slug": "hawk-250"
+  },
+  {
+    "name": "Hummer 200",
+    "id": 10451,
+    "slug": "hummer-200"
+  },
+  {
+    "name": "INTRO 500",
+    "id": 11019,
+    "slug": "intro-500"
+  },
+  {
+    "name": "INTRO FAT",
+    "id": 11135,
+    "slug": "intro-fat"
+  },
+  {
+    "name": "JET",
+    "id": 10442,
+    "slug": "jet"
+  },
+  {
+    "name": "Kid 50",
+    "id": 10971,
+    "slug": "kid-50"
+  },
+  {
+    "name": "NEXUS 125",
+    "id": 11270,
+    "slug": "nexus-125"
+  },
+  {
+    "name": "NFX Outlaw",
+    "id": 11234,
+    "slug": "nfx-outlaw"
+  },
+  {
+    "name": "NFX Prime",
+    "id": 11233,
+    "slug": "nfx-prime"
+  },
+  {
+    "name": "NOVA",
+    "id": 10756,
+    "slug": "nova"
+  },
+  {
+    "name": "ONYX 400",
+    "id": 11099,
+    "slug": "onyx-400"
+  },
+  {
+    "name": "PHANTOM 125",
+    "id": 11269,
+    "slug": "phantom-125"
+  },
+  {
+    "name": "RETRO",
+    "id": 11171,
+    "slug": "retro"
+  },
+  {
+    "name": "RUTT 125E",
+    "id": 10972,
+    "slug": "rutt-125e"
+  },
+  {
+    "name": "SABRE 250",
+    "id": 10952,
+    "slug": "sabrt-250"
+  },
+  {
+    "name": "SAIMO 300",
+    "id": 11015,
+    "slug": "saimo-300"
+  },
+  {
+    "name": "SPM",
+    "id": 11157,
+    "slug": "spm"
+  },
+  {
+    "name": "STING 200",
+    "id": 11172,
+    "slug": "sting-200"
+  },
+  {
+    "name": "StorMax 300",
+    "id": 10722,
+    "slug": "stormax-300"
+  },
+  {
+    "name": "Taos 140",
+    "id": 10874,
+    "slug": "taos-140"
+  },
+  {
+    "name": "Thunder 200",
+    "id": 10573,
+    "slug": "thunder-200"
+  },
+  {
+    "name": "VANDAL 250",
+    "id": 11077,
+    "slug": "vandal-250"
+  },
+  {
+    "name": "Zoomer",
+    "id": 10443,
+    "slug": "zoomer"
+  },
+  {
+    "name": "Кeren Stardust",
+    "id": 10433,
+    "slug": "keren-stardust"
+  }
+]

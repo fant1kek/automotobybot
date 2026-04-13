@@ -1,0 +1,87 @@
+[
+  {
+    "name": "ATV",
+    "id": 3217,
+    "slug": "atv"
+  },
+  {
+    "name": "Beverly",
+    "id": 3218,
+    "slug": "beverly"
+  },
+  {
+    "name": "Boulevard",
+    "id": 3219,
+    "slug": "boulevard"
+  },
+  {
+    "name": "BS",
+    "id": 3220,
+    "slug": "bs"
+  },
+  {
+    "name": "BWS",
+    "id": 3221,
+    "slug": "bws"
+  },
+  {
+    "name": "Canyon",
+    "id": 3222,
+    "slug": "canyon"
+  },
+  {
+    "name": "Catalina",
+    "id": 3223,
+    "slug": "catalina"
+  },
+  {
+    "name": "CK",
+    "id": 3224,
+    "slug": "ck"
+  },
+  {
+    "name": "Click",
+    "id": 3225,
+    "slug": "click"
+  },
+  {
+    "name": "Cygnus",
+    "id": 3226,
+    "slug": "cygnus"
+  },
+  {
+    "name": "Daytona",
+    "id": 3227,
+    "slug": "daytona"
+  },
+  {
+    "name": "GTR",
+    "id": 3228,
+    "slug": "gtr"
+  },
+  {
+    "name": "PCX",
+    "id": 3229,
+    "slug": "pcx"
+  },
+  {
+    "name": "RSZ",
+    "id": 3230,
+    "slug": "rsz"
+  },
+  {
+    "name": "RZR",
+    "id": 3231,
+    "slug": "rzr"
+  },
+  {
+    "name": "Storm",
+    "id": 3232,
+    "slug": "storm"
+  },
+  {
+    "name": "Vegas",
+    "id": 3233,
+    "slug": "vegas"
+  }
+]

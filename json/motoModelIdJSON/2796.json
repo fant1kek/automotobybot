@@ -1,0 +1,62 @@
+[
+  {
+    "name": "ARN",
+    "id": 3757,
+    "slug": "arn"
+  },
+  {
+    "name": "ATV",
+    "id": 3758,
+    "slug": "atv"
+  },
+  {
+    "name": "Cooper",
+    "id": 3759,
+    "slug": "cooper"
+  },
+  {
+    "name": "F-Act",
+    "id": 3760,
+    "slug": "f-act"
+  },
+  {
+    "name": "Flash",
+    "id": 5242,
+    "slug": "flash"
+  },
+  {
+    "name": "Hurricane",
+    "id": 3761,
+    "slug": "hurricane"
+  },
+  {
+    "name": "Matrix",
+    "id": 3762,
+    "slug": "matrix"
+  },
+  {
+    "name": "Outlook",
+    "id": 3763,
+    "slug": "outlook"
+  },
+  {
+    "name": "RY8",
+    "id": 5732,
+    "slug": "ry8"
+  },
+  {
+    "name": "Superlight",
+    "id": 3764,
+    "slug": "superlight"
+  },
+  {
+    "name": "TX",
+    "id": 3765,
+    "slug": "tx"
+  },
+  {
+    "name": "X-Ray",
+    "id": 3766,
+    "slug": "x-ray"
+  }
+]

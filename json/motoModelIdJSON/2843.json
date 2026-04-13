@@ -1,0 +1,27 @@
+[
+  {
+    "name": "ATV",
+    "id": 4204,
+    "slug": "atv"
+  },
+  {
+    "name": "Chief",
+    "id": 5585,
+    "slug": "chief"
+  },
+  {
+    "name": "GEAR 125",
+    "id": 11239,
+    "slug": "gear-125"
+  },
+  {
+    "name": "Sport 250 Cobra",
+    "id": 10392,
+    "slug": "sport-250-cobra"
+  },
+  {
+    "name": "XY",
+    "id": 4205,
+    "slug": "xy"
+  }
+]

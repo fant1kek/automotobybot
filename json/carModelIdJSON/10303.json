@@ -1,0 +1,32 @@
+[
+  {
+    "name": "LX",
+    "id": 10305,
+    "slug": "lx"
+  },
+  {
+    "name": "RX",
+    "id": 10469,
+    "slug": "rx"
+  },
+  {
+    "name": "TX",
+    "id": 10740,
+    "slug": "tx"
+  },
+  {
+    "name": "TXL",
+    "id": 10304,
+    "slug": "txl"
+  },
+  {
+    "name": "VX",
+    "id": 10306,
+    "slug": "vx"
+  },
+  {
+    "name": "Yaoguang",
+    "id": 10307,
+    "slug": "yaoguang"
+  }
+]

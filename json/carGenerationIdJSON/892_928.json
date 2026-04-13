@@ -1,0 +1,22 @@
+[
+  {
+    "name": "M12",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1717,
+    "yearFrom": 1998,
+    "yearTo": 2004,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "228",
+    "id": 1626,
+    "slug": "228"
+  },
+  {
+    "name": "3200GT",
+    "id": 1627,
+    "slug": "3200gt"
+  },
+  {
+    "name": "Biturbo",
+    "id": 5633,
+    "slug": "biturbo"
+  },
+  {
+    "name": "Coupe",
+    "id": 1628,
+    "slug": "coupe"
+  },
+  {
+    "name": "Ghibli",
+    "id": 1629,
+    "slug": "ghibli"
+  },
+  {
+    "name": "Gran Turismo",
+    "id": 2317,
+    "slug": "gran-turismo"
+  },
+  {
+    "name": "Grecale",
+    "id": 10818,
+    "slug": "grecale"
+  },
+  {
+    "name": "Levante",
+    "id": 5635,
+    "slug": "levante"
+  },
+  {
+    "name": "Quattroporte",
+    "id": 1630,
+    "slug": "quattroporte"
+  }
+]

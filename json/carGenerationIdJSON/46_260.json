@@ -1,0 +1,22 @@
+[
+  {
+    "name": "KLAU",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 540,
+    "yearFrom": 2000,
+    "yearTo": 2020,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

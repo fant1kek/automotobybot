@@ -1,0 +1,46 @@
+[
+  {
+    "name": "B",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1937,
+    "yearFrom": 1969,
+    "yearTo": 1978,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "A",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1938,
+    "yearFrom": 1964,
+    "yearTo": 1968,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

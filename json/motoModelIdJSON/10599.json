@@ -1,0 +1,92 @@
+[
+  {
+    "name": "COBRA 125 L",
+    "id": 10609,
+    "slug": "cobra-125-l"
+  },
+  {
+    "name": "COBRA 125 S",
+    "id": 10608,
+    "slug": "cobra-125-s"
+  },
+  {
+    "name": "COLT 125 L",
+    "id": 10607,
+    "slug": "colt-125-l"
+  },
+  {
+    "name": "COLT 125 S",
+    "id": 10606,
+    "slug": "colt-125-s"
+  },
+  {
+    "name": "DIRT 250 L",
+    "id": 10615,
+    "slug": "dirt-250-l"
+  },
+  {
+    "name": "DIRT 250 S",
+    "id": 10614,
+    "slug": "dirt-250-s"
+  },
+  {
+    "name": "EVO 200 L",
+    "id": 10613,
+    "slug": "evo-200-l"
+  },
+  {
+    "name": "EVO 200 S",
+    "id": 10612,
+    "slug": "evo-200-s"
+  },
+  {
+    "name": "EVO LONG 200 L",
+    "id": 10601,
+    "slug": "evo-long-200-l"
+  },
+  {
+    "name": "EVO LONG 200 S",
+    "id": 10600,
+    "slug": "evo-long-200-s"
+  },
+  {
+    "name": "LIDER 160 L",
+    "id": 10611,
+    "slug": "lider-160-l"
+  },
+  {
+    "name": "LIDER 160 S",
+    "id": 10610,
+    "slug": "lider-160-s"
+  },
+  {
+    "name": "START 125 L",
+    "id": 10605,
+    "slug": "start-125-l"
+  },
+  {
+    "name": "START 125 S",
+    "id": 10604,
+    "slug": "start-125-s"
+  },
+  {
+    "name": "TANK 220 L",
+    "id": 10603,
+    "slug": "tank-220-l"
+  },
+  {
+    "name": "TANK 220 S",
+    "id": 10602,
+    "slug": "tank-220-s"
+  },
+  {
+    "name": "TRAVEL 300 S",
+    "id": 10617,
+    "slug": "travel-300-l"
+  },
+  {
+    "name": "TRAVEL 300 S",
+    "id": 10616,
+    "slug": "travel-300-s"
+  }
+]

@@ -1,0 +1,407 @@
+[
+  {
+    "name": "ADV",
+    "id": 10151,
+    "slug": "adv"
+  },
+  {
+    "name": "ANF",
+    "id": 5952,
+    "slug": "anf"
+  },
+  {
+    "name": "Bali",
+    "id": 2913,
+    "slug": "bali"
+  },
+  {
+    "name": "Broad",
+    "id": 5547,
+    "slug": "broad"
+  },
+  {
+    "name": "CB",
+    "id": 2914,
+    "slug": "cb"
+  },
+  {
+    "name": "CBF",
+    "id": 2915,
+    "slug": "cbf"
+  },
+  {
+    "name": "CBR",
+    "id": 2916,
+    "slug": "cbr"
+  },
+  {
+    "name": "CL",
+    "id": 10362,
+    "slug": "cl"
+  },
+  {
+    "name": "CMX",
+    "id": 5613,
+    "slug": "cmx"
+  },
+  {
+    "name": "CN",
+    "id": 5280,
+    "slug": "cn"
+  },
+  {
+    "name": "CR",
+    "id": 5360,
+    "slug": "cr"
+  },
+  {
+    "name": "Crea Scoopy",
+    "id": 5651,
+    "slug": "crea-scoopy"
+  },
+  {
+    "name": "CRF",
+    "id": 2917,
+    "slug": "crf"
+  },
+  {
+    "name": "CRM",
+    "id": 5422,
+    "slug": "crm"
+  },
+  {
+    "name": "CTX",
+    "id": 5583,
+    "slug": "ctx"
+  },
+  {
+    "name": "CX",
+    "id": 2918,
+    "slug": "cx"
+  },
+  {
+    "name": "Deauville",
+    "id": 2919,
+    "slug": "deauville"
+  },
+  {
+    "name": "Degree",
+    "id": 5648,
+    "slug": "degree"
+  },
+  {
+    "name": "Dio",
+    "id": 2920,
+    "slug": "dio"
+  },
+  {
+    "name": "DJ",
+    "id": 5551,
+    "slug": "dj"
+  },
+  {
+    "name": "DN",
+    "id": 5181,
+    "slug": "dn"
+  },
+  {
+    "name": "Dylan",
+    "id": 5615,
+    "slug": "dylan"
+  },
+  {
+    "name": "Eve Smile",
+    "id": 5441,
+    "slug": "eve-smile"
+  },
+  {
+    "name": "Fizy",
+    "id": 2921,
+    "slug": "fizy"
+  },
+  {
+    "name": "FMX",
+    "id": 2924,
+    "slug": "fmx"
+  },
+  {
+    "name": "Foresight",
+    "id": 2922,
+    "slug": "foresight"
+  },
+  {
+    "name": "Forza",
+    "id": 2923,
+    "slug": "forza"
+  },
+  {
+    "name": "Fury",
+    "id": 5489,
+    "slug": "fury"
+  },
+  {
+    "name": "FX650 Vigor",
+    "id": 5703,
+    "slug": "fx650-vigor"
+  },
+  {
+    "name": "Giorno",
+    "id": 2925,
+    "slug": "giorno"
+  },
+  {
+    "name": "Gold Wing",
+    "id": 2927,
+    "slug": "gold-wing"
+  },
+  {
+    "name": "Gyro",
+    "id": 5361,
+    "slug": "gyro"
+  },
+  {
+    "name": "Humming",
+    "id": 5891,
+    "slug": "humming"
+  },
+  {
+    "name": "Jazz",
+    "id": 5606,
+    "slug": "jazz"
+  },
+  {
+    "name": "Joker",
+    "id": 2929,
+    "slug": "joker"
+  },
+  {
+    "name": "Lead",
+    "id": 2930,
+    "slug": "lead"
+  },
+  {
+    "name": "Magna",
+    "id": 2931,
+    "slug": "magna"
+  },
+  {
+    "name": "MBX",
+    "id": 10367,
+    "slug": "mbx"
+  },
+  {
+    "name": "Metropolitan",
+    "id": 5421,
+    "slug": "metropolitan"
+  },
+  {
+    "name": "MTX",
+    "id": 5345,
+    "slug": "mtx"
+  },
+  {
+    "name": "NC",
+    "id": 2932,
+    "slug": "nc"
+  },
+  {
+    "name": "Nes",
+    "id": 10211,
+    "slug": "nes"
+  },
+  {
+    "name": "NM4 Vultus",
+    "id": 10955,
+    "slug": "nm4-vultus"
+  },
+  {
+    "name": "NSR",
+    "id": 5549,
+    "slug": "nsr"
+  },
+  {
+    "name": "NT",
+    "id": 5584,
+    "slug": "nt"
+  },
+  {
+    "name": "NTV",
+    "id": 2934,
+    "slug": "ntv"
+  },
+  {
+    "name": "NX",
+    "id": 2935,
+    "slug": "nx"
+  },
+  {
+    "name": "Pantheon",
+    "id": 2936,
+    "slug": "pantheon"
+  },
+  {
+    "name": "PC",
+    "id": 2937,
+    "slug": "pc"
+  },
+  {
+    "name": "PCX",
+    "id": 5559,
+    "slug": "pcx"
+  },
+  {
+    "name": "Rebel",
+    "id": 5630,
+    "slug": "rebel"
+  },
+  {
+    "name": "Rune",
+    "id": 2938,
+    "slug": "rune"
+  },
+  {
+    "name": "RVT",
+    "id": 5734,
+    "slug": "rvt"
+  },
+  {
+    "name": "SFX",
+    "id": 2940,
+    "slug": "sfx"
+  },
+  {
+    "name": "SH",
+    "id": 2941,
+    "slug": "sh"
+  },
+  {
+    "name": "Shadow Slasher",
+    "id": 10435,
+    "slug": "shadow-slasher"
+  },
+  {
+    "name": "Silver Wing",
+    "id": 2943,
+    "slug": "silver-wing"
+  },
+  {
+    "name": "SLR",
+    "id": 5548,
+    "slug": "slr"
+  },
+  {
+    "name": "Spacy",
+    "id": 5412,
+    "slug": "spacy"
+  },
+  {
+    "name": "ST",
+    "id": 2944,
+    "slug": "st"
+  },
+  {
+    "name": "Steed",
+    "id": 5265,
+    "slug": "steed"
+  },
+  {
+    "name": "Super Cub",
+    "id": 5643,
+    "slug": "super-cub"
+  },
+  {
+    "name": "Tact",
+    "id": 2945,
+    "slug": "tact"
+  },
+  {
+    "name": "Today",
+    "id": 5611,
+    "slug": "today"
+  },
+  {
+    "name": "Transalp",
+    "id": 5647,
+    "slug": "transalp"
+  },
+  {
+    "name": "TRX",
+    "id": 2946,
+    "slug": "trx"
+  },
+  {
+    "name": "Valkyrie",
+    "id": 2947,
+    "slug": "valkyrie"
+  },
+  {
+    "name": "Varadero",
+    "id": 2948,
+    "slug": "varadero"
+  },
+  {
+    "name": "VF",
+    "id": 2949,
+    "slug": "vf"
+  },
+  {
+    "name": "VFR",
+    "id": 2950,
+    "slug": "vfr"
+  },
+  {
+    "name": "Vision",
+    "id": 2951,
+    "slug": "vision"
+  },
+  {
+    "name": "VRX400 Roadster",
+    "id": 5843,
+    "slug": "vrx400-roadster"
+  },
+  {
+    "name": "VT",
+    "id": 2952,
+    "slug": "vt"
+  },
+  {
+    "name": "VTR",
+    "id": 2953,
+    "slug": "vtr"
+  },
+  {
+    "name": "VTX",
+    "id": 2954,
+    "slug": "vtx"
+  },
+  {
+    "name": "X-ADV",
+    "id": 10337,
+    "slug": "x-adv"
+  },
+  {
+    "name": "X4",
+    "id": 5552,
+    "slug": "x4"
+  },
+  {
+    "name": "XLR",
+    "id": 2956,
+    "slug": "xlr"
+  },
+  {
+    "name": "XR",
+    "id": 2957,
+    "slug": "xr"
+  },
+  {
+    "name": "XRV",
+    "id": 2958,
+    "slug": "xrv"
+  },
+  {
+    "name": "Zoomer",
+    "id": 5702,
+    "slug": "zoomer"
+  }
+]

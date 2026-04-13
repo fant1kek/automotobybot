@@ -1,0 +1,292 @@
+[
+  {
+    "name": "Address",
+    "id": 2986,
+    "slug": "address"
+  },
+  {
+    "name": "Avenis",
+    "id": 5588,
+    "slug": "avenis"
+  },
+  {
+    "name": "B-King",
+    "id": 2987,
+    "slug": "b-king"
+  },
+  {
+    "name": "Bandit",
+    "id": 2988,
+    "slug": "bandit"
+  },
+  {
+    "name": "Boulevard",
+    "id": 2989,
+    "slug": "boulevard"
+  },
+  {
+    "name": "Burgman",
+    "id": 2990,
+    "slug": "burgman"
+  },
+  {
+    "name": "Choinori",
+    "id": 5589,
+    "slug": "choinori"
+  },
+  {
+    "name": "Djebel",
+    "id": 5382,
+    "slug": "djebel"
+  },
+  {
+    "name": "DL",
+    "id": 2991,
+    "slug": "dl"
+  },
+  {
+    "name": "DR",
+    "id": 2992,
+    "slug": "dr"
+  },
+  {
+    "name": "DR-Z",
+    "id": 2993,
+    "slug": "dr-z"
+  },
+  {
+    "name": "Epicuro",
+    "id": 2994,
+    "slug": "epicuro"
+  },
+  {
+    "name": "Gamma",
+    "id": 5730,
+    "slug": "gamma"
+  },
+  {
+    "name": "Gemma",
+    "id": 10737,
+    "slug": "gemma"
+  },
+  {
+    "name": "GN",
+    "id": 2995,
+    "slug": "gn"
+  },
+  {
+    "name": "Grasstracker",
+    "id": 5654,
+    "slug": "grasstracker"
+  },
+  {
+    "name": "GS",
+    "id": 2996,
+    "slug": "gs"
+  },
+  {
+    "name": "GSF",
+    "id": 2997,
+    "slug": "gsf"
+  },
+  {
+    "name": "GSR",
+    "id": 2998,
+    "slug": "gsr"
+  },
+  {
+    "name": "GSX",
+    "id": 2999,
+    "slug": "gsx"
+  },
+  {
+    "name": "GSX-G",
+    "id": 10423,
+    "slug": "gsx-g"
+  },
+  {
+    "name": "GSX-R",
+    "id": 3000,
+    "slug": "gsx-r"
+  },
+  {
+    "name": "GSX-S",
+    "id": 10126,
+    "slug": "gsx_s"
+  },
+  {
+    "name": "GSX1300R Hayabusa",
+    "id": 3001,
+    "slug": "gsx1300r-hayabusa"
+  },
+  {
+    "name": "GV",
+    "id": 5341,
+    "slug": "gv"
+  },
+  {
+    "name": "GW",
+    "id": 5443,
+    "slug": "gw"
+  },
+  {
+    "name": "GZ",
+    "id": 5586,
+    "slug": "gz"
+  },
+  {
+    "name": "Intruder",
+    "id": 3002,
+    "slug": "intruder"
+  },
+  {
+    "name": "Katana",
+    "id": 3003,
+    "slug": "katana"
+  },
+  {
+    "name": "KingQuad",
+    "id": 3004,
+    "slug": "kingquad"
+  },
+  {
+    "name": "Landie",
+    "id": 5733,
+    "slug": "landie"
+  },
+  {
+    "name": "Let's",
+    "id": 3005,
+    "slug": "let-s"
+  },
+  {
+    "name": "Ozark",
+    "id": 3007,
+    "slug": "ozark"
+  },
+  {
+    "name": "QuadSport",
+    "id": 3008,
+    "slug": "quadsport"
+  },
+  {
+    "name": "Ran",
+    "id": 3009,
+    "slug": "ran"
+  },
+  {
+    "name": "RF",
+    "id": 3010,
+    "slug": "rf"
+  },
+  {
+    "name": "RM",
+    "id": 3011,
+    "slug": "rm"
+  },
+  {
+    "name": "RM-Z",
+    "id": 3012,
+    "slug": "rm-z"
+  },
+  {
+    "name": "RMX",
+    "id": 10150,
+    "slug": "rmx"
+  },
+  {
+    "name": "RV",
+    "id": 5599,
+    "slug": "rv"
+  },
+  {
+    "name": "Savage",
+    "id": 3013,
+    "slug": "savage"
+  },
+  {
+    "name": "Sepia",
+    "id": 3014,
+    "slug": "sepia"
+  },
+  {
+    "name": "SFV",
+    "id": 5269,
+    "slug": "sfv"
+  },
+  {
+    "name": "Skywave",
+    "id": 3015,
+    "slug": "skywave"
+  },
+  {
+    "name": "Street Magic",
+    "id": 3016,
+    "slug": "street-magic"
+  },
+  {
+    "name": "SV",
+    "id": 3017,
+    "slug": "sv"
+  },
+  {
+    "name": "Swish",
+    "id": 3018,
+    "slug": "swish"
+  },
+  {
+    "name": "TL",
+    "id": 3019,
+    "slug": "tl"
+  },
+  {
+    "name": "TU",
+    "id": 5689,
+    "slug": "tu"
+  },
+  {
+    "name": "V-Strom",
+    "id": 3021,
+    "slug": "v-strom"
+  },
+  {
+    "name": "Vecstar",
+    "id": 3020,
+    "slug": "vecstar"
+  },
+  {
+    "name": "Verde",
+    "id": 5587,
+    "slug": "verde"
+  },
+  {
+    "name": "VL800",
+    "id": 5561,
+    "slug": "vl800"
+  },
+  {
+    "name": "VX",
+    "id": 3022,
+    "slug": "vx"
+  },
+  {
+    "name": "VZ",
+    "id": 3006,
+    "slug": "vz"
+  },
+  {
+    "name": "XF",
+    "id": 5573,
+    "slug": "xf"
+  },
+  {
+    "name": "XT",
+    "id": 5725,
+    "slug": "xt"
+  },
+  {
+    "name": "ZZ",
+    "id": 3023,
+    "slug": "zz"
+  }
+]

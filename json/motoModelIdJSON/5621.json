@@ -1,0 +1,42 @@
+[
+  {
+    "name": "AK",
+    "id": 5625,
+    "slug": "ak"
+  },
+  {
+    "name": "BLA",
+    "id": 5626,
+    "slug": "bla"
+  },
+  {
+    "name": "Buzz",
+    "id": 5627,
+    "slug": "buzz"
+  },
+  {
+    "name": "CBW",
+    "id": 5629,
+    "slug": "cbw"
+  },
+  {
+    "name": "J-Max",
+    "id": 5622,
+    "slug": "j-max"
+  },
+  {
+    "name": "MBX",
+    "id": 5623,
+    "slug": "mbx"
+  },
+  {
+    "name": "Utility",
+    "id": 5628,
+    "slug": "utility"
+  },
+  {
+    "name": "Wildcat",
+    "id": 5624,
+    "slug": "wildcat"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "name": "345",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 645,
+    "yearFrom": 2011,
+    "yearTo": 2016,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

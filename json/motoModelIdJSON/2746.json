@@ -1,0 +1,127 @@
+[
+  {
+    "name": "Can-Am",
+    "id": 11096,
+    "slug": "can-am"
+  },
+  {
+    "name": "Can-Am Ryker",
+    "id": 5948,
+    "slug": "can-am-ryker"
+  },
+  {
+    "name": "Can-Am Spyder",
+    "id": 5669,
+    "slug": "can-am-spyder"
+  },
+  {
+    "name": "Commander",
+    "id": 3298,
+    "slug": "commander"
+  },
+  {
+    "name": "DS",
+    "id": 3299,
+    "slug": "ds"
+  },
+  {
+    "name": "Formula",
+    "id": 10109,
+    "slug": "formula"
+  },
+  {
+    "name": "Freeride",
+    "id": 10110,
+    "slug": "freeride"
+  },
+  {
+    "name": "Grand Touring",
+    "id": 10111,
+    "slug": "grand-touring"
+  },
+  {
+    "name": "Legend",
+    "id": 10112,
+    "slug": "legend"
+  },
+  {
+    "name": "Maverick",
+    "id": 3300,
+    "slug": "maverick"
+  },
+  {
+    "name": "MXZ",
+    "id": 10113,
+    "slug": "mxz"
+  },
+  {
+    "name": "Outlander",
+    "id": 3301,
+    "slug": "outlander"
+  },
+  {
+    "name": "Quest",
+    "id": 5529,
+    "slug": "quest"
+  },
+  {
+    "name": "Rally",
+    "id": 3302,
+    "slug": "rally"
+  },
+  {
+    "name": "Ranger",
+    "id": 10114,
+    "slug": "ranger"
+  },
+  {
+    "name": "Rave",
+    "id": 10115,
+    "slug": "rave"
+  },
+  {
+    "name": "Renegade",
+    "id": 3303,
+    "slug": "renegade"
+  },
+  {
+    "name": "Ryker",
+    "id": 10064,
+    "slug": "ryker"
+  },
+  {
+    "name": "Skandic",
+    "id": 10116,
+    "slug": "skandic"
+  },
+  {
+    "name": "Spyder",
+    "id": 5879,
+    "slug": "spyder"
+  },
+  {
+    "name": "Summit",
+    "id": 10117,
+    "slug": "summit"
+  },
+  {
+    "name": "Traxter",
+    "id": 3304,
+    "slug": "traxter"
+  },
+  {
+    "name": "Tundra",
+    "id": 10118,
+    "slug": "tundra"
+  },
+  {
+    "name": "Xtrim",
+    "id": 10119,
+    "slug": "xtrim"
+  },
+  {
+    "name": "Yeti",
+    "id": 10120,
+    "slug": "yeti"
+  }
+]

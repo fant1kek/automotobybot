@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Corvette",
+    "id": 3501,
+    "slug": "corvette"
+  },
+  {
+    "name": "Cruiser",
+    "id": 3502,
+    "slug": "cruiser"
+  },
+  {
+    "name": "Racer",
+    "id": 3503,
+    "slug": "racer"
+  },
+  {
+    "name": "SH",
+    "id": 3504,
+    "slug": "sh"
+  },
+  {
+    "name": "Volcan",
+    "id": 3505,
+    "slug": "volcan"
+  }
+]

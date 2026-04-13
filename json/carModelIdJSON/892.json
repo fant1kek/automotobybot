@@ -1,0 +1,462 @@
+[
+  {
+    "name": "100NX",
+    "id": 893,
+    "slug": "100nx"
+  },
+  {
+    "name": "180SX",
+    "id": 894,
+    "slug": "180sx"
+  },
+  {
+    "name": "200SX",
+    "id": 895,
+    "slug": "200sx"
+  },
+  {
+    "name": "240SX",
+    "id": 896,
+    "slug": "240sx"
+  },
+  {
+    "name": "300ZX",
+    "id": 897,
+    "slug": "300zx"
+  },
+  {
+    "name": "350Z",
+    "id": 1495,
+    "slug": "350z"
+  },
+  {
+    "name": "370Z",
+    "id": 2043,
+    "slug": "370z"
+  },
+  {
+    "name": "AD",
+    "id": 5652,
+    "slug": "ad"
+  },
+  {
+    "name": "Almera",
+    "id": 899,
+    "slug": "almera"
+  },
+  {
+    "name": "Almera Classic",
+    "id": 5931,
+    "slug": "almera-classic"
+  },
+  {
+    "name": "Almera Tino",
+    "id": 2312,
+    "slug": "almera-tino"
+  },
+  {
+    "name": "Altima",
+    "id": 900,
+    "slug": "altima"
+  },
+  {
+    "name": "Ariya",
+    "id": 10373,
+    "slug": "ariya"
+  },
+  {
+    "name": "Armada",
+    "id": 901,
+    "slug": "armada"
+  },
+  {
+    "name": "Avenir",
+    "id": 904,
+    "slug": "avenir"
+  },
+  {
+    "name": "Bassara",
+    "id": 905,
+    "slug": "bassara"
+  },
+  {
+    "name": "Bluebird",
+    "id": 906,
+    "slug": "bluebird"
+  },
+  {
+    "name": "Caravan",
+    "id": 907,
+    "slug": "caravan"
+  },
+  {
+    "name": "Cedric",
+    "id": 908,
+    "slug": "cedric"
+  },
+  {
+    "name": "Cefiro",
+    "id": 909,
+    "slug": "cefiro"
+  },
+  {
+    "name": "Cherry",
+    "id": 910,
+    "slug": "cherry"
+  },
+  {
+    "name": "Cima",
+    "id": 911,
+    "slug": "cima"
+  },
+  {
+    "name": "Crew",
+    "id": 914,
+    "slug": "crew"
+  },
+  {
+    "name": "Cube",
+    "id": 915,
+    "slug": "cube"
+  },
+  {
+    "name": "e-NV200",
+    "id": 10039,
+    "slug": "e-nv200"
+  },
+  {
+    "name": "Elgrand",
+    "id": 917,
+    "slug": "elgrand"
+  },
+  {
+    "name": "Expert",
+    "id": 918,
+    "slug": "expert"
+  },
+  {
+    "name": "Figaro",
+    "id": 5654,
+    "slug": "figaro"
+  },
+  {
+    "name": "Frontier",
+    "id": 5655,
+    "slug": "frontier"
+  },
+  {
+    "name": "Fuga",
+    "id": 5657,
+    "slug": "fuga"
+  },
+  {
+    "name": "Gloria",
+    "id": 920,
+    "slug": "gloria"
+  },
+  {
+    "name": "GT-R",
+    "id": 1996,
+    "slug": "gt-r"
+  },
+  {
+    "name": "Juke",
+    "id": 2226,
+    "slug": "juke"
+  },
+  {
+    "name": "Kicks ",
+    "id": 10056,
+    "slug": "kicks"
+  },
+  {
+    "name": "Kubistar",
+    "id": 923,
+    "slug": "kubistar"
+  },
+  {
+    "name": "Lafesta",
+    "id": 5658,
+    "slug": "lafesta"
+  },
+  {
+    "name": "Langley",
+    "id": 924,
+    "slug": "langley"
+  },
+  {
+    "name": "Largo",
+    "id": 925,
+    "slug": "largo"
+  },
+  {
+    "name": "Laurel",
+    "id": 926,
+    "slug": "laurel"
+  },
+  {
+    "name": "Leaf",
+    "id": 2306,
+    "slug": "leaf"
+  },
+  {
+    "name": "Leopard",
+    "id": 927,
+    "slug": "leopard"
+  },
+  {
+    "name": "Liberty",
+    "id": 928,
+    "slug": "liberty"
+  },
+  {
+    "name": "Lucino",
+    "id": 929,
+    "slug": "lucino"
+  },
+  {
+    "name": "Maxima",
+    "id": 936,
+    "slug": "maxima"
+  },
+  {
+    "name": "Micra",
+    "id": 937,
+    "slug": "micra"
+  },
+  {
+    "name": "Mistral",
+    "id": 938,
+    "slug": "mistral"
+  },
+  {
+    "name": "Moco",
+    "id": 939,
+    "slug": "moco"
+  },
+  {
+    "name": "Murano",
+    "id": 940,
+    "slug": "murano"
+  },
+  {
+    "name": "N7",
+    "id": 10885,
+    "slug": "n7"
+  },
+  {
+    "name": "Navara",
+    "id": 941,
+    "slug": "navara"
+  },
+  {
+    "name": "Note",
+    "id": 1767,
+    "slug": "note"
+  },
+  {
+    "name": "NP300",
+    "id": 10768,
+    "slug": "np300"
+  },
+  {
+    "name": "NV1500",
+    "id": 5827,
+    "slug": "nv1500"
+  },
+  {
+    "name": "NV200",
+    "id": 2459,
+    "slug": "nv200"
+  },
+  {
+    "name": "NV300",
+    "id": 10061,
+    "slug": "nv300"
+  },
+  {
+    "name": "Pathfinder",
+    "id": 942,
+    "slug": "pathfinder"
+  },
+  {
+    "name": "Patrol",
+    "id": 943,
+    "slug": "patrol"
+  },
+  {
+    "name": "Pick Up",
+    "id": 6018,
+    "slug": "pick-up"
+  },
+  {
+    "name": "Pixo",
+    "id": 2227,
+    "slug": "pixo"
+  },
+  {
+    "name": "Prairie",
+    "id": 945,
+    "slug": "prairie"
+  },
+  {
+    "name": "Presage",
+    "id": 946,
+    "slug": "presage"
+  },
+  {
+    "name": "Presea",
+    "id": 947,
+    "slug": "presea"
+  },
+  {
+    "name": "President",
+    "id": 948,
+    "slug": "president"
+  },
+  {
+    "name": "Primastar",
+    "id": 1671,
+    "slug": "primastar"
+  },
+  {
+    "name": "Primera",
+    "id": 949,
+    "slug": "primera"
+  },
+  {
+    "name": "Pulsar",
+    "id": 5845,
+    "slug": "pulsar"
+  },
+  {
+    "name": "Qashqai",
+    "id": 1768,
+    "slug": "qashqai"
+  },
+  {
+    "name": "Qashqai+2",
+    "id": 5168,
+    "slug": "qashqaiplus2"
+  },
+  {
+    "name": "Quest",
+    "id": 952,
+    "slug": "quest"
+  },
+  {
+    "name": "R'nessa",
+    "id": 954,
+    "slug": "rnessa"
+  },
+  {
+    "name": "Rasheen",
+    "id": 953,
+    "slug": "rasheen"
+  },
+  {
+    "name": "Rogue",
+    "id": 1929,
+    "slug": "rogue"
+  },
+  {
+    "name": "Rogue Sport",
+    "id": 10181,
+    "slug": "rogue-sport"
+  },
+  {
+    "name": "Roox",
+    "id": 5659,
+    "slug": "roox"
+  },
+  {
+    "name": "Sentra",
+    "id": 956,
+    "slug": "sentra"
+  },
+  {
+    "name": "Serena",
+    "id": 957,
+    "slug": "serena"
+  },
+  {
+    "name": "Silvia",
+    "id": 1637,
+    "slug": "silvia"
+  },
+  {
+    "name": "Skyline",
+    "id": 958,
+    "slug": "skyline"
+  },
+  {
+    "name": "Stagea",
+    "id": 5660,
+    "slug": "stagea"
+  },
+  {
+    "name": "Stanza",
+    "id": 1750,
+    "slug": "stanza"
+  },
+  {
+    "name": "Sunny",
+    "id": 959,
+    "slug": "sunny"
+  },
+  {
+    "name": "Sylphy",
+    "id": 10119,
+    "slug": "sylphy"
+  },
+  {
+    "name": "Teana",
+    "id": 2260,
+    "slug": "teana"
+  },
+  {
+    "name": "Terrano",
+    "id": 960,
+    "slug": "terrano"
+  },
+  {
+    "name": "Tiida",
+    "id": 1945,
+    "slug": "tiida"
+  },
+  {
+    "name": "Titan",
+    "id": 2403,
+    "slug": "titan"
+  },
+  {
+    "name": "Urvan",
+    "id": 962,
+    "slug": "urvan"
+  },
+  {
+    "name": "Vanette",
+    "id": 963,
+    "slug": "vanette"
+  },
+  {
+    "name": "Versa",
+    "id": 2181,
+    "slug": "versa"
+  },
+  {
+    "name": "Wingroad",
+    "id": 5661,
+    "slug": "wingroad"
+  },
+  {
+    "name": "X-Trail",
+    "id": 964,
+    "slug": "x-trail"
+  },
+  {
+    "name": "XTerra",
+    "id": 965,
+    "slug": "xterra"
+  }
+]

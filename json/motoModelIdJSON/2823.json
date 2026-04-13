@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Aero",
+    "id": 4001,
+    "slug": "aero"
+  },
+  {
+    "name": "Amagi",
+    "id": 4002,
+    "slug": "amagi"
+  },
+  {
+    "name": "Blaze",
+    "id": 4003,
+    "slug": "blaze"
+  },
+  {
+    "name": "Fabio",
+    "id": 4004,
+    "slug": "fabio"
+  },
+  {
+    "name": "Gipsy",
+    "id": 4005,
+    "slug": "gipsy"
+  },
+  {
+    "name": "Indigo",
+    "id": 4006,
+    "slug": "indigo"
+  },
+  {
+    "name": "Junior",
+    "id": 4007,
+    "slug": "junior"
+  },
+  {
+    "name": "Kinger",
+    "id": 4008,
+    "slug": "kinger"
+  },
+  {
+    "name": "Partizan",
+    "id": 4009,
+    "slug": "partizan"
+  },
+  {
+    "name": "Ringer",
+    "id": 4010,
+    "slug": "ringer"
+  },
+  {
+    "name": "Safari",
+    "id": 4011,
+    "slug": "safari"
+  },
+  {
+    "name": "Scaner",
+    "id": 4012,
+    "slug": "scaner"
+  },
+  {
+    "name": "Simpler",
+    "id": 4013,
+    "slug": "simpler"
+  },
+  {
+    "name": "Sport",
+    "id": 4014,
+    "slug": "sport"
+  },
+  {
+    "name": "Taker",
+    "id": 4015,
+    "slug": "taker"
+  },
+  {
+    "name": "Tribute",
+    "id": 4016,
+    "slug": "tribute"
+  },
+  {
+    "name": "ZemZem",
+    "id": 4017,
+    "slug": "zemzem"
+  }
+]

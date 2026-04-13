@@ -1,0 +1,172 @@
+[
+  {
+    "name": "240 series",
+    "id": 1246,
+    "slug": "240-series"
+  },
+  {
+    "name": "260 series",
+    "id": 5736,
+    "slug": "260-series"
+  },
+  {
+    "name": "300 series",
+    "id": 1239,
+    "slug": "300-series"
+  },
+  {
+    "name": "440",
+    "id": 1240,
+    "slug": "440"
+  },
+  {
+    "name": "460",
+    "id": 1241,
+    "slug": "460"
+  },
+  {
+    "name": "480",
+    "id": 1242,
+    "slug": "480"
+  },
+  {
+    "name": "740",
+    "id": 1243,
+    "slug": "740"
+  },
+  {
+    "name": "760",
+    "id": 1581,
+    "slug": "760"
+  },
+  {
+    "name": "780",
+    "id": 5737,
+    "slug": "780"
+  },
+  {
+    "name": "850",
+    "id": 1244,
+    "slug": "850"
+  },
+  {
+    "name": "940",
+    "id": 1245,
+    "slug": "940"
+  },
+  {
+    "name": "960",
+    "id": 1248,
+    "slug": "960"
+  },
+  {
+    "name": "C30",
+    "id": 2092,
+    "slug": "c30"
+  },
+  {
+    "name": "C40",
+    "id": 10344,
+    "slug": "c40"
+  },
+  {
+    "name": "C70",
+    "id": 1250,
+    "slug": "c70"
+  },
+  {
+    "name": "EX30",
+    "id": 10823,
+    "slug": "ex30"
+  },
+  {
+    "name": "S40",
+    "id": 1255,
+    "slug": "s40"
+  },
+  {
+    "name": "S60",
+    "id": 1256,
+    "slug": "s60"
+  },
+  {
+    "name": "S60 Cross Country",
+    "id": 10955,
+    "slug": "s60-cross-country"
+  },
+  {
+    "name": "S70",
+    "id": 1257,
+    "slug": "s70"
+  },
+  {
+    "name": "S80",
+    "id": 1258,
+    "slug": "s80"
+  },
+  {
+    "name": "S90",
+    "id": 1259,
+    "slug": "s90"
+  },
+  {
+    "name": "V40",
+    "id": 1260,
+    "slug": "v40"
+  },
+  {
+    "name": "V40 Cross Country",
+    "id": 10117,
+    "slug": "v40-cross-country"
+  },
+  {
+    "name": "V50",
+    "id": 1769,
+    "slug": "v50"
+  },
+  {
+    "name": "V60",
+    "id": 2523,
+    "slug": "v60"
+  },
+  {
+    "name": "V60 Cross Country",
+    "id": 10110,
+    "slug": "v60-cross-country"
+  },
+  {
+    "name": "V70",
+    "id": 1261,
+    "slug": "v70"
+  },
+  {
+    "name": "V90",
+    "id": 1717,
+    "slug": "v90"
+  },
+  {
+    "name": "V90 Cross Country",
+    "id": 10036,
+    "slug": "v90-cross-country"
+  },
+  {
+    "name": "XC40",
+    "id": 5950,
+    "slug": "xc40"
+  },
+  {
+    "name": "XC60",
+    "id": 2098,
+    "slug": "xc60"
+  },
+  {
+    "name": "XC70",
+    "id": 1262,
+    "slug": "xc70"
+  },
+  {
+    "name": "XC90",
+    "id": 1263,
+    "slug": "xc90"
+  }
+]

@@ -1,0 +1,117 @@
+[
+  {
+    "name": "150",
+    "id": 3395,
+    "slug": "150"
+  },
+  {
+    "name": "200",
+    "id": 3396,
+    "slug": "200"
+  },
+  {
+    "name": "50",
+    "id": 3394,
+    "slug": "50"
+  },
+  {
+    "name": "500LA",
+    "id": 3397,
+    "slug": "500la"
+  },
+  {
+    "name": "700",
+    "id": 3398,
+    "slug": "700"
+  },
+  {
+    "name": "800LA",
+    "id": 3399,
+    "slug": "800la"
+  },
+  {
+    "name": "Adventure",
+    "id": 3400,
+    "slug": "adventure"
+  },
+  {
+    "name": "Agility",
+    "id": 3401,
+    "slug": "agility"
+  },
+  {
+    "name": "Enduro",
+    "id": 3403,
+    "slug": "enduro"
+  },
+  {
+    "name": "Golden Eagle",
+    "id": 3402,
+    "slug": "golden-eagle"
+  },
+  {
+    "name": "Kami",
+    "id": 3404,
+    "slug": "kami"
+  },
+  {
+    "name": "Kazoku",
+    "id": 3405,
+    "slug": "kazoku"
+  },
+  {
+    "name": "Leader",
+    "id": 3406,
+    "slug": "leader"
+  },
+  {
+    "name": "Mika",
+    "id": 3407,
+    "slug": "mika"
+  },
+  {
+    "name": "PD",
+    "id": 3408,
+    "slug": "pd"
+  },
+  {
+    "name": "Predator",
+    "id": 3409,
+    "slug": "predator"
+  },
+  {
+    "name": "Raptor",
+    "id": 3410,
+    "slug": "raptor"
+  },
+  {
+    "name": "Royal",
+    "id": 3411,
+    "slug": "royal"
+  },
+  {
+    "name": "Sport",
+    "id": 3412,
+    "slug": "sport"
+  },
+  {
+    "name": "SR",
+    "id": 3414,
+    "slug": "sr"
+  },
+  {
+    "name": "Storm",
+    "id": 3413,
+    "slug": "storm"
+  },
+  {
+    "name": "Terminator",
+    "id": 3415,
+    "slug": "terminator"
+  },
+  {
+    "name": "TT",
+    "id": 3416,
+    "slug": "tt"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "name": "IV (ZVW52) ",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4954,
+    "yearFrom": 2017,
+    "carBodyTypes": [
+      {
+        "name": "лифтбек",
+        "id": 26
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "III (XW35)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4955,
+    "yearFrom": 2012,
+    "yearTo": 2016,
+    "carBodyTypes": [
+      {
+        "name": "лифтбек",
+        "id": 26
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

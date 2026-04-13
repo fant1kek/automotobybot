@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Cheetah EXE",
+    "id": 10568,
+    "slug": "cheetah-exe"
+  },
+  {
+    "name": "Clouded Leopard",
+    "id": 10569,
+    "slug": "clouded-leopard"
+  },
+  {
+    "name": "Mountain Leopard",
+    "id": 10570,
+    "slug": "mountain-leopard"
+  },
+  {
+    "name": "Snow Leopard",
+    "id": 10571,
+    "slug": "snow-leopard"
+  }
+]

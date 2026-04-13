@@ -1,0 +1,57 @@
+[
+  {
+    "name": "125",
+    "id": 4672,
+    "slug": "125"
+  },
+  {
+    "name": "150",
+    "id": 4673,
+    "slug": "150"
+  },
+  {
+    "name": "200",
+    "id": 4674,
+    "slug": "200"
+  },
+  {
+    "name": "250",
+    "id": 4675,
+    "slug": "250"
+  },
+  {
+    "name": "GS",
+    "id": 4676,
+    "slug": "gs"
+  },
+  {
+    "name": "LZX",
+    "id": 4677,
+    "slug": "lzx"
+  },
+  {
+    "name": "MX",
+    "id": 4678,
+    "slug": "mx"
+  },
+  {
+    "name": "Tundra Premium",
+    "id": 11120,
+    "slug": "tundra-premium"
+  },
+  {
+    "name": "Tundra Standart",
+    "id": 11121,
+    "slug": "tundra-standart"
+  },
+  {
+    "name": "ZS",
+    "id": 4679,
+    "slug": "zs"
+  },
+  {
+    "name": "ZS50",
+    "id": 5545,
+    "slug": "zs50"
+  }
+]

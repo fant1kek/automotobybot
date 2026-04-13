@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Fort 350",
+    "id": 10516,
+    "slug": "fort-350"
+  },
+  {
+    "name": "SFA 1000",
+    "id": 10977,
+    "slug": "sfa-1000"
+  },
+  {
+    "name": "SFA 300",
+    "id": 10975,
+    "slug": "sfa-300"
+  },
+  {
+    "name": "SFA 600",
+    "id": 10976,
+    "slug": "sfa-600"
+  },
+  {
+    "name": "SRK 125S",
+    "id": 10405,
+    "slug": "srk-125s"
+  },
+  {
+    "name": "SRK 400",
+    "id": 10406,
+    "slug": "srk-400"
+  },
+  {
+    "name": "SRK 600",
+    "id": 10522,
+    "slug": "srk-600"
+  },
+  {
+    "name": "SRK 600RC",
+    "id": 10525,
+    "slug": "srk-600rc"
+  },
+  {
+    "name": "SRK 700",
+    "id": 10521,
+    "slug": "srk-700"
+  },
+  {
+    "name": "SRK 800 RR",
+    "id": 10526,
+    "slug": "srk-800-rr"
+  },
+  {
+    "name": "SRT 800S",
+    "id": 10523,
+    "slug": "srt-800s"
+  },
+  {
+    "name": "SRT 800SX",
+    "id": 10524,
+    "slug": "srt-800sx"
+  },
+  {
+    "name": "SRV 350 VS",
+    "id": 10517,
+    "slug": "srv-350-vs"
+  },
+  {
+    "name": "SRV 550",
+    "id": 10518,
+    "slug": "srv-550"
+  },
+  {
+    "name": "SRV 600 V4",
+    "id": 10519,
+    "slug": "srv-600-v4"
+  },
+  {
+    "name": "SVT 650 Х",
+    "id": 10520,
+    "slug": "svt-650-x"
+  }
+]

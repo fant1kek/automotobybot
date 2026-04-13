@@ -1,0 +1,22 @@
+[
+  {
+    "name": "EL",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2347,
+    "yearFrom": 1995,
+    "yearTo": 1997,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 3 дв.",
+        "id": 23
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

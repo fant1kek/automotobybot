@@ -1,0 +1,187 @@
+[
+  {
+    "name": "DX",
+    "id": 5740,
+    "slug": "dx"
+  },
+  {
+    "name": "EVO",
+    "id": 10032,
+    "slug": "evo"
+  },
+  {
+    "name": "EX",
+    "id": 5909,
+    "slug": "ex"
+  },
+  {
+    "name": "J1",
+    "id": 3308,
+    "slug": "j1"
+  },
+  {
+    "name": "J2",
+    "id": 3309,
+    "slug": "j2"
+  },
+  {
+    "name": "J5",
+    "id": 3310,
+    "slug": "j5"
+  },
+  {
+    "name": "K6",
+    "id": 10844,
+    "slug": "k6"
+  },
+  {
+    "name": "K7",
+    "id": 11095,
+    "slug": "k7"
+  },
+  {
+    "name": "KIDS",
+    "id": 10000,
+    "slug": "kids"
+  },
+  {
+    "name": "M2",
+    "id": 5807,
+    "slug": "m2"
+  },
+  {
+    "name": "M8",
+    "id": 5808,
+    "slug": "m8"
+  },
+  {
+    "name": "MX",
+    "id": 5741,
+    "slug": "mx"
+  },
+  {
+    "name": "PH",
+    "id": 3311,
+    "slug": "ph"
+  },
+  {
+    "name": "PH125",
+    "id": 10505,
+    "slug": "ph125"
+  },
+  {
+    "name": "PRO",
+    "id": 3312,
+    "slug": "pro"
+  },
+  {
+    "name": "RTC300",
+    "id": 5809,
+    "slug": "rtc300"
+  },
+  {
+    "name": "SSSR Atom",
+    "id": 5739,
+    "slug": "sssr-atom"
+  },
+  {
+    "name": "SSSR Atom Edition",
+    "id": 5738,
+    "slug": "sssr-atom-edition"
+  },
+  {
+    "name": "T4",
+    "id": 10751,
+    "slug": "t4"
+  },
+  {
+    "name": "T5",
+    "id": 10190,
+    "slug": "t5"
+  },
+  {
+    "name": "T7",
+    "id": 10299,
+    "slug": "t7"
+  },
+  {
+    "name": "T8",
+    "id": 10191,
+    "slug": "t8"
+  },
+  {
+    "name": "T9",
+    "id": 10845,
+    "slug": "t9"
+  },
+  {
+    "name": "TS 300R",
+    "id": 11292,
+    "slug": "ts-300r"
+  },
+  {
+    "name": "TT",
+    "id": 5516,
+    "slug": "tt"
+  },
+  {
+    "name": "XT-1",
+    "id": 10189,
+    "slug": "xt-1"
+  },
+  {
+    "name": "Z1",
+    "id": 5802,
+    "slug": "z1"
+  },
+  {
+    "name": "Z10",
+    "id": 10015,
+    "slug": "z10"
+  },
+  {
+    "name": "Z11",
+    "id": 10187,
+    "slug": "z11"
+  },
+  {
+    "name": "Z2",
+    "id": 10208,
+    "slug": "z2"
+  },
+  {
+    "name": "Z3",
+    "id": 5844,
+    "slug": "z3"
+  },
+  {
+    "name": "Z4",
+    "id": 5803,
+    "slug": "z4"
+  },
+  {
+    "name": "Z5",
+    "id": 5804,
+    "slug": "z5"
+  },
+  {
+    "name": "Z6",
+    "id": 5805,
+    "slug": "z6"
+  },
+  {
+    "name": "Z7",
+    "id": 5806,
+    "slug": "z7"
+  },
+  {
+    "name": "Z8",
+    "id": 10846,
+    "slug": "z8"
+  },
+  {
+    "name": "Z9",
+    "id": 10186,
+    "slug": "z9"
+  }
+]

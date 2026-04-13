@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Can-Am Spyder",
+    "id": 5821,
+    "slug": "can-am-spyder"
+  },
+  {
+    "name": "Custom",
+    "id": 5021,
+    "slug": "custom"
+  },
+  {
+    "name": "Гольфкар",
+    "id": 11032,
+    "slug": "golfkar"
+  },
+  {
+    "name": "Редкая модель",
+    "id": 5023,
+    "slug": "redkaya-model"
+  },
+  {
+    "name": "Ретро",
+    "id": 5024,
+    "slug": "retro"
+  },
+  {
+    "name": "Самодельный",
+    "id": 5025,
+    "slug": "samodelnyj"
+  }
+]

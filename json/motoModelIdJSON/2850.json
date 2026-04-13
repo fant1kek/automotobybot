@@ -1,0 +1,77 @@
+[
+  {
+    "name": "AIR",
+    "id": 4268,
+    "slug": "air"
+  },
+  {
+    "name": "Apach",
+    "id": 4269,
+    "slug": "apach"
+  },
+  {
+    "name": "Boss",
+    "id": 4270,
+    "slug": "boss"
+  },
+  {
+    "name": "Charger",
+    "id": 4271,
+    "slug": "charger"
+  },
+  {
+    "name": "Delta",
+    "id": 4272,
+    "slug": "delta"
+  },
+  {
+    "name": "Evolution",
+    "id": 4273,
+    "slug": "evolution"
+  },
+  {
+    "name": "Fire",
+    "id": 4274,
+    "slug": "fire"
+  },
+  {
+    "name": "Freedom",
+    "id": 4275,
+    "slug": "freedom"
+  },
+  {
+    "name": "Hunter",
+    "id": 4276,
+    "slug": "hunter"
+  },
+  {
+    "name": "Illussion",
+    "id": 4277,
+    "slug": "illussion"
+  },
+  {
+    "name": "Lux",
+    "id": 4278,
+    "slug": "lux"
+  },
+  {
+    "name": "Motard",
+    "id": 4279,
+    "slug": "motard"
+  },
+  {
+    "name": "Raptor",
+    "id": 4280,
+    "slug": "raptor"
+  },
+  {
+    "name": "Rocker",
+    "id": 4281,
+    "slug": "rocker"
+  },
+  {
+    "name": "Spirit",
+    "id": 4282,
+    "slug": "spirit"
+  }
+]

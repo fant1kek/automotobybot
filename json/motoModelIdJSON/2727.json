@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Aero",
+    "id": 3087,
+    "slug": "aero"
+  },
+  {
+    "name": "AX",
+    "id": 3088,
+    "slug": "ax"
+  },
+  {
+    "name": "Cobra",
+    "id": 3089,
+    "slug": "cobra"
+  },
+  {
+    "name": "Crossland",
+    "id": 3090,
+    "slug": "crossland"
+  },
+  {
+    "name": "Echo",
+    "id": 3091,
+    "slug": "echo"
+  },
+  {
+    "name": "Elite",
+    "id": 3092,
+    "slug": "elite"
+  },
+  {
+    "name": "Minikolt",
+    "id": 3093,
+    "slug": "minikolt"
+  },
+  {
+    "name": "Overland",
+    "id": 3094,
+    "slug": "overland"
+  },
+  {
+    "name": "Pulsar",
+    "id": 3095,
+    "slug": "pulsar"
+  },
+  {
+    "name": "Revo",
+    "id": 3096,
+    "slug": "revo"
+  },
+  {
+    "name": "SXS",
+    "id": 3097,
+    "slug": "sxs"
+  },
+  {
+    "name": "Urban",
+    "id": 3098,
+    "slug": "urban"
+  }
+]

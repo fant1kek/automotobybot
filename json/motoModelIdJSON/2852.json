@@ -1,0 +1,127 @@
+[
+  {
+    "name": "400 Сruiser",
+    "id": 5729,
+    "slug": "400-sruiser"
+  },
+  {
+    "name": "Arrow",
+    "id": 4289,
+    "slug": "arrow"
+  },
+  {
+    "name": "ATV",
+    "id": 4290,
+    "slug": "atv"
+  },
+  {
+    "name": "Delta",
+    "id": 4291,
+    "slug": "delta"
+  },
+  {
+    "name": "EN250",
+    "id": 10735,
+    "slug": "en250"
+  },
+  {
+    "name": "Enduro",
+    "id": 4292,
+    "slug": "enduro"
+  },
+  {
+    "name": "Flame",
+    "id": 4293,
+    "slug": "flame"
+  },
+  {
+    "name": "Flex",
+    "id": 4294,
+    "slug": "flex"
+  },
+  {
+    "name": "M502N",
+    "id": 10734,
+    "slug": "m502n"
+  },
+  {
+    "name": "Outlander",
+    "id": 4295,
+    "slug": "outlander"
+  },
+  {
+    "name": "RK125",
+    "id": 10553,
+    "slug": "rk125"
+  },
+  {
+    "name": "SB",
+    "id": 4296,
+    "slug": "sb"
+  },
+  {
+    "name": "Skif",
+    "id": 4297,
+    "slug": "skif"
+  },
+  {
+    "name": "Tactic",
+    "id": 4298,
+    "slug": "tactic"
+  },
+  {
+    "name": "Trigger",
+    "id": 4299,
+    "slug": "trigger"
+  },
+  {
+    "name": "UTV",
+    "id": 4300,
+    "slug": "utv"
+  },
+  {
+    "name": "Viking",
+    "id": 5605,
+    "slug": "viking"
+  },
+  {
+    "name": "Vortex",
+    "id": 4301,
+    "slug": "vortex"
+  },
+  {
+    "name": "Zion",
+    "id": 5492,
+    "slug": "zion"
+  },
+  {
+    "name": "Витязь",
+    "id": 5754,
+    "slug": "vityaz"
+  },
+  {
+    "name": "Десна",
+    "id": 4302,
+    "slug": "desna"
+  },
+  {
+    "name": "Ермак",
+    "id": 5756,
+    "slug": "ermak"
+  },
+  {
+    "name": "Капитан",
+    "id": 5757,
+    "slug": "kapitan"
+  },
+  {
+    "name": "Мороз",
+    "id": 5755,
+    "slug": "moroz"
+  },
+  {
+    "name": "Росомаха",
+    "id": 4303,
+    "slug": "rosomaha"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "name": "ATV",
+    "id": 3074,
+    "slug": "atv"
+  },
+  {
+    "name": "Bullet",
+    "id": 3075,
+    "slug": "bullet"
+  },
+  {
+    "name": "Cat",
+    "id": 3076,
+    "slug": "cat"
+  },
+  {
+    "name": "e-Bike",
+    "id": 3077,
+    "slug": "e-bike"
+  },
+  {
+    "name": "Fox 5",
+    "id": 3078,
+    "slug": "fox-5"
+  },
+  {
+    "name": "Fun Cruiser",
+    "id": 3079,
+    "slug": "fun-cruiser"
+  },
+  {
+    "name": "Jet",
+    "id": 3080,
+    "slug": "jet"
+  },
+  {
+    "name": "Noble",
+    "id": 3081,
+    "slug": "noble"
+  },
+  {
+    "name": "Panther",
+    "id": 3082,
+    "slug": "panther"
+  },
+  {
+    "name": "Road Tracer",
+    "id": 3083,
+    "slug": "road-tracer"
+  },
+  {
+    "name": "Silver Fox",
+    "id": 3084,
+    "slug": "silver-fox"
+  },
+  {
+    "name": "Super Sonic",
+    "id": 3085,
+    "slug": "super-sonic"
+  },
+  {
+    "name": "Thunder",
+    "id": 3086,
+    "slug": "thunder"
+  }
+]

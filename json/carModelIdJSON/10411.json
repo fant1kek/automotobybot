@@ -1,0 +1,32 @@
+[
+  {
+    "name": "ES7",
+    "id": 10550,
+    "slug": "es7"
+  },
+  {
+    "name": "ES8",
+    "id": 10711,
+    "slug": "es8"
+  },
+  {
+    "name": "ET5",
+    "id": 10412,
+    "slug": "et5"
+  },
+  {
+    "name": "ET7",
+    "id": 10743,
+    "slug": "et7"
+  },
+  {
+    "name": "Firefly",
+    "id": 10888,
+    "slug": "firefly"
+  },
+  {
+    "name": "Onvo L90",
+    "id": 11040,
+    "slug": "onvo-l90"
+  }
+]

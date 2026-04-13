@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Accord",
+    "id": 4030,
+    "slug": "accord"
+  },
+  {
+    "name": "Admiral",
+    "id": 4031,
+    "slug": "admiral"
+  },
+  {
+    "name": "Bravo",
+    "id": 4032,
+    "slug": "bravo"
+  },
+  {
+    "name": "Challenger",
+    "id": 4033,
+    "slug": "challenger"
+  },
+  {
+    "name": "Cruiser",
+    "id": 4034,
+    "slug": "cruiser"
+  },
+  {
+    "name": "Favorite",
+    "id": 4035,
+    "slug": "favorite"
+  },
+  {
+    "name": "Flagman",
+    "id": 4036,
+    "slug": "flagman"
+  },
+  {
+    "name": "Fly",
+    "id": 4037,
+    "slug": "fly"
+  },
+  {
+    "name": "General",
+    "id": 4038,
+    "slug": "general"
+  },
+  {
+    "name": "Impulse",
+    "id": 4039,
+    "slug": "impulse"
+  },
+  {
+    "name": "Jazz",
+    "id": 4040,
+    "slug": "jazz"
+  },
+  {
+    "name": "Leader",
+    "id": 4041,
+    "slug": "leader"
+  },
+  {
+    "name": "Legend",
+    "id": 4042,
+    "slug": "legend"
+  },
+  {
+    "name": "Matrix",
+    "id": 4043,
+    "slug": "matrix"
+  },
+  {
+    "name": "Maxus",
+    "id": 4044,
+    "slug": "maxus"
+  },
+  {
+    "name": "Mustang",
+    "id": 4045,
+    "slug": "mustang"
+  },
+  {
+    "name": "Pegas",
+    "id": 4046,
+    "slug": "pegas"
+  },
+  {
+    "name": "Premium",
+    "id": 4047,
+    "slug": "premium"
+  },
+  {
+    "name": "Samurai",
+    "id": 4048,
+    "slug": "samurai"
+  },
+  {
+    "name": "Tornado",
+    "id": 4049,
+    "slug": "tornado"
+  },
+  {
+    "name": "Vector",
+    "id": 4050,
+    "slug": "vector"
+  },
+  {
+    "name": "XF",
+    "id": 5432,
+    "slug": "xf"
+  }
+]

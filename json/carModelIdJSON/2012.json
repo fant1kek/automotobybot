@@ -1,0 +1,317 @@
+[
+  {
+    "name": "Atlas",
+    "id": 5846,
+    "slug": "atlas"
+  },
+  {
+    "name": "Atlas Pro",
+    "id": 10115,
+    "slug": "atlas-pro"
+  },
+  {
+    "name": "Binrui",
+    "id": 10672,
+    "slug": "binrui"
+  },
+  {
+    "name": "Binrui Cool",
+    "id": 10673,
+    "slug": "binrui-cool"
+  },
+  {
+    "name": "Binyue",
+    "id": 10751,
+    "slug": "binyue"
+  },
+  {
+    "name": "Binyue Cool",
+    "id": 10456,
+    "slug": "binyue-cool"
+  },
+  {
+    "name": "Binyue L",
+    "id": 10779,
+    "slug": "binyue-l"
+  },
+  {
+    "name": "Boyue",
+    "id": 10410,
+    "slug": "boyue"
+  },
+  {
+    "name": "Boyue Cool",
+    "id": 10446,
+    "slug": "boyue-cool"
+  },
+  {
+    "name": "Boyue L",
+    "id": 10975,
+    "slug": "boyue-l"
+  },
+  {
+    "name": "Boyue Pro",
+    "id": 10819,
+    "slug": "boyue-pro"
+  },
+  {
+    "name": "Cityray",
+    "id": 11065,
+    "slug": "cityray"
+  },
+  {
+    "name": "CK",
+    "id": 2013,
+    "slug": "ck"
+  },
+  {
+    "name": "Coolray",
+    "id": 5996,
+    "slug": "coolray"
+  },
+  {
+    "name": "Cowboy",
+    "id": 10807,
+    "slug": "cowboy"
+  },
+  {
+    "name": "Emgrand ",
+    "id": 2651,
+    "slug": "emgrand"
+  },
+  {
+    "name": "Emgrand EC7",
+    "id": 5470,
+    "slug": "emgrand-ec7"
+  },
+  {
+    "name": "Emgrand GL",
+    "id": 5606,
+    "slug": "emgrand-gl"
+  },
+  {
+    "name": "Emgrand GSe",
+    "id": 10205,
+    "slug": "emgrand-gse"
+  },
+  {
+    "name": "Emgrand GT",
+    "id": 5959,
+    "slug": "emgrand-gt"
+  },
+  {
+    "name": "Emgrand L",
+    "id": 10710,
+    "slug": "emgrand-l"
+  },
+  {
+    "name": "Emgrand S",
+    "id": 10935,
+    "slug": "emgrand-s"
+  },
+  {
+    "name": "Emgrand X7",
+    "id": 2595,
+    "slug": "emgrand-x7"
+  },
+  {
+    "name": "EX2",
+    "id": 11003,
+    "slug": "ex2"
+  },
+  {
+    "name": "EX5",
+    "id": 10902,
+    "slug": "ex5"
+  },
+  {
+    "name": "Farizon FX",
+    "id": 10798,
+    "slug": "farizon-fx"
+  },
+  {
+    "name": "FC (Vision)",
+    "id": 2016,
+    "slug": "fc-vision"
+  },
+  {
+    "name": "Galaxy A7",
+    "id": 10993,
+    "slug": "galaxy-a7"
+  },
+  {
+    "name": "Galaxy E5",
+    "id": 10686,
+    "slug": "galaxy-e5"
+  },
+  {
+    "name": "Galaxy E8",
+    "id": 10601,
+    "slug": "galaxy-e8"
+  },
+  {
+    "name": "Galaxy L6",
+    "id": 10903,
+    "slug": "galaxy-l6"
+  },
+  {
+    "name": "Galaxy L7",
+    "id": 10387,
+    "slug": "galaxy-l7"
+  },
+  {
+    "name": "Galaxy LEVC L380",
+    "id": 11055,
+    "slug": "galaxy-levc-l380"
+  },
+  {
+    "name": "Galaxy M9",
+    "id": 10991,
+    "slug": "galaxy-m9"
+  },
+  {
+    "name": "Galaxy Starshine 6",
+    "id": 11046,
+    "slug": "galaxy-starshine-6"
+  },
+  {
+    "name": "Galaxy Starship 7",
+    "id": 10892,
+    "slug": "galaxy-starship-7"
+  },
+  {
+    "name": "Galaxy V900",
+    "id": 11047,
+    "slug": "galaxy-v900"
+  },
+  {
+    "name": "GC6",
+    "id": 2650,
+    "slug": "gc6"
+  },
+  {
+    "name": "GE",
+    "id": 10032,
+    "slug": "ge"
+  },
+  {
+    "name": "Geometry A",
+    "id": 10024,
+    "slug": "geometry-a"
+  },
+  {
+    "name": "Geometry C",
+    "id": 10128,
+    "slug": "geometry-c"
+  },
+  {
+    "name": "Geometry E",
+    "id": 10374,
+    "slug": "geometry-e"
+  },
+  {
+    "name": "Geometry G6",
+    "id": 10322,
+    "slug": "geometry-g6"
+  },
+  {
+    "name": "GS",
+    "id": 10051,
+    "slug": "gs"
+  },
+  {
+    "name": "Haoyue",
+    "id": 10995,
+    "slug": "haoyue"
+  },
+  {
+    "name": "Haoyue L",
+    "id": 10830,
+    "slug": "haoyue-l"
+  },
+  {
+    "name": "Icon",
+    "id": 10708,
+    "slug": "icon"
+  },
+  {
+    "name": "Jiaji",
+    "id": 10504,
+    "slug": "jiaji"
+  },
+  {
+    "name": "KX11",
+    "id": 10199,
+    "slug": "kx11"
+  },
+  {
+    "name": "LC Cross",
+    "id": 2646,
+    "slug": "lc-cross"
+  },
+  {
+    "name": "MK",
+    "id": 2652,
+    "slug": "mk"
+  },
+  {
+    "name": "MK Cross",
+    "id": 2015,
+    "slug": "mk-cross"
+  },
+  {
+    "name": "Monjaro",
+    "id": 10294,
+    "slug": "monjaro"
+  },
+  {
+    "name": "Okavango",
+    "id": 10291,
+    "slug": "okavango"
+  },
+  {
+    "name": "Panda",
+    "id": 5236,
+    "slug": "panda"
+  },
+  {
+    "name": "Panda Mini",
+    "id": 10558,
+    "slug": "panda-mini"
+  },
+  {
+    "name": "Preface",
+    "id": 10494,
+    "slug": "preface"
+  },
+  {
+    "name": "SC7",
+    "id": 2509,
+    "slug": "sc7"
+  },
+  {
+    "name": "Star Wish",
+    "id": 10718,
+    "slug": "star-wish"
+  },
+  {
+    "name": "Tugella",
+    "id": 10028,
+    "slug": "tugella"
+  },
+  {
+    "name": "Xingyuan",
+    "id": 10805,
+    "slug": "xingyuan"
+  },
+  {
+    "name": "Xingyue",
+    "id": 10835,
+    "slug": "xingyue"
+  },
+  {
+    "name": "Xingyue L",
+    "id": 10509,
+    "slug": "xingyue-l"
+  }
+]

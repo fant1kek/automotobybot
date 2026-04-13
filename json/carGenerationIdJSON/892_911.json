@@ -1,0 +1,102 @@
+[
+  {
+    "name": "V (HGY51)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1671,
+    "yearFrom": 2012,
+    "yearTo": 2020,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "IV (F50)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1672,
+    "yearFrom": 2001,
+    "yearTo": 2012,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "III (Y33)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1673,
+    "yearFrom": 1996,
+    "yearTo": 2001,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II (Y32)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1674,
+    "yearFrom": 1991,
+    "yearTo": 1996,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": " I (Y31)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1676,
+    "yearFrom": 1988,
+    "yearTo": 1991,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

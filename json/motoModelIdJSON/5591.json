@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Alien",
+    "id": 5593,
+    "slug": "alien"
+  },
+  {
+    "name": "Arrow",
+    "id": 5594,
+    "slug": "arrow"
+  },
+  {
+    "name": "Barracuda",
+    "id": 5595,
+    "slug": "barracuda"
+  },
+  {
+    "name": "Cereno",
+    "id": 5596,
+    "slug": "cereno"
+  },
+  {
+    "name": "Chinaboy",
+    "id": 5597,
+    "slug": "chinaboy"
+  },
+  {
+    "name": "Cobra",
+    "id": 5598,
+    "slug": "cobra"
+  },
+  {
+    "name": "Fonero",
+    "id": 5592,
+    "slug": "fonero"
+  }
+]

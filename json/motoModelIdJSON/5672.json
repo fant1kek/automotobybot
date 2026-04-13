@@ -1,0 +1,177 @@
+[
+  {
+    "name": "125",
+    "id": 5673,
+    "slug": "125"
+  },
+  {
+    "name": "150",
+    "id": 5674,
+    "slug": "150"
+  },
+  {
+    "name": "300 Carb",
+    "id": 5814,
+    "slug": "300-carb"
+  },
+  {
+    "name": "A2 Basic",
+    "id": 5812,
+    "slug": "a2-basic"
+  },
+  {
+    "name": "A2 HSQ",
+    "id": 11280,
+    "slug": "a2-hsq"
+  },
+  {
+    "name": "A2 K19",
+    "id": 11279,
+    "slug": "a2-k19"
+  },
+  {
+    "name": "A2 Lux",
+    "id": 5813,
+    "slug": "a2-lux"
+  },
+  {
+    "name": "A3",
+    "id": 10060,
+    "slug": "a3"
+  },
+  {
+    "name": "A5",
+    "id": 5924,
+    "slug": "a5"
+  },
+  {
+    "name": "A6",
+    "id": 5925,
+    "slug": "a6"
+  },
+  {
+    "name": "A7",
+    "id": 5922,
+    "slug": "a7"
+  },
+  {
+    "name": "A8",
+    "id": 10061,
+    "slug": "a8"
+  },
+  {
+    "name": "ATV 300 Lux",
+    "id": 11123,
+    "slug": "atv-300-lux"
+  },
+  {
+    "name": "Capitan 200",
+    "id": 11068,
+    "slug": "capitan-200"
+  },
+  {
+    "name": "City 250",
+    "id": 10763,
+    "slug": "city-250"
+  },
+  {
+    "name": "Classic 8",
+    "id": 5930,
+    "slug": "classic-8"
+  },
+  {
+    "name": "Condor",
+    "id": 5675,
+    "slug": "condor"
+  },
+  {
+    "name": "CRF 250 LUX",
+    "id": 11282,
+    "slug": "crf-250-lux"
+  },
+  {
+    "name": "Enduro 250",
+    "id": 5676,
+    "slug": "enduro-250"
+  },
+  {
+    "name": "Enduro 300 Pro/EFI",
+    "id": 5677,
+    "slug": "enduro-300-pro-efi"
+  },
+  {
+    "name": "Enduro 450 Pro/EFI",
+    "id": 5678,
+    "slug": "enduro-450-pro-efi"
+  },
+  {
+    "name": "Falcon",
+    "id": 5679,
+    "slug": "falcon"
+  },
+  {
+    "name": "Forester 200",
+    "id": 5929,
+    "slug": "forester-200"
+  },
+  {
+    "name": "FX 250 basic",
+    "id": 5811,
+    "slug": "fx-250-basic"
+  },
+  {
+    "name": "FX 250 Lux",
+    "id": 5810,
+    "slug": "fx-250-lux"
+  },
+  {
+    "name": "Hunter 150",
+    "id": 5681,
+    "slug": "hunter-150"
+  },
+  {
+    "name": "Hunter 200",
+    "id": 5826,
+    "slug": "hunter-200"
+  },
+  {
+    "name": "Hunter 7 Lite",
+    "id": 5682,
+    "slug": "hunter-7-lite"
+  },
+  {
+    "name": "Hunter 8",
+    "id": 5928,
+    "slug": "hunter-8"
+  },
+  {
+    "name": "LX 300",
+    "id": 10062,
+    "slug": "lx-300"
+  },
+  {
+    "name": "MT 250",
+    "id": 10063,
+    "slug": "mt-250"
+  },
+  {
+    "name": "MT 300 GS",
+    "id": 11281,
+    "slug": "mt-300-gs"
+  },
+  {
+    "name": "Orion 200",
+    "id": 5680,
+    "slug": "orion-200"
+  },
+  {
+    "name": "Ray 200 Premium",
+    "id": 11122,
+    "slug": "ray-200-premium"
+  },
+  {
+    "name": "Tourist 250",
+    "id": 10764,
+    "slug": "tourist-250"
+  }
+]

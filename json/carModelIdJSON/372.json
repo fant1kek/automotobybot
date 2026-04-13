@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Acadia",
+    "id": 2314,
+    "slug": "acadia"
+  },
+  {
+    "name": "Canyon",
+    "id": 5607,
+    "slug": "canyon"
+  },
+  {
+    "name": "Envoy",
+    "id": 373,
+    "slug": "envoy"
+  },
+  {
+    "name": "Hummer EV",
+    "id": 10556,
+    "slug": "hummer-ev"
+  },
+  {
+    "name": "Jimmy",
+    "id": 374,
+    "slug": "jimmy"
+  },
+  {
+    "name": "Safari",
+    "id": 375,
+    "slug": "safari"
+  },
+  {
+    "name": "Savana",
+    "id": 376,
+    "slug": "savana"
+  },
+  {
+    "name": "Sierra",
+    "id": 2520,
+    "slug": "sierra"
+  },
+  {
+    "name": "Sonoma",
+    "id": 377,
+    "slug": "sonoma"
+  },
+  {
+    "name": "Suburban",
+    "id": 378,
+    "slug": "suburban"
+  },
+  {
+    "name": "Terrain",
+    "id": 2423,
+    "slug": "terrain"
+  },
+  {
+    "name": "Typhoon",
+    "id": 380,
+    "slug": "typhoon"
+  },
+  {
+    "name": "Vandura",
+    "id": 381,
+    "slug": "vandura"
+  },
+  {
+    "name": "Yukon",
+    "id": 382,
+    "slug": "yukon"
+  }
+]

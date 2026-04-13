@@ -1,0 +1,22 @@
+[
+  {
+    "name": "BR 470",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4656,
+    "yearFrom": 2017,
+    "yearTo": 2020,
+    "carBodyTypes": [
+      {
+        "name": "пикап",
+        "id": 8
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

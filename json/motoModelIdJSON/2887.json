@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Apache",
+    "id": 4703,
+    "slug": "apache"
+  },
+  {
+    "name": "Charm",
+    "id": 4704,
+    "slug": "charm"
+  },
+  {
+    "name": "Classic",
+    "id": 4705,
+    "slug": "classic"
+  },
+  {
+    "name": "Dolphin",
+    "id": 4707,
+    "slug": "dolphin"
+  },
+  {
+    "name": "Farmer",
+    "id": 4708,
+    "slug": "farmer"
+  },
+  {
+    "name": "Fighter",
+    "id": 4709,
+    "slug": "fighter"
+  },
+  {
+    "name": "Flame",
+    "id": 4710,
+    "slug": "flame"
+  },
+  {
+    "name": "Harley",
+    "id": 4711,
+    "slug": "harley"
+  },
+  {
+    "name": "Irokez",
+    "id": 4712,
+    "slug": "irokez"
+  },
+  {
+    "name": "JJ",
+    "id": 5301,
+    "slug": "jj"
+  },
+  {
+    "name": "Korsar",
+    "id": 4713,
+    "slug": "korsar"
+  },
+  {
+    "name": "Leader",
+    "id": 4714,
+    "slug": "leader"
+  },
+  {
+    "name": "Machete",
+    "id": 4715,
+    "slug": "machete"
+  },
+  {
+    "name": "Road Wanderer",
+    "id": 4716,
+    "slug": "road-wanderer"
+  },
+  {
+    "name": "Saigak",
+    "id": 10231,
+    "slug": "saigak"
+  },
+  {
+    "name": "Slider",
+    "id": 4717,
+    "slug": "slider"
+  },
+  {
+    "name": "Spider",
+    "id": 4718,
+    "slug": "spider"
+  },
+  {
+    "name": "Torero",
+    "id": 4719,
+    "slug": "torero"
+  },
+  {
+    "name": "Turin",
+    "id": 4720,
+    "slug": "turin"
+  },
+  {
+    "name": "Virginia",
+    "id": 4721,
+    "slug": "virginia"
+  },
+  {
+    "name": "Zebra",
+    "id": 4722,
+    "slug": "zebra"
+  },
+  {
+    "name": "Сobra",
+    "id": 4706,
+    "slug": "sobra"
+  }
+]

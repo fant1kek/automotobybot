@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Aquila",
+    "id": 3610,
+    "slug": "aquila"
+  },
+  {
+    "name": "Comet",
+    "id": 3611,
+    "slug": "comet"
+  },
+  {
+    "name": "Cruise",
+    "id": 3612,
+    "slug": "cruise"
+  },
+  {
+    "name": "GA",
+    "id": 3613,
+    "slug": "ga"
+  },
+  {
+    "name": "GF",
+    "id": 3614,
+    "slug": "gf"
+  },
+  {
+    "name": "GT",
+    "id": 3615,
+    "slug": "gt"
+  },
+  {
+    "name": "GV",
+    "id": 3616,
+    "slug": "gv"
+  },
+  {
+    "name": "Karion",
+    "id": 3617,
+    "slug": "karion"
+  },
+  {
+    "name": "KR",
+    "id": 3618,
+    "slug": "kr"
+  },
+  {
+    "name": "MS1",
+    "id": 3619,
+    "slug": "ms1"
+  },
+  {
+    "name": "MS3",
+    "id": 3620,
+    "slug": "ms3"
+  },
+  {
+    "name": "Rally",
+    "id": 3621,
+    "slug": "rally"
+  },
+  {
+    "name": "RT",
+    "id": 3622,
+    "slug": "rt"
+  },
+  {
+    "name": "RX",
+    "id": 3623,
+    "slug": "rx"
+  },
+  {
+    "name": "SD",
+    "id": 3624,
+    "slug": "sd"
+  },
+  {
+    "name": "SF",
+    "id": 3625,
+    "slug": "sf"
+  },
+  {
+    "name": "ST",
+    "id": 3626,
+    "slug": "st"
+  },
+  {
+    "name": "T650",
+    "id": 3627,
+    "slug": "t650"
+  },
+  {
+    "name": "TE",
+    "id": 3628,
+    "slug": "te"
+  },
+  {
+    "name": "XRX",
+    "id": 3629,
+    "slug": "xrx"
+  }
+]

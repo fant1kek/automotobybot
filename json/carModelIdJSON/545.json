@@ -1,0 +1,307 @@
+[
+  {
+    "name": "Amanti",
+    "id": 1991,
+    "slug": "amanti"
+  },
+  {
+    "name": "Avella",
+    "id": 546,
+    "slug": "avella"
+  },
+  {
+    "name": "Besta",
+    "id": 547,
+    "slug": "besta"
+  },
+  {
+    "name": "Borrego",
+    "id": 10123,
+    "slug": "borrego"
+  },
+  {
+    "name": "Cadenza",
+    "id": 2192,
+    "slug": "cadenza"
+  },
+  {
+    "name": "Capital",
+    "id": 548,
+    "slug": "capital"
+  },
+  {
+    "name": "Carens",
+    "id": 549,
+    "slug": "carens"
+  },
+  {
+    "name": "Carnival",
+    "id": 550,
+    "slug": "carnival"
+  },
+  {
+    "name": "Carstar",
+    "id": 551,
+    "slug": "carstar"
+  },
+  {
+    "name": "Cee'd",
+    "id": 1980,
+    "slug": "ceed"
+  },
+  {
+    "name": "Cee'd GT",
+    "id": 11031,
+    "slug": "ceed-gt"
+  },
+  {
+    "name": "Cerato",
+    "id": 1960,
+    "slug": "cerato"
+  },
+  {
+    "name": "Clarus",
+    "id": 552,
+    "slug": "clarus"
+  },
+  {
+    "name": "Concord",
+    "id": 5625,
+    "slug": "concord"
+  },
+  {
+    "name": "Elan",
+    "id": 553,
+    "slug": "elan"
+  },
+  {
+    "name": "Enterprise",
+    "id": 554,
+    "slug": "enterprise"
+  },
+  {
+    "name": "EV5",
+    "id": 10553,
+    "slug": "ev5"
+  },
+  {
+    "name": "EV6",
+    "id": 10114,
+    "slug": "ev6"
+  },
+  {
+    "name": "EV9",
+    "id": 10676,
+    "slug": "ev9"
+  },
+  {
+    "name": "Forte",
+    "id": 2189,
+    "slug": "forte"
+  },
+  {
+    "name": "Joice",
+    "id": 555,
+    "slug": "joice"
+  },
+  {
+    "name": "K3",
+    "id": 10575,
+    "slug": "k3"
+  },
+  {
+    "name": "K5",
+    "id": 10027,
+    "slug": "k5"
+  },
+  {
+    "name": "K7",
+    "id": 10122,
+    "slug": "k7"
+  },
+  {
+    "name": "K8",
+    "id": 10441,
+    "slug": "k8"
+  },
+  {
+    "name": "K900",
+    "id": 5987,
+    "slug": "k900"
+  },
+  {
+    "name": "KX1",
+    "id": 10785,
+    "slug": "kx1"
+  },
+  {
+    "name": "KX3",
+    "id": 10202,
+    "slug": "kx3"
+  },
+  {
+    "name": "Magentis",
+    "id": 556,
+    "slug": "magentis"
+  },
+  {
+    "name": "Mohave",
+    "id": 2132,
+    "slug": "mohave"
+  },
+  {
+    "name": "Morning",
+    "id": 10763,
+    "slug": "morning"
+  },
+  {
+    "name": "Niro",
+    "id": 5626,
+    "slug": "niro"
+  },
+  {
+    "name": "Opirus",
+    "id": 2072,
+    "slug": "opirus"
+  },
+  {
+    "name": "Optima",
+    "id": 558,
+    "slug": "optima"
+  },
+  {
+    "name": "Picanto",
+    "id": 1737,
+    "slug": "picanto"
+  },
+  {
+    "name": "Potentia",
+    "id": 559,
+    "slug": "potentia"
+  },
+  {
+    "name": "Pregio",
+    "id": 560,
+    "slug": "pregio"
+  },
+  {
+    "name": "Pride",
+    "id": 561,
+    "slug": "pride"
+  },
+  {
+    "name": "ProCeed",
+    "id": 10112,
+    "slug": "proceed"
+  },
+  {
+    "name": "Quoris",
+    "id": 2647,
+    "slug": "quoris"
+  },
+  {
+    "name": "Retona",
+    "id": 562,
+    "slug": "retona"
+  },
+  {
+    "name": "Rio",
+    "id": 563,
+    "slug": "rio"
+  },
+  {
+    "name": "Rio X (X-Line)",
+    "id": 10296,
+    "slug": "rio-x-x-line"
+  },
+  {
+    "name": "Rondo",
+    "id": 5952,
+    "slug": "rondo"
+  },
+  {
+    "name": "Sedona",
+    "id": 564,
+    "slug": "sedona"
+  },
+  {
+    "name": "Seltos",
+    "id": 5993,
+    "slug": "seltos"
+  },
+  {
+    "name": "Sephia",
+    "id": 565,
+    "slug": "sephia"
+  },
+  {
+    "name": "Shuma",
+    "id": 566,
+    "slug": "shuma"
+  },
+  {
+    "name": "Sorento",
+    "id": 567,
+    "slug": "sorento"
+  },
+  {
+    "name": "Soul",
+    "id": 2195,
+    "slug": "soul"
+  },
+  {
+    "name": "Soul EV",
+    "id": 10012,
+    "slug": "soulev"
+  },
+  {
+    "name": "Spectra",
+    "id": 568,
+    "slug": "spectra"
+  },
+  {
+    "name": "Sportage",
+    "id": 569,
+    "slug": "sportage"
+  },
+  {
+    "name": "Stinger",
+    "id": 5851,
+    "slug": "stinger"
+  },
+  {
+    "name": "Stonic",
+    "id": 10069,
+    "slug": "stonic"
+  },
+  {
+    "name": "Telluride",
+    "id": 10452,
+    "slug": "telluride"
+  },
+  {
+    "name": "Towner",
+    "id": 2196,
+    "slug": "towner"
+  },
+  {
+    "name": "Venga",
+    "id": 2231,
+    "slug": "venga"
+  },
+  {
+    "name": "Visto",
+    "id": 571,
+    "slug": "visto"
+  },
+  {
+    "name": "X-Trek",
+    "id": 2197,
+    "slug": "x-trek"
+  },
+  {
+    "name": "XCeed",
+    "id": 10216,
+    "slug": "xceed"
+  }
+]

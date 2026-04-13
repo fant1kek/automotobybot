@@ -1,0 +1,32 @@
+[
+  {
+    "name": "ATV",
+    "id": 3167,
+    "slug": "atv"
+  },
+  {
+    "name": "PB",
+    "id": 3168,
+    "slug": "pb"
+  },
+  {
+    "name": "PD",
+    "id": 3169,
+    "slug": "pd"
+  },
+  {
+    "name": "Pro",
+    "id": 3170,
+    "slug": "pro"
+  },
+  {
+    "name": "SR",
+    "id": 3171,
+    "slug": "sr"
+  },
+  {
+    "name": "UTV",
+    "id": 3172,
+    "slug": "utv"
+  }
+]

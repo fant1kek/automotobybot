@@ -1,0 +1,26 @@
+[
+  {
+    "name": "HW",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 815,
+    "yearFrom": 1988,
+    "yearTo": 1995,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "50 ES",
+    "id": 10794,
+    "slug": "50-es"
+  },
+  {
+    "name": "ATV",
+    "id": 5939,
+    "slug": "atv"
+  },
+  {
+    "name": "CX250",
+    "id": 10383,
+    "slug": "cx250"
+  },
+  {
+    "name": "GRIZLIK 200 ULTRA",
+    "id": 10812,
+    "slug": "grizlik-200-ultra"
+  },
+  {
+    "name": "GRIZLIK MIDI ES BW",
+    "id": 10795,
+    "slug": "grizlik-midi-es-bw"
+  },
+  {
+    "name": "LD 300",
+    "id": 10065,
+    "slug": "ld-300"
+  },
+  {
+    "name": "MX",
+    "id": 10388,
+    "slug": "mx"
+  }
+]

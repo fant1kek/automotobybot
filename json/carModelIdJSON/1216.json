@@ -1,0 +1,407 @@
+[
+  {
+    "name": "Amarok",
+    "id": 2320,
+    "slug": "amarok"
+  },
+  {
+    "name": "Arteon",
+    "id": 10020,
+    "slug": "arteon"
+  },
+  {
+    "name": "Arteon R",
+    "id": 10737,
+    "slug": "arteon-r"
+  },
+  {
+    "name": "Atlas",
+    "id": 5980,
+    "slug": "atlas"
+  },
+  {
+    "name": "Atlas Cross Sport",
+    "id": 10265,
+    "slug": "atlas-cross-sport"
+  },
+  {
+    "name": "Beetle",
+    "id": 1217,
+    "slug": "beetle"
+  },
+  {
+    "name": "Bora",
+    "id": 1218,
+    "slug": "bora"
+  },
+  {
+    "name": "Caddy",
+    "id": 1219,
+    "slug": "caddy"
+  },
+  {
+    "name": "Caddy MAXI",
+    "id": 5855,
+    "slug": "caddy-maxi"
+  },
+  {
+    "name": "California",
+    "id": 5916,
+    "slug": "california"
+  },
+  {
+    "name": "Caravelle",
+    "id": 5913,
+    "slug": "caravelle"
+  },
+  {
+    "name": "Corrado",
+    "id": 1220,
+    "slug": "corrado"
+  },
+  {
+    "name": "Derby",
+    "id": 5732,
+    "slug": "derby"
+  },
+  {
+    "name": "e-Bora",
+    "id": 10019,
+    "slug": "e-bora"
+  },
+  {
+    "name": "e-Caddy",
+    "id": 10536,
+    "slug": "e-caddy"
+  },
+  {
+    "name": "e-Golf",
+    "id": 5948,
+    "slug": "e-golf"
+  },
+  {
+    "name": "e-Lavida",
+    "id": 10097,
+    "slug": "e-lavida"
+  },
+  {
+    "name": "Eos",
+    "id": 2075,
+    "slug": "eos"
+  },
+  {
+    "name": "EuroVan",
+    "id": 10538,
+    "slug": "eurovan"
+  },
+  {
+    "name": "Fox",
+    "id": 1984,
+    "slug": "fox"
+  },
+  {
+    "name": "Gol",
+    "id": 1534,
+    "slug": "gol"
+  },
+  {
+    "name": "Golf",
+    "id": 5908,
+    "slug": "golf"
+  },
+  {
+    "name": "Golf Alltrack",
+    "id": 10046,
+    "slug": "alltrack"
+  },
+  {
+    "name": "Golf Country",
+    "id": 1221,
+    "slug": "golf-country"
+  },
+  {
+    "name": "Golf GTD",
+    "id": 10389,
+    "slug": "golf-gtd"
+  },
+  {
+    "name": "Golf GTE",
+    "id": 10495,
+    "slug": "golf-gte"
+  },
+  {
+    "name": "Golf GTI",
+    "id": 5909,
+    "slug": "golf-gti"
+  },
+  {
+    "name": "Golf Plus",
+    "id": 2656,
+    "slug": "golf-plus"
+  },
+  {
+    "name": "Golf R",
+    "id": 5910,
+    "slug": "golf-r"
+  },
+  {
+    "name": "Golf R32",
+    "id": 5911,
+    "slug": "golf-r32"
+  },
+  {
+    "name": "Golf Sportsvan",
+    "id": 5964,
+    "slug": "golf-sportsvan"
+  },
+  {
+    "name": "ID.3",
+    "id": 10062,
+    "slug": "id-3"
+  },
+  {
+    "name": "ID.4",
+    "id": 10063,
+    "slug": "id-4"
+  },
+  {
+    "name": "ID.6",
+    "id": 10138,
+    "slug": "id-6"
+  },
+  {
+    "name": "ID.7",
+    "id": 10653,
+    "slug": "id-7"
+  },
+  {
+    "name": "ID.Buzz",
+    "id": 10989,
+    "slug": "id-buzz"
+  },
+  {
+    "name": "ID.UNYX",
+    "id": 10669,
+    "slug": "id-unyx"
+  },
+  {
+    "name": "Iltis",
+    "id": 5733,
+    "slug": "iltis"
+  },
+  {
+    "name": "Jetta",
+    "id": 1223,
+    "slug": "jetta"
+  },
+  {
+    "name": "Lamando",
+    "id": 10909,
+    "slug": "lamando"
+  },
+  {
+    "name": "Lavida Plus ",
+    "id": 10021,
+    "slug": "lavida-plus"
+  },
+  {
+    "name": "Lavida XR",
+    "id": 10898,
+    "slug": "lavida-xr"
+  },
+  {
+    "name": "Lupo",
+    "id": 1226,
+    "slug": "lupo"
+  },
+  {
+    "name": "Multivan",
+    "id": 5914,
+    "slug": "multivan"
+  },
+  {
+    "name": "Passat",
+    "id": 5912,
+    "slug": "passat"
+  },
+  {
+    "name": "Passat (China)",
+    "id": 10532,
+    "slug": "passat-china"
+  },
+  {
+    "name": "Passat (USA)",
+    "id": 5835,
+    "slug": "passat-usa"
+  },
+  {
+    "name": "Passat Alltrack",
+    "id": 5261,
+    "slug": "passat-alltrack"
+  },
+  {
+    "name": "Passat CC",
+    "id": 2074,
+    "slug": "passat-cc"
+  },
+  {
+    "name": "Phaeton",
+    "id": 1228,
+    "slug": "phaeton"
+  },
+  {
+    "name": "Pointer",
+    "id": 5309,
+    "slug": "pointer"
+  },
+  {
+    "name": "Polo",
+    "id": 1229,
+    "slug": "polo"
+  },
+  {
+    "name": "Polo GTI",
+    "id": 5921,
+    "slug": "polo-gti"
+  },
+  {
+    "name": "Polo Sedan",
+    "id": 5920,
+    "slug": "polo-sedan"
+  },
+  {
+    "name": "Rabbit",
+    "id": 10958,
+    "slug": "rabbit"
+  },
+  {
+    "name": "Routan",
+    "id": 2104,
+    "slug": "routan"
+  },
+  {
+    "name": "Santana",
+    "id": 1425,
+    "slug": "santana"
+  },
+  {
+    "name": "Scirocco",
+    "id": 1231,
+    "slug": "scirocco"
+  },
+  {
+    "name": "Sharan",
+    "id": 1230,
+    "slug": "sharan"
+  },
+  {
+    "name": "T-Cross",
+    "id": 10207,
+    "slug": "t-cross"
+  },
+  {
+    "name": "T-Roc",
+    "id": 10076,
+    "slug": "t-roc"
+  },
+  {
+    "name": "T-Roc R",
+    "id": 10302,
+    "slug": "t-roc-r"
+  },
+  {
+    "name": "Taigo",
+    "id": 10221,
+    "slug": "taigo"
+  },
+  {
+    "name": "Talagon",
+    "id": 11001,
+    "slug": "talagon"
+  },
+  {
+    "name": "Taos",
+    "id": 10081,
+    "slug": "taos"
+  },
+  {
+    "name": "Taro",
+    "id": 1234,
+    "slug": "taro"
+  },
+  {
+    "name": "Tavendor",
+    "id": 10668,
+    "slug": "tavendor"
+  },
+  {
+    "name": "Tayron",
+    "id": 10745,
+    "slug": "tayron"
+  },
+  {
+    "name": "Teramont",
+    "id": 5842,
+    "slug": "teramont"
+  },
+  {
+    "name": "Tharu",
+    "id": 10868,
+    "slug": "tharu"
+  },
+  {
+    "name": "Tharu XR",
+    "id": 11042,
+    "slug": "tharu-xr"
+  },
+  {
+    "name": "Tiguan",
+    "id": 1974,
+    "slug": "tiguan"
+  },
+  {
+    "name": "Tiguan Allspace",
+    "id": 10282,
+    "slug": "tiguan-allspace"
+  },
+  {
+    "name": "Tiguan R",
+    "id": 10283,
+    "slug": "tiguan-r"
+  },
+  {
+    "name": "Touareg",
+    "id": 1235,
+    "slug": "touareg"
+  },
+  {
+    "name": "Touran",
+    "id": 1236,
+    "slug": "touran"
+  },
+  {
+    "name": "Touran Cross",
+    "id": 10777,
+    "slug": "touran-cross"
+  },
+  {
+    "name": "Transporter",
+    "id": 5915,
+    "slug": "transporter"
+  },
+  {
+    "name": "Type 2",
+    "id": 2673,
+    "slug": "type-2"
+  },
+  {
+    "name": "up!",
+    "id": 2674,
+    "slug": "up"
+  },
+  {
+    "name": "Vento",
+    "id": 1237,
+    "slug": "vento"
+  }
+]

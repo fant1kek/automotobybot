@@ -1,0 +1,62 @@
+[
+  {
+    "name": "404 DS",
+    "id": 3343,
+    "slug": "404-ds"
+  },
+  {
+    "name": "450 DS",
+    "id": 3344,
+    "slug": "450-ds"
+  },
+  {
+    "name": "604",
+    "id": 3345,
+    "slug": "604"
+  },
+  {
+    "name": "644 DS",
+    "id": 3346,
+    "slug": "644-ds"
+  },
+  {
+    "name": "C-XR",
+    "id": 3347,
+    "slug": "c-xr"
+  },
+  {
+    "name": "FT",
+    "id": 3348,
+    "slug": "ft"
+  },
+  {
+    "name": "LX",
+    "id": 3349,
+    "slug": "lx"
+  },
+  {
+    "name": "R30",
+    "id": 3350,
+    "slug": "r30"
+  },
+  {
+    "name": "RL",
+    "id": 3351,
+    "slug": "rl"
+  },
+  {
+    "name": "SM",
+    "id": 3352,
+    "slug": "sm"
+  },
+  {
+    "name": "SR",
+    "id": 3353,
+    "slug": "sr"
+  },
+  {
+    "name": "TL",
+    "id": 3354,
+    "slug": "tl"
+  }
+]

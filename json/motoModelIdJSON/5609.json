@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Avenger Cruise",
+    "id": 5635,
+    "slug": "avenger-cruise"
+  },
+  {
+    "name": "Avenger street",
+    "id": 5636,
+    "slug": "avenger-street"
+  },
+  {
+    "name": "Boxer",
+    "id": 5633,
+    "slug": "boxer"
+  },
+  {
+    "name": "Dominar",
+    "id": 5632,
+    "slug": "dominar"
+  },
+  {
+    "name": "Pulsar",
+    "id": 5610,
+    "slug": "pulsar"
+  },
+  {
+    "name": "V 150",
+    "id": 5634,
+    "slug": "v-150"
+  }
+]

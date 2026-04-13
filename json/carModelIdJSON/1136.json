@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Alcyone",
+    "id": 5700,
+    "slug": "alcyone"
+  },
+  {
+    "name": "Ascent",
+    "id": 10030,
+    "slug": "ascent"
+  },
+  {
+    "name": "Baja",
+    "id": 1684,
+    "slug": "baja"
+  },
+  {
+    "name": "BRZ",
+    "id": 2667,
+    "slug": "brz"
+  },
+  {
+    "name": "Crosstrek",
+    "id": 10359,
+    "slug": "crosstrek"
+  },
+  {
+    "name": "Domingo",
+    "id": 1139,
+    "slug": "domingo"
+  },
+  {
+    "name": "Forester",
+    "id": 1142,
+    "slug": "forester"
+  },
+  {
+    "name": "Impreza",
+    "id": 1143,
+    "slug": "impreza"
+  },
+  {
+    "name": "Justy",
+    "id": 1144,
+    "slug": "justy"
+  },
+  {
+    "name": "Legacy",
+    "id": 1145,
+    "slug": "legacy"
+  },
+  {
+    "name": "Leone",
+    "id": 1146,
+    "slug": "leone"
+  },
+  {
+    "name": "Levorg",
+    "id": 5701,
+    "slug": "levorg"
+  },
+  {
+    "name": "Libero",
+    "id": 1147,
+    "slug": "libero"
+  },
+  {
+    "name": "Outback",
+    "id": 1148,
+    "slug": "outback"
+  },
+  {
+    "name": "Pleo",
+    "id": 1149,
+    "slug": "pleo"
+  },
+  {
+    "name": "R1",
+    "id": 5702,
+    "slug": "r1"
+  },
+  {
+    "name": "R2",
+    "id": 5703,
+    "slug": "r2"
+  },
+  {
+    "name": "Sambar",
+    "id": 1151,
+    "slug": "sambar"
+  },
+  {
+    "name": "Solterra",
+    "id": 10791,
+    "slug": "solterra"
+  },
+  {
+    "name": "Stella",
+    "id": 5704,
+    "slug": "stella"
+  },
+  {
+    "name": "SVX",
+    "id": 1152,
+    "slug": "svx"
+  },
+  {
+    "name": "Traviq",
+    "id": 1153,
+    "slug": "traviq"
+  },
+  {
+    "name": "Trezia",
+    "id": 2539,
+    "slug": "trezia"
+  },
+  {
+    "name": "Tribeca",
+    "id": 1712,
+    "slug": "tribeca"
+  },
+  {
+    "name": "Vivio",
+    "id": 1154,
+    "slug": "vivio"
+  },
+  {
+    "name": "WRX",
+    "id": 5946,
+    "slug": "wrx"
+  },
+  {
+    "name": "WRX STi",
+    "id": 5947,
+    "slug": "wrx-sti"
+  },
+  {
+    "name": "XV",
+    "id": 2525,
+    "slug": "xv"
+  }
+]

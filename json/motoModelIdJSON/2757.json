@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Aragon",
+    "id": 3383,
+    "slug": "aragon"
+  },
+  {
+    "name": "ATV XT 50",
+    "id": 3384,
+    "slug": "atv-xt-50"
+  },
+  {
+    "name": "Formula",
+    "id": 3385,
+    "slug": "formula"
+  },
+  {
+    "name": "GTR",
+    "id": 3386,
+    "slug": "gtr"
+  },
+  {
+    "name": "Hussar",
+    "id": 3387,
+    "slug": "hussar"
+  },
+  {
+    "name": "Oliver",
+    "id": 3388,
+    "slug": "oliver"
+  },
+  {
+    "name": "Popcorn",
+    "id": 3389,
+    "slug": "popcorn"
+  },
+  {
+    "name": "SMX",
+    "id": 3390,
+    "slug": "smx"
+  },
+  {
+    "name": "Supercross",
+    "id": 3391,
+    "slug": "supercross"
+  },
+  {
+    "name": "Supermoto",
+    "id": 3392,
+    "slug": "supermoto"
+  },
+  {
+    "name": "XS",
+    "id": 3393,
+    "slug": "xs"
+  }
+]

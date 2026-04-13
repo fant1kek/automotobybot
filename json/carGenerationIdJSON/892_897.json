@@ -1,0 +1,46 @@
+[
+  {
+    "name": "II (Z32)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1601,
+    "yearFrom": 1989,
+    "yearTo": 2000,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I (Z31)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1603,
+    "yearFrom": 1983,
+    "yearTo": 1989,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]
