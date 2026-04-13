@@ -39,8 +39,27 @@ function trigger() {
     console.log('Запрос для github action отправлен');
 }
 
-trigger(); 
-setInterval(trigger, 7 * 60 * 1000);
+function getDynamicInterval() {
+    const hour = parseInt(new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Europe/Moscow',
+        hour: 'numeric', hour12: false
+    }).format(new Date()));
+    
+    if (hour >= 1 && hour < 6) {
+        return 40 * 60 * 1000;
+    } 
+    if ((hour >= 23) || (hour >= 6 && hour < 8)) {
+        return 15 * 60 * 1000;
+    }
+    return 7 * 60 * 1000;
+}
+
+const nextRequest = () => {
+    trigger();
+    setTimeout(nextRequest, getDynamicInterval());
+}
+
+nextRequest();
 
 app.get('/', (req, res) => {
     res.send('Бот запущен и работает!');
