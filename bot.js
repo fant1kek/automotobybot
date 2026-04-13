@@ -12,7 +12,7 @@ const bot = new Telegraf(process.env.TOKEN);
 const stage = new Scenes.Stage([addCarScene, addMotoScene, myFilterScene]);
 
 const setupBot = () => {
-    bot.use(session()); 
+    bot.use(session({ ttl: 7 * 60})); 
     bot.use(stage.middleware());
 
     bot.start(async (ctx) => {
