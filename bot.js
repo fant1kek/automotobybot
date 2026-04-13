@@ -71,7 +71,7 @@ const setupBot = () => {
                     }
                 )
             }
-            if (user  && (user.subscriptions).length >= 5) {
+            if (user.subscriptions?.length >= 5) {
                 await ctx.telegram.editMessageText(
                     ctx.chat.id, 
                     ctx.callbackQuery.message.message_id, 
@@ -104,7 +104,7 @@ const setupBot = () => {
                     }
                 )
             }
-            if (user  && (user.subscriptions).length >= 5) {
+            if (user.subscriptions?.length >= 5) {
                 await ctx.telegram.editMessageText(
                     ctx.chat.id, 
                     ctx.callbackQuery.message.message_id, 
