@@ -1,4 +1,5 @@
 const mongoose = require('mongoose');
+const { FmtString } = require('telegraf/format');
 
 const carSubscriptionSchema = new mongoose.Schema({
     subId: { type: String, required: true },
@@ -17,7 +18,7 @@ const userSchema = new mongoose.Schema({
     userId: { type: Number, required: true, unique: true, index: true },
     isAdmin: { type: Boolean, default: false },
     isBanned: { type: Boolean, default: false },
-    reasonBan: {type: Text, default: 'null'},
+    reasonBan: {type: String, default: 'null'},
     isBlocked: { type: Boolean, default: false },
     subscriptions: [carSubscriptionSchema]
 });
