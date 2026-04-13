@@ -36,7 +36,7 @@ const ban = async (ctx) => {
             { userId: banId }, 
             { isBanned: true },
             { reasonBan: reason},
-            { new: true }
+            { returnDocument: 'after' }
         );
         if (user) {
             await ctx.reply(
@@ -64,7 +64,7 @@ const unban = async (ctx) => {
         const user = await User.findOneAndUpdate(
             { userId: unbanId }, 
             { isBanned: false },
-            { new: true }
+            { returnDocument: 'after' }
         );
         if (user) {
             await ctx.reply(
@@ -72,7 +72,7 @@ const unban = async (ctx) => {
                     parse_mode: 'Markdown' 
                 }
             );
-            console.log(`[BAN] Админ ${ctx.from.id} разабанил пользователя ${unbanId} (${mskTime})`);
+            console.log(`[UNBAN] Админ ${ctx.from.id} разабанил пользователя ${unbanId} (${mskTime})`);
         } else {
             await ctx.reply(`Пользователь с ID ${unbanId} не найден в базе.`);
         }
