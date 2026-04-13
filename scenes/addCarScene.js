@@ -361,7 +361,7 @@ const addCarScene = new Scenes.WizardScene('addCarScene',
 );
 
 addCarScene.command('menu', async (ctx) => {
-    await menu();
+    await menu(ctx);
     await ctx.scene.leave();
 })
 

@@ -162,7 +162,7 @@ const myFilterScene = new Scenes.WizardScene('myFilterScene',
 );
 
 myFilterScene.command('menu', async (ctx) => {
-    await menu();
+    await menu(ctx);
     await ctx.scene.leave();
 })
 

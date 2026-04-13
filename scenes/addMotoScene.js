@@ -266,7 +266,7 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
 );
 
 addMotoScene.command('menu', async (ctx) => {
-    await menu();
+    await menu(ctx);
     await ctx.scene.leave();
 })
 
