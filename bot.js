@@ -28,7 +28,7 @@ const setupBot = () => {
                         parse_mode: 'HTML', 
                         ...menuButton 
                     }
-                )
+                ).catch(() => null);
             }
             await User.findOneAndUpdate(
                 { userId: userId }, 
@@ -69,7 +69,7 @@ const setupBot = () => {
                         parse_mode: 'HTML', 
                         ...menuButton 
                     }
-                )
+                ).catch(() => null);
             }
             if (user.subscriptions?.length >= 5) {
                 await ctx.telegram.editMessageText(
@@ -80,7 +80,7 @@ const setupBot = () => {
                         parse_mode: 'HTML', 
                         ...menuButton 
                     }
-                )
+                ).catch(() => null);
             } else {
                 return await ctx.scene.enter('addCarScene', { lastMessageId: ctx.callbackQuery.message.message_id });
             }
@@ -102,7 +102,7 @@ const setupBot = () => {
                         parse_mode: 'HTML', 
                         ...menuButton 
                     }
-                )
+                ).catch(() => null);
             }
             if (user.subscriptions?.length >= 5) {
                 await ctx.telegram.editMessageText(
@@ -113,7 +113,7 @@ const setupBot = () => {
                         parse_mode: 'HTML', 
                         ...menuButton 
                     }
-                )
+                ).catch(() => null);
             } else {
                 return await ctx.scene.enter('addMotoScene', { lastMessageId: ctx.callbackQuery.message.message_id });
             }
@@ -135,7 +135,7 @@ const setupBot = () => {
                         parse_mode: 'HTML', 
                         ...menuButton 
                     }
-                )
+                ).catch(() => null);
             }
             return await ctx.scene.enter('myFilterScene', {lastMessageId: ctx.callbackQuery.message.message_id});
         } catch (e) {

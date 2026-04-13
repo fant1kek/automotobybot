@@ -39,7 +39,7 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
                     null,
                     'Добавление мотоцикла отменено. 🚫',
                     { ...menuButton }
-                );
+                ).catch(() => null);
                 return ctx.scene.leave();
             }
 
@@ -58,12 +58,7 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
                             parse_mode: 'HTML',
                             reply_markup: Markup.inlineKeyboard([[cancelButton]]).reply_markup
                         }
-                    ).catch((err) => {
-                        if (err.description.includes('message is not modified')) {
-                            return;
-                        }
-                        throw err;
-                    });
+                    ).catch(() => null);
                     return;
                 }
 
@@ -78,8 +73,7 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
                     null,
                     `Выбрана марка: <b>${data.name}</b> ✅\nТеперь выберите модель:`,
                     { parse_mode: 'HTML', ...modelKeyboard }
-                );
-                
+                ).catch(() => null);
                 return ctx.wizard.next();
             }
         } catch (error) {
@@ -90,7 +84,7 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
                 null,
                 '❌ Ошибка при добавлении в базу. Попробуйте позже.',
                 { ...menuButton }
-            );
+            ).catch(() => null);
             return ctx.scene.leave();
         }
     },
@@ -113,7 +107,7 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
                     null,
                     'Добавление мотоцикла отменено. 🚫',
                     { ...menuButton }
-                );
+                ).catch(() => null);
                 return ctx.scene.leave();
             }
 
@@ -135,7 +129,7 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
                     ctx.chat.id, state.lastMessageId, null,
                     `Марка: <b>${state.brandName}</b>\nМодель: <b>${state.modelName || 'Все'}</b>\n\nУкажите макс. цену в долларах ($) 💵`,
                     { parse_mode: 'HTML', ...Markup.inlineKeyboard([[skipButton, cancelButton]]) }
-                );
+                ).catch(() => null);
 
                 return ctx.wizard.next();
             }
@@ -147,7 +141,7 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
                     null,
                     '❌ Ошибка при добавлении в базу. Попробуйте позже.',
                 { ...menuButton }
-                );
+                ).catch(() => null);
             return ctx.scene.leave();
         }
     },
@@ -176,8 +170,7 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
                         null, 
                         'Добавление мотоцикла отменено. 🚫', 
                         { ...menuButton }
-                    );
-
+                    ).catch(() => null);
                     return ctx.scene.leave();
                 }
 
@@ -193,7 +186,7 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
                             null,
                             `✅ <b>Мотоцикл успешно добавлен!</b>\n\n🏍 ${motoData.brandName} ${motoData.modelName || ''}\n💰 Цена: <i>любая</i>`, 
                             { parse_mode: 'HTML', ...menuButton }
-                        );
+                        ).catch(() => null);
                     } else {
                         await ctx.telegram.editMessageText(
                             ctx.chat.id,
@@ -201,7 +194,7 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
                             null,
                             '❌ Ошибка при сохранении.', 
                             { ...menuButton }
-                        );
+                        ).catch(() => null);
                     }
 
                     return ctx.scene.leave();
@@ -220,12 +213,7 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
                     null,
                     '⚠️ Пожалуйста, введите <b>только цифры</b> или нажмите "Пропустить".',
                     { parse_mode: 'HTML', ...Markup.inlineKeyboard([[skipButton, cancelButton]]) }
-                ).catch((err) => {
-                    if (err.description.includes('message is not modified')) {
-                        return; 
-                    }
-                    throw err;
-                });
+                ).catch(() => null);
             }
 
             state.price = priceValue;
@@ -239,7 +227,7 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
                     null,
                     `✅ <b>Мотоцикл успешно добавлен!</b>\n\n🏍 ${motoData.brandName} ${motoData.modelName || ''}\n💰 Макс. цена: <b>${motoData.price}$</b>`, 
                     { parse_mode: 'HTML', ...menuButton }
-                );
+                ).catch(() => null);
             } else {
                 await ctx.telegram.editMessageText(
                     ctx.chat.id,
@@ -247,7 +235,7 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
                     null,
                     'Ошибка при добавлении мотоцикла в базу.\nПопробуйте еще раз.',
                     { ...menuButton }
-                );
+                ).catch(() => null);
             }
 
             return ctx.scene.leave();
@@ -259,7 +247,7 @@ const addMotoScene = new Scenes.WizardScene('addMotoScene',
                 null,
                 '❌ Ошибка при добавлении в базу. Попробуйте позже.',
                 { ...menuButton }
-            );
+            ).catch(() => null);
             return ctx.scene.leave();
         }
     }

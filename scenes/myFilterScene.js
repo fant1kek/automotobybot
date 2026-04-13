@@ -17,17 +17,14 @@ const myFilterScene = new Scenes.WizardScene('myFilterScene',
         if (typeof userData  === 'string')
         {
             try {
-            await ctx.telegram.editMessageText(
-                ctx.chat.id, 
-                state.lastMessageId, 
-                null,
-                userData , 
-                { ...menuButton }
-            );
+                await ctx.telegram.editMessageText(
+                    ctx.chat.id, 
+                    state.lastMessageId, 
+                    null,
+                    userData , 
+                    { ...menuButton }
+                );
             } catch (error) {
-                if (error.description?.includes('message is not modified')) {
-                    return ctx.scene.leave(); 
-                }
                 const sentMsg = await ctx.reply(userData , { ...menuButton });
                 state.lastMessageId = sentMsg.message_id;
             }
@@ -42,8 +39,10 @@ const myFilterScene = new Scenes.WizardScene('myFilterScene',
                 ctx.chat.id, 
                 state.lastMessageId, 
                 null,
-                '🗂 <b>Ваши активные подписки:</b>\n\nНажмите на нужную позицию, чтобы посмотреть детали или удалить её.', 
-                { parse_mode: 'HTML', ...userData[1] }
+                '🗂 <b>Ваши активные подписки:</b>\n\nНажмите на нужную позицию, чтобы посмотреть детали или удалить её.', { 
+                    parse_mode: 'HTML', 
+                    ...userData[1] 
+                }
             );
         } catch (error) {
             const sentMsg = await ctx.reply(
@@ -75,7 +74,7 @@ const myFilterScene = new Scenes.WizardScene('myFilterScene',
                 parse_mode: 'HTML',
                 ...menuButton 
                 }
-            );
+            ).catch(() => null);
             return ctx.scene.leave();
         }
 
@@ -109,8 +108,7 @@ const myFilterScene = new Scenes.WizardScene('myFilterScene',
                 null,
                 infoMsg,
                 { parse_mode: 'HTML', ...Markup.inlineKeyboard([[backButton, deleteButton]]) }
-            );
-
+            ).catch(() => null);
             return ctx.wizard.next();
         }
     },
@@ -132,8 +130,7 @@ const myFilterScene = new Scenes.WizardScene('myFilterScene',
                 null,
                 '🗂 <b>Ваши активные подписки:</b>\n\nНажмите на нужную позицию, чтобы посмотреть детали или удалить её.', 
                 { parse_mode: 'HTML', ...state.userData }
-            );
-
+            ).catch(() => null);
             return ctx.wizard.back();
         }
 
@@ -145,7 +142,7 @@ const myFilterScene = new Scenes.WizardScene('myFilterScene',
                     null,
                     `✅ Подписка на <b>${state.currentSubscription.brandName}</b> удалена.`,
                     { parse_mode: 'HTML', ...menuButton }
-                );
+                ).catch(() => null);
                 return ctx.scene.leave();
             } else {
                 await ctx.telegram.editMessageText(
@@ -154,7 +151,7 @@ const myFilterScene = new Scenes.WizardScene('myFilterScene',
                     null,
                     `❌ Ошибка при удалении. Попробуйте позже.`,
                     { ...menuButton }
-                );
+                ).catch(() => null);
                 return ctx.scene.leave();
             }
         }
