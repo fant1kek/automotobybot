@@ -43,8 +43,8 @@ const setupBot = () => {
             console.error('Ошибка при разблокировке:', e);
         }
     });
-    
-    bot.command('/menu', menu);
+
+    bot.command('menu', menu);
 
     bot.action('addCar', async (ctx) => {
         try {
