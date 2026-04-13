@@ -58,7 +58,7 @@ const unban = async (ctx) => {
         if (!unbanId) {
             return ctx.reply('Введите корректный ID');
         }
-        if (Number(ctx.from.id) === banId) {
+        if (Number(ctx.from.id) === unbanId) {
             return ctx.reply('Вы не можете разбанить самого себя.');
         }
         const user = await User.findOneAndUpdate(
