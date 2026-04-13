@@ -1,5 +1,5 @@
 const { menuButton } = require("../utils/buttons");
-const User = require('../DB/userSchema');
+const { getUserData } = require('./DB/getUserData');
 
 const menu = async (ctx) => {
     await ctx.deleteMessage().catch(() => {});
