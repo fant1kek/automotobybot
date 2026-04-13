@@ -28,7 +28,7 @@ async function DBTrigger() {
 
 eventBus.on('new_item', async ({ item, type }) => {
     try {
-        console.log(`🆕 Новый объект в ${type}: [${item.brandName}] за ${item.price}$`);
+        console.log(`🆕 Новый объект в ${type}: [${item.brandName}] за ${item.price}$. [${item.url}]`);
         notification(item).catch(err => console.error('Ошибка в сервисе уведомлений:', err.message));
     } catch (err) {
         console.error('Ошибка обработки события:', err);
