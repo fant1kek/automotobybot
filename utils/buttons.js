@@ -58,13 +58,13 @@ const motoModelButton = async (brandId) => {
 } 
 
 const getUserDataButton = async (userId) => {
-    const subscriptions = await getUserData(userId);
+    const user = await getUserData(userId);
     
-    if (!subscriptions) {
+    if (!user.subscriptions) {
         return 'У вас нет активных подписок. 📂\nНажмите на кнопку ниже, чтобы добавить авто или мотоцикл.';
     }
 
-    const buttons = subscriptions.map(sub => {
+    const buttons = (user.subscriptions).map(sub => {
         const icon = sub.type === 'moto' ? '🏍' : '🚗';
         const label = `${icon} ${sub.brandName} ${sub.modelName || ''} ${sub.price ? '(' + sub.price + '$)' : '(Цена: любая)'}`;
         return Markup.button.callback(label, `userData_${sub.subId}`);
