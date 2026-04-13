@@ -76,7 +76,7 @@ const getUserDataButton = async (userId) => {
     }
     rows.push([backButton]);
 
-    return [subscriptions, Markup.inlineKeyboard(rows)];
+    return [user.subscriptions, Markup.inlineKeyboard(rows)];
 }
 
 module.exports = {
