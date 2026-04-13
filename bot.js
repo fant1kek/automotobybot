@@ -15,7 +15,7 @@ const setupBot = () => {
     bot.use(session()); 
     bot.use(stage.middleware());
 
-    bot.start(async (ctx) => {
+    bot.start(async (ctx) => { 
         try {
             const userId = ctx.from.id;
             
