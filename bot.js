@@ -19,7 +19,7 @@ const setupBot = () => {
         try {
             const userId = ctx.from.id;
             const user = await getUserData(userId);
-            if (user.isBanned) {
+            if (user?.isBanned) {
                 return await ctx.telegram.editMessageText(
                     ctx.chat.id, 
                     ctx.callbackQuery.message.message_id, 

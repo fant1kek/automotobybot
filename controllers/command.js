@@ -7,7 +7,7 @@ const mskTime = new Date().toLocaleString("ru-RU", { timeZone: "Europe/Moscow" }
 const menu = async (ctx) => {
     await ctx.deleteMessage().catch(() => {});
     const user = await getUserData(ctx.from.id); 
-    if (user.isBanned) {
+    if (user?.isBanned) {
         return await ctx.reply(`Вы были заблокированы.\nПричина: ${user.reasonBan}`, {
             parse_mode: 'HTML',
             ...menuButton
