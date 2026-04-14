@@ -8,9 +8,9 @@ async function getUserData(userId) {
         }
         const user = await User.findOne({ userId: userId }).lean();
 
-        if (!user) {
-            return null;
-        }
+        // if (!user) {
+        //     return null;
+        // }
         return user;
     } catch (err) {
         console.error('Ошибка при чтении MongoDB:', err.message);
