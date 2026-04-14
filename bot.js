@@ -62,7 +62,7 @@ const setupBot = () => {
         try {
             const user = await getUserData(ctx.from.id);
             await ctx.answerCbQuery();
-            if (user?.isBanned) {
+            if (user.isBanned) {
                 return await ctx.telegram.editMessageText(
                     ctx.chat.id, 
                     ctx.callbackQuery.message.message_id, 
@@ -73,7 +73,7 @@ const setupBot = () => {
                     }
                 ).catch(() => null);
             }
-            if (user?.subscriptions?.length >= 5) {
+            if (user.subscriptions?.length >= 5) {
                 await ctx.telegram.editMessageText(
                     ctx.chat.id, 
                     ctx.callbackQuery.message.message_id, 
@@ -106,7 +106,7 @@ const setupBot = () => {
                     }
                 ).catch(() => null);
             }
-            if (user?.subscriptions?.length >= 5) {
+            if (user.subscriptions?.length >= 5) {
                 await ctx.telegram.editMessageText(
                     ctx.chat.id, 
                     ctx.callbackQuery.message.message_id, 
@@ -128,7 +128,7 @@ const setupBot = () => {
         try {
             const user = await getUserData(ctx.from.id); 
             await ctx.answerCbQuery();
-            if (user?.isBanned) {
+            if (user.isBanned) {
                 return await ctx.telegram.editMessageText(
                     ctx.chat.id, 
                     ctx.callbackQuery.message.message_id, 
