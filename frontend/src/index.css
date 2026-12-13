@@ -104,6 +104,18 @@ select:focus, input:focus {
   flex-shrink: 0;
 }
 
+.nav-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  pointer-events: none;
+}
+
 .nav-item {
+  padding: 0 16px;
+  border: none;
+  font-size: 13px;
   font-weight: 500;
+  line-height: 1;
+  gap: 8px;
 }
