@@ -93,3 +93,17 @@ select:focus, input:focus {
 .bottom-nav.tab-saved .nav-indicator {
   transform: translateX(calc(100% + 6px));
 }
+
+.nav-icon-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.nav-item {
+  font-weight: 500;
+}

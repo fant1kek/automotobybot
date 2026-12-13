@@ -627,6 +627,7 @@ export default function App() {
         {/* Button 1: Create */}
         <button
           type="button"
+          className="nav-item"
           onClick={() => {
             if (activeNavTab !== 'create') {
               resetForm();
@@ -648,7 +649,6 @@ export default function App() {
             background: 'transparent',
             color: activeNavTab === 'create' ? '#FAFAFA' : '#A1A1AA',
             fontSize: '13px',
-            fontWeight: 500,
             transition: 'color 0.2s ease'
           }}
         >
@@ -663,6 +663,7 @@ export default function App() {
         {/* Button 2: My Filters */}
         <button
           type="button"
+          className="nav-item"
           onClick={() => setActiveNavTab('filters')}
           style={{
             position: 'relative',
@@ -679,14 +680,12 @@ export default function App() {
             background: 'transparent',
             color: activeNavTab === 'filters' ? '#FAFAFA' : '#A1A1AA',
             fontSize: '13px',
-            fontWeight: 500,
             transition: 'color 0.2s ease'
           }}
         >
-          <div style={{ position: 'relative', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
-              <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+          <div className="nav-icon-wrap">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill={activeNavTab === 'filters' ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
             </svg>
             {activeCount > 0 && (
               <span style={{
