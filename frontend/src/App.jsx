@@ -617,26 +617,43 @@ export default function App() {
 
   // Telegram WebApp init & viewport height sync
   useEffect(() => {
-    const tg = window.Telegram?.WebApp;
-    if (tg) {
-      tg.ready();
-      tg.expand();
-      if (typeof tg.disableVerticalSwipes === 'function') {
-        tg.disableVerticalSwipes();
+    try {
+      const tg = window.Telegram?.WebApp;
+      if (tg) {
+        if (typeof tg.ready === 'function') tg.ready();
+        if (typeof tg.expand === 'function') tg.expand();
+        if (typeof tg.disableVerticalSwipes === 'function') {
+          tg.disableVerticalSwipes();
+        }
+
+        const updateAppHeight = () => {
+          try {
+            const height = tg.viewportStableHeight || window.innerHeight;
+            document.documentElement.style.setProperty('--app-height', `${height}px`);
+          } catch (e) {
+            console.warn(e);
+          }
+        };
+
+        updateAppHeight();
+        if (typeof tg.onEvent === 'function') {
+          tg.onEvent('viewportChanged', updateAppHeight);
+        }
+
+        return () => {
+          try {
+            if (typeof tg.offEvent === 'function') {
+              tg.offEvent('viewportChanged', updateAppHeight);
+            }
+          } catch (e) {
+            console.warn(e);
+          }
+        };
+      } else {
+        document.documentElement.style.setProperty('--app-height', '100dvh');
       }
-
-      const updateAppHeight = () => {
-        const height = tg.viewportStableHeight || window.innerHeight;
-        document.documentElement.style.setProperty('--app-height', `${height}px`);
-      };
-
-      updateAppHeight();
-      tg.onEvent('viewportChanged', updateAppHeight);
-
-      return () => {
-        tg.offEvent('viewportChanged', updateAppHeight);
-      };
-    } else {
+    } catch (e) {
+      console.warn(e);
       document.documentElement.style.setProperty('--app-height', '100dvh');
     }
   }, []);
