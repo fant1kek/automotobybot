@@ -10,6 +10,8 @@ html, body {
   padding: 0;
   scrollbar-width: none;
   -ms-overflow-style: none;
+  height: 100%;
+  overflow: hidden;
 }
 
 html::-webkit-scrollbar, body::-webkit-scrollbar {
@@ -17,7 +19,16 @@ html::-webkit-scrollbar, body::-webkit-scrollbar {
 }
 
 .app-container {
-  padding-bottom: 84px;
+  height: var(--app-height, 100dvh);
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding-bottom: calc(88px + env(safe-area-inset-bottom, 16px));
+  box-sizing: border-box;
+}
+
+.app-container::-webkit-scrollbar {
+  display: none;
 }
 
 select, input {
@@ -46,4 +57,3 @@ select:focus, input:focus {
   border-color: #6366F1;
   outline: none;
 }
-

@@ -24,6 +24,29 @@ export default function App() {
   const [loading, setLoading] = useState(false);
   const [editingSubId, setEditingSubId] = useState(null);
 
+  // Telegram WebApp init & viewport height sync
+  useEffect(() => {
+    const tg = window.Telegram?.WebApp;
+    if (tg) {
+      tg.ready();
+      tg.expand();
+
+      const updateAppHeight = () => {
+        const height = tg.viewportStableHeight || window.innerHeight;
+        document.documentElement.style.setProperty('--app-height', `${height}px`);
+      };
+
+      updateAppHeight();
+      tg.onEvent('viewportChanged', updateAppHeight);
+
+      return () => {
+        tg.offEvent('viewportChanged', updateAppHeight);
+      };
+    } else {
+      document.documentElement.style.setProperty('--app-height', '100dvh');
+    }
+  }, []);
+
   // Fetch brands on tab change
   useEffect(() => {
     const path = tab === 'car' ? 'offer-types/cars/catalog/brand-items' : 'offer-types/moto/catalog/brand-items';
@@ -317,7 +340,7 @@ export default function App() {
                   disabled={!selectedModel || generations.length === 0}
                   style={{ opacity: (!selectedModel || generations.length === 0) ? 0.5 : 1 }}
                 >
-                  <option value="">Любое поколение</option>
+                  <option value="">Поколение</option>
                   {generations.map((g) => (
                     <option key={g.id} value={g.id}>
                       {g.name}
@@ -352,7 +375,7 @@ export default function App() {
                   value={engine}
                   onChange={(e) => setEngine(e.target.value)}
                 >
-                  <option value="">Двигатель (любой)</option>
+                  <option value="">Двигатель</option>
                   <option value="gasoline">Бензин</option>
                   <option value="diesel">Дизель</option>
                   <option value="electro">Электро</option>
@@ -362,7 +385,7 @@ export default function App() {
                   value={transmission}
                   onChange={(e) => setTransmission(e.target.value)}
                 >
-                  <option value="">Коробка (любая)</option>
+                  <option value="">Коробка</option>
                   <option value="automatic">Автомат</option>
                   <option value="manual">Механика</option>
                 </select>
@@ -498,21 +521,25 @@ export default function App() {
         </div>
       )}
 
-      {/* Bottom Nav Bar (YouTube style) */}
+      {/* Floating Capsule Nav Bar */}
       <nav style={{
         position: 'fixed',
-        bottom: 0,
-        left: 0,
-        right: 0,
-        maxWidth: '520px',
+        left: '16px',
+        right: '16px',
+        bottom: 'calc(12px + env(safe-area-inset-bottom, 8px))',
+        maxWidth: '488px',
         margin: '0 auto',
-        height: '60px',
-        background: '#09090B',
-        borderTop: '1px solid #27272A',
-        paddingBottom: 'env(safe-area-inset-bottom)',
+        zIndex: 50,
+        background: 'rgba(24, 24, 27, 0.92)',
+        backdropFilter: 'blur(12px)',
+        WebkitBackdropFilter: 'blur(12px)',
+        border: '1px solid #27272A',
+        borderRadius: '999px',
+        padding: '6px',
         display: 'grid',
         gridTemplateColumns: '1fr 1fr',
-        zIndex: 1000
+        gap: '6px',
+        boxShadow: '0 8px 24px rgba(0, 0, 0, 0.5)'
       }}>
         {/* Button 1: Create */}
         <button
@@ -524,31 +551,28 @@ export default function App() {
             setActiveNavTab('create');
           }}
           style={{
-            background: 'transparent',
+            height: '44px',
+            borderRadius: '999px',
             border: 'none',
             display: 'flex',
-            flexDirection: 'column',
             alignItems: 'center',
             justifyContent: 'center',
+            gap: '8px',
             cursor: 'pointer',
-            gap: '3px',
-            color: activeNavTab === 'create' ? '#FAFAFA' : '#A1A1AA'
+            whiteSpace: 'nowrap',
+            background: activeNavTab === 'create' ? '#27272A' : 'transparent',
+            color: activeNavTab === 'create' ? '#FAFAFA' : '#A1A1AA',
+            fontSize: '13px',
+            fontWeight: 500,
+            transition: 'background 0.2s, color 0.2s'
           }}
         >
-          {activeNavTab === 'create' ? (
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round">
-              <circle cx="12" cy="12" r="10"></circle>
-              <line x1="12" y1="8" x2="12" y2="16" stroke="#09090B" strokeWidth="2"></line>
-              <line x1="8" y1="12" x2="16" y2="12" stroke="#09090B" strokeWidth="2"></line>
-            </svg>
-          ) : (
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <circle cx="12" cy="12" r="10"></circle>
-              <line x1="12" y1="8" x2="12" y2="16"></line>
-              <line x1="8" y1="12" x2="16" y2="12"></line>
-            </svg>
-          )}
-          <span style={{ fontSize: '11px', fontWeight: 500, lineHeight: 1 }}>Создать</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="16"></line>
+            <line x1="8" y1="12" x2="16" y2="12"></line>
+          </svg>
+          <span>Создать</span>
         </button>
 
         {/* Button 2: My Filters */}
@@ -556,50 +580,47 @@ export default function App() {
           type="button"
           onClick={() => setActiveNavTab('filters')}
           style={{
-            background: 'transparent',
+            height: '44px',
+            borderRadius: '999px',
             border: 'none',
             display: 'flex',
-            flexDirection: 'column',
             alignItems: 'center',
             justifyContent: 'center',
+            gap: '8px',
             cursor: 'pointer',
-            gap: '3px',
-            position: 'relative',
-            color: activeNavTab === 'filters' ? '#FAFAFA' : '#A1A1AA'
+            whiteSpace: 'nowrap',
+            background: activeNavTab === 'filters' ? '#27272A' : 'transparent',
+            color: activeNavTab === 'filters' ? '#FAFAFA' : '#A1A1AA',
+            fontSize: '13px',
+            fontWeight: 500,
+            transition: 'background 0.2s, color 0.2s'
           }}
         >
-          <div style={{ position: 'relative', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}>
-            {activeNavTab === 'filters' ? (
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
-                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
-              </svg>
-            ) : (
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
-                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
-              </svg>
-            )}
+          <div style={{ position: 'relative', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+            </svg>
             {activeCount > 0 && (
               <span style={{
                 position: 'absolute',
                 top: '-4px',
-                right: '-8px',
+                right: '-6px',
                 background: '#6366F1',
                 color: '#FAFAFA',
-                fontSize: '10px',
+                fontSize: '9px',
                 fontWeight: 600,
-                padding: '1px 5px',
-                borderRadius: '10px',
-                lineHeight: '12px',
-                minWidth: '16px',
+                padding: '1px 4px',
+                borderRadius: '999px',
+                lineHeight: '10px',
+                minWidth: '14px',
                 textAlign: 'center'
               }}>
                 {activeCount}
               </span>
             )}
           </div>
-          <span style={{ fontSize: '11px', fontWeight: 500, lineHeight: 1 }}>Мои фильтры</span>
+          <span>Мои фильтры</span>
         </button>
       </nav>
     </div>
