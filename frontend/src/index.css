@@ -67,6 +67,9 @@ select:focus, input:focus {
   border: 1px solid #27272A;
   border-radius: 999px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .nav-indicator {
@@ -80,7 +83,7 @@ select:focus, input:focus {
   border-radius: 999px;
   box-shadow: none;
   z-index: 1;
-  transition: transform 0.45s cubic-bezier(0.32, 0.72, 0, 1);
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
   pointer-events: none;
 }
 

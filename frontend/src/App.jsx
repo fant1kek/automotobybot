@@ -1,9 +1,14 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || '';
 
 export default function App() {
   const [activeNavTab, setActiveNavTab] = useState('create'); // 'create' or 'filters'
+  const [isDragging, setIsDragging] = useState(false);
+  const [dragProgress, setDragProgress] = useState(0);
+  const dragStartRef = useRef(null);
+  const navRef = useRef(null);
+  const hapticTriggeredRef = useRef(false);
   const [tab, setTab] = useState('car'); // 'car' or 'moto'
   const [brands, setBrands] = useState([]);
   const [models, setModels] = useState([]);
@@ -523,7 +528,71 @@ export default function App() {
 
       {/* Floating Capsule Nav Bar */}
       <nav 
-        className={`bottom-nav ${activeNavTab === 'filters' ? 'tab-saved' : ''}`}
+        ref={navRef}
+        className={`bottom-nav ${activeNavTab === 'filters' && !isDragging ? 'tab-saved' : ''}`}
+        onPointerDown={(e) => {
+          const navEl = navRef.current;
+          if (!navEl) return;
+          const rect = navEl.getBoundingClientRect();
+          const pillWidth = rect.width / 2 - 9;
+          const navLeft = rect.left + 6;
+          const navWidth = rect.width - 12;
+          
+          dragStartRef.current = {
+            startX: e.clientX,
+            startProgress: activeNavTab === 'filters' ? 1 : 0,
+            hasMoved: false
+          };
+          hapticTriggeredRef.current = false;
+        }}
+        onPointerMove={(e) => {
+          if (!dragStartRef.current || !navRef.current) return;
+          const dx = e.clientX - dragStartRef.current.startX;
+          if (!dragStartRef.current.hasMoved && Math.abs(dx) > 5) {
+            dragStartRef.current.hasMoved = true;
+            setIsDragging(true);
+            try {
+              e.target.setPointerCapture(e.pointerId);
+            } catch (err) {}
+          }
+
+          if (dragStartRef.current.hasMoved) {
+            const rect = navRef.current.getBoundingClientRect();
+            const pillWidth = rect.width / 2 - 9;
+            const navWidth = rect.width - 12 - pillWidth;
+            const navLeft = rect.left + 6 + pillWidth / 2;
+            
+            const rawProgress = (e.clientX - navLeft) / navWidth;
+            const progress = Math.min(1, Math.max(0, rawProgress));
+            setDragProgress(progress);
+
+            if (!hapticTriggeredRef.current && Math.abs(progress - 0.5) < 0.05) {
+              hapticTriggeredRef.current = true;
+              try {
+                window.Telegram?.WebApp?.HapticFeedback?.selectionChanged();
+              } catch (err) {}
+            }
+          }
+        }}
+        onPointerUp={(e) => {
+          if (!dragStartRef.current) return;
+          if (dragStartRef.current.hasMoved) {
+            const finalProgress = dragProgress;
+            const targetTab = finalProgress >= 0.5 ? 'filters' : 'create';
+            if (targetTab === 'create' && activeNavTab !== 'create') {
+              resetForm();
+            }
+            setActiveNavTab(targetTab);
+          }
+          setIsDragging(false);
+          dragStartRef.current = null;
+          hapticTriggeredRef.current = false;
+        }}
+        onPointerCancel={() => {
+          setIsDragging(false);
+          dragStartRef.current = null;
+          hapticTriggeredRef.current = false;
+        }}
         style={{
           position: 'fixed',
           left: '16px',
@@ -544,7 +613,14 @@ export default function App() {
           boxShadow: '0 8px 24px rgba(0, 0, 0, 0.5)'
         }}
       >
-        <div className="nav-indicator" />
+        <div 
+          className="nav-indicator" 
+          style={
+            isDragging 
+              ? { transform: `translateX(${dragProgress * 100}%)`, transition: 'none' } 
+              : {}
+          }
+        />
         {/* Button 1: Create */}
         <button
           type="button"
