@@ -2,6 +2,355 @@ import React, { useState, useEffect, useRef } from 'react';
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || '';
 
+const POPULAR_BRANDS = [
+  'Audi', 'BMW', 'Mercedes-Benz', 'Volkswagen', 'Toyota',
+  'Ford', 'Opel', 'Renault', 'Mazda', 'Nissan', 'Skoda', 'Volvo'
+];
+
+function SearchableSelect({
+  value,
+  onChange,
+  options, // Array of { id, name } or string/number values
+  placeholder,
+  allOptionLabel = 'Все',
+  disabled = false,
+  isBrand = false
+}) {
+  const [isOpen, setIsOpen] = useState(false);
+  const [searchQuery, setSearchQuery] = useState('');
+  const containerRef = useRef(null);
+  const inputRef = useRef(null);
+
+  // Normalize options to [{ id, name }]
+  const normalizedOptions = options.map(opt => {
+    if (typeof opt === 'object' && opt !== null) {
+      return { id: String(opt.id), name: String(opt.name) };
+    }
+    return { id: String(opt), name: String(opt) };
+  });
+
+  const selectedOpt = normalizedOptions.find(o => o.id === String(value));
+  const displayText = selectedOpt ? selectedOpt.name : placeholder;
+
+  // Close on outside click
+  useEffect(() => {
+    const handleClickOutside = (e) => {
+      if (containerRef.current && !containerRef.current.contains(e.target)) {
+        setIsOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    document.addEventListener('touchstart', handleClickOutside);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('touchstart', handleClickOutside);
+    };
+  }, []);
+
+  // Autofocus input when opened
+  useEffect(() => {
+    if (isOpen) {
+      setSearchQuery('');
+      setTimeout(() => {
+        if (inputRef.current) {
+          inputRef.current.focus();
+        }
+      }, 50);
+    }
+  }, [isOpen]);
+
+  const query = searchQuery.trim().toLowerCase();
+
+  // Filter options based on query
+  const filteredOptions = normalizedOptions.filter(o =>
+    o.name.toLowerCase().includes(query)
+  );
+
+  // Popular brands section (only if isBrand and query is empty)
+  let popularList = [];
+  let otherList = filteredOptions;
+
+  if (isBrand && !query) {
+    const popularSet = new Set(POPULAR_BRANDS.map(b => b.toLowerCase()));
+    popularList = normalizedOptions.filter(o => popularSet.has(o.name.toLowerCase()));
+    // Sort popular list in the order of POPULAR_BRANDS
+    popularList.sort((a, b) => {
+      const idxA = POPULAR_BRANDS.findIndex(pb => pb.toLowerCase() === a.name.toLowerCase());
+      const idxB = POPULAR_BRANDS.findIndex(pb => pb.toLowerCase() === b.name.toLowerCase());
+      return idxA - idxB;
+    });
+
+    const popularIds = new Set(popularList.map(o => o.id));
+    otherList = normalizedOptions.filter(o => !popularIds.has(o.id));
+  }
+
+  return (
+    <div ref={containerRef} style={{ position: 'relative', width: '100%' }}>
+      {/* Trigger Button */}
+      <button
+        type="button"
+        disabled={disabled}
+        onClick={() => {
+          if (!disabled) setIsOpen(!isOpen);
+        }}
+        style={{
+          width: '100%',
+          boxSizing: 'border-box',
+          backgroundColor: '#09090B',
+          color: selectedOpt ? '#FAFAFA' : '#A1A1AA',
+          border: '1px solid #27272A',
+          borderRadius: '8px',
+          padding: '10px 36px 10px 12px',
+          fontSize: '14px',
+          textAlign: 'left',
+          cursor: disabled ? 'not-allowed' : 'pointer',
+          opacity: disabled ? 0.5 : 1,
+          position: 'relative',
+          backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23A1A1AA' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")`,
+          backgroundRepeat: 'no-repeat',
+          backgroundPosition: 'right 12px center',
+          backgroundSize: '16px',
+          whiteSpace: 'nowrap',
+          overflow: 'hidden',
+          textOverflow: 'ellipsis'
+        }}
+      >
+        {displayText}
+      </button>
+
+      {/* Dropdown Panel */}
+      {isOpen && (
+        <div
+          style={{
+            position: 'absolute',
+            top: 'calc(100% + 4px)',
+            left: 0,
+            right: 0,
+            background: '#18181B',
+            border: '1px solid #27272A',
+            borderRadius: '12px',
+            boxShadow: '0 12px 32px rgba(0, 0, 0, 0.65)',
+            zIndex: 100,
+            display: 'flex',
+            flexDirection: 'column',
+            padding: '8px',
+            boxSizing: 'border-box'
+          }}
+        >
+          {/* Search Input Row */}
+          <div style={{ position: 'relative', marginBottom: '6px' }}>
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#A1A1AA"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              style={{
+                position: 'absolute',
+                left: '10px',
+                top: '50%',
+                transform: 'translateY(-50%)',
+                pointerEvents: 'none'
+              }}
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              ref={inputRef}
+              type="text"
+              placeholder="Поиск..."
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              style={{
+                width: '100%',
+                background: '#09090B',
+                border: '1px solid #27272A',
+                borderRadius: '8px',
+                padding: '8px 32px 8px 32px',
+                fontSize: '16px',
+                color: '#FAFAFA',
+                boxSizing: 'border-box',
+                outline: 'none'
+              }}
+            />
+            {searchQuery && (
+              <button
+                type="button"
+                onClick={() => setSearchQuery('')}
+                style={{
+                  position: 'absolute',
+                  right: '8px',
+                  top: '50%',
+                  transform: 'translateY(-50%)',
+                  background: 'transparent',
+                  border: 'none',
+                  color: '#A1A1AA',
+                  cursor: 'pointer',
+                  padding: '4px',
+                  display: 'flex',
+                  alignItem: 'center',
+                  justifyContent: 'center'
+                }}
+              >
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+              </button>
+            )}
+          </div>
+
+          {/* Options List */}
+          <div
+            style={{
+              maxHeight: '260px',
+              overflowY: 'auto',
+              scrollbarWidth: 'none',
+              msOverflowStyle: 'none',
+              display: 'flex',
+              flexDirection: 'column',
+              gap: '2px'
+            }}
+            className="searchable-list"
+          >
+            {/* Reset / All Option */}
+            <div
+              onClick={() => {
+                onChange('');
+                setIsOpen(false);
+              }}
+              style={{
+                padding: '10px 12px',
+                borderRadius: '6px',
+                cursor: 'pointer',
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'center',
+                background: !value ? '#27272A' : 'transparent',
+                color: '#FAFAFA',
+                fontSize: '14px',
+                fontWeight: !value ? 500 : 400
+              }}
+              onMouseEnter={(e) => {
+                if (value !== '') e.currentTarget.style.background = '#27272A';
+              }}
+              onMouseLeave={(e) => {
+                if (value !== '') e.currentTarget.style.background = 'transparent';
+              }}
+            >
+              <span>{allOptionLabel}</span>
+              {!value && (
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6366F1" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              )}
+            </div>
+
+            {/* Popular Section (Brands only when no query) */}
+            {isBrand && !query && popularList.length > 0 && (
+              <>
+                <div style={{ padding: '6px 12px 4px 12px', fontSize: '11px', fontWeight: 600, color: '#A1A1AA', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+                  Популярные
+                </div>
+                {popularList.map(opt => {
+                  const isSelected = String(value) === opt.id;
+                  return (
+                    <div
+                      key={`pop-${opt.id}`}
+                      onClick={() => {
+                        onChange(opt.id, opt.name);
+                        setIsOpen(false);
+                      }}
+                      style={{
+                        padding: '10px 12px',
+                        borderRadius: '6px',
+                        cursor: 'pointer',
+                        display: 'flex',
+                        justifyContent: 'space-between',
+                        alignItems: 'center',
+                        background: isSelected ? '#27272A' : 'transparent',
+                        color: '#FAFAFA',
+                        fontSize: '14px',
+                        fontWeight: isSelected ? 500 : 400
+                      }}
+                      onMouseEnter={(e) => {
+                        if (!isSelected) e.currentTarget.style.background = '#27272A';
+                      }}
+                      onMouseLeave={(e) => {
+                        if (!isSelected) e.currentTarget.style.background = 'transparent';
+                      }}
+                    >
+                      <span>{opt.name}</span>
+                      {isSelected && (
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6366F1" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                          <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                      )}
+                    </div>
+                  );
+                })}
+                <div style={{ height: '1px', background: '#27272A', margin: '4px 8px' }} />
+                <div style={{ padding: '6px 12px 4px 12px', fontSize: '11px', fontWeight: 600, color: '#A1A1AA', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+                  Все марки
+                </div>
+              </>
+            )}
+
+            {/* Main Options / Other List */}
+            {otherList.map(opt => {
+              const isSelected = String(value) === opt.id;
+              return (
+                <div
+                  key={opt.id}
+                  onClick={() => {
+                    onChange(opt.id, opt.name);
+                    setIsOpen(false);
+                  }}
+                  style={{
+                    padding: '10px 12px',
+                    borderRadius: '6px',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
+                    background: isSelected ? '#27272A' : 'transparent',
+                    color: '#FAFAFA',
+                    fontSize: '14px',
+                    fontWeight: isSelected ? 500 : 400
+                  }}
+                  onMouseEnter={(e) => {
+                    if (!isSelected) e.currentTarget.style.background = '#27272A';
+                  }}
+                  onMouseLeave={(e) => {
+                    if (!isSelected) e.currentTarget.style.background = 'transparent';
+                  }}
+                >
+                  <span>{opt.name}</span>
+                  {isSelected && (
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6366F1" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                  )}
+                </div>
+              );
+            })}
+
+            {otherList.length === 0 && (!isBrand || query || popularList.length === 0) && filteredOptions.length === 0 && (
+              <div style={{ padding: '16px', textAlign: 'center', color: '#A1A1AA', fontSize: '14px' }}>
+                Ничего не найдено
+              </div>
+            )}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 export default function App() {
   const [activeNavTab, setActiveNavTab] = useState('create'); // 'create' or 'filters'
   const [isDragging, setIsDragging] = useState(false);
@@ -291,70 +640,51 @@ export default function App() {
           <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
             {/* Row 1: Brand */}
             <div>
-              <select
+              <SearchableSelect
                 value={selectedBrand}
-                onChange={(e) => {
-                  const val = e.target.value;
-                  setSelectedBrand(val);
-                  const found = brands.find((b) => String(b.id) === String(val));
-                  setSelectedBrandName(found ? found.name : '');
+                onChange={(id, name) => {
+                  setSelectedBrand(id);
+                  setSelectedBrandName(name || '');
                   setSelectedModel('');
                   setSelectedModelName('');
                   setSelectedGeneration('');
                   setSelectedGenerationName('');
                 }}
-              >
-                <option value="">Все марки</option>
-                {brands.map((b) => (
-                  <option key={b.id} value={b.id}>
-                    {b.name}
-                  </option>
-                ))}
-              </select>
+                options={brands}
+                placeholder="Все марки"
+                allOptionLabel="Все марки"
+                isBrand={true}
+              />
             </div>
 
             {/* Row 2: Model & Generation */}
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
-              <select
+              <SearchableSelect
                 value={selectedModel}
-                onChange={(e) => {
-                  const val = e.target.value;
-                  setSelectedModel(val);
-                  const found = models.find((m) => String(m.id) === String(val));
-                  setSelectedModelName(found ? found.name : '');
+                onChange={(id, name) => {
+                  setSelectedModel(id);
+                  setSelectedModelName(name || '');
                   setSelectedGeneration('');
                   setSelectedGenerationName('');
                 }}
+                options={models}
+                placeholder="Все модели"
+                allOptionLabel="Все модели"
                 disabled={!selectedBrand}
-                style={{ opacity: !selectedBrand ? 0.5 : 1 }}
-              >
-                <option value="">Все модели</option>
-                {models.map((m) => (
-                  <option key={m.id} value={m.id}>
-                    {m.name}
-                  </option>
-                ))}
-              </select>
+              />
 
               {tab === 'car' ? (
-                <select
+                <SearchableSelect
                   value={selectedGeneration}
-                  onChange={(e) => {
-                    const val = e.target.value;
-                    setSelectedGeneration(val);
-                    const found = generations.find((g) => String(g.id) === String(val));
-                    setSelectedGenerationName(found ? found.name : '');
+                  onChange={(id, name) => {
+                    setSelectedGeneration(id);
+                    setSelectedGenerationName(name || '');
                   }}
+                  options={generations}
+                  placeholder="Поколение"
+                  allOptionLabel="Любое поколение"
                   disabled={!selectedModel || generations.length === 0}
-                  style={{ opacity: (!selectedModel || generations.length === 0) ? 0.5 : 1 }}
-                >
-                  <option value="">Поколение</option>
-                  {generations.map((g) => (
-                    <option key={g.id} value={g.id}>
-                      {g.name}
-                    </option>
-                  ))}
-                </select>
+                />
               ) : (
                 <div />
               )}
