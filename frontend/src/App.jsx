@@ -586,24 +586,33 @@ export default function App() {
 
   // Автоскрытие нижней панели навигации при прокрутке
   useEffect(() => {
-    const handleScroll = () => {
-      const currentScrollY = window.scrollY;
-      if (Math.abs(currentScrollY - lastScrollY.current) < 8) return;
+    let lastScrollTop = 0;
+    const handleScroll = (e) => {
+      const target = e.target;
+      // Игнорируем внутреннюю прокрутку выпадающих списков
+      if (target instanceof HTMLElement && target.closest('.select-dropdown, .custom-dropdown')) return;
 
-      if (currentScrollY <= 15) {
+      const currentScrollTop =
+        target === document || target === document.documentElement
+          ? window.scrollY || document.documentElement.scrollTop
+          : target.scrollTop;
+
+      if (typeof currentScrollTop !== 'number') return;
+      if (Math.abs(currentScrollTop - lastScrollTop) < 6) return;
+
+      if (currentScrollTop <= 15) {
         setIsNavVisible(true);
-      } else if (currentScrollY > lastScrollY.current && !isDragging) {
+      } else if (currentScrollTop > lastScrollTop) {
         setIsNavVisible(false);
-      } else if (currentScrollY < lastScrollY.current) {
+      } else {
         setIsNavVisible(true);
       }
-
-      lastScrollY.current = currentScrollY;
+      lastScrollTop = currentScrollTop;
     };
 
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, [isDragging]);
+    window.addEventListener('scroll', handleScroll, true);
+    return () => window.removeEventListener('scroll', handleScroll, true);
+  }, []);
 
   // Сброс видимости навигации при переключении вкладки
   useEffect(() => {

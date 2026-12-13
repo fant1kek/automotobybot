@@ -77,8 +77,8 @@ select:focus, input:focus {
 }
 
 .bottom-nav.nav-hidden {
-  transform: translateY(150%);
-  opacity: 0;
+  transform: translateY(150%) !important;
+  opacity: 0 !important;
   pointer-events: none;
 }
 
