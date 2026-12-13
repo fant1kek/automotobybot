@@ -8,9 +8,9 @@ export default function App() {
   const [models, setModels] = useState([]);
   const [generations, setGenerations] = useState([]);
 
-  const [selectedBrand, setSelectedBrand] = useState('');
-  const [selectedModel, setSelectedModel] = useState('');
-  const [selectedGeneration, setSelectedGeneration] = useState('');
+  const [selectedBrandName, setSelectedBrandName] = useState('');
+  const [selectedModelName, setSelectedModelName] = useState('');
+  const [selectedGenerationName, setSelectedGenerationName] = useState('');
   const [yearFrom, setYearFrom] = useState('');
   const [priceTo, setPriceTo] = useState('');
   const [engine, setEngine] = useState('');
@@ -24,16 +24,18 @@ export default function App() {
     setSelectedBrand('');
     setSelectedModel('');
     setSelectedGeneration('');
+    setSelectedBrandName('');
+    setSelectedModelName('');
+    setSelectedGenerationName('');
     setModels([]);
     setGenerations([]);
 
-    const path = tab === 'car' ? 'offer-types/cars/filters/main/init' : 'offer-types/motorcycles/filters/main/init';
+    const path = tab === 'car' ? 'offer-types/cars/catalog/brand-items' : 'offer-types/moto/catalog/brand-items';
     fetch(`/api/av?path=${encodeURIComponent(path)}`)
       .then((res) => res.json())
       .then((data) => {
-        const brandFilter = data.parameters?.find((p) => p.name === 'brand');
-        if (brandFilter && brandFilter.options) {
-          setBrands(brandFilter.options);
+        if (Array.isArray(data)) {
+          setBrands(data);
         } else {
           setBrands([]);
         }
@@ -46,21 +48,22 @@ export default function App() {
     if (!selectedBrand) {
       setModels([]);
       setSelectedModel('');
+      setSelectedModelName('');
       setGenerations([]);
       setSelectedGeneration('');
+      setSelectedGenerationName('');
       return;
     }
 
     const path = tab === 'car'
-      ? `offer-types/cars/filters/main/init?brand[0]=${selectedBrand}`
-      : `offer-types/motorcycles/filters/main/init?brand[0]=${selectedBrand}`;
+      ? `offer-types/cars/catalog/brand-items/${selectedBrand}/models`
+      : `offer-types/moto/catalog/brand-items/${selectedBrand}/models`;
 
     fetch(`/api/av?path=${encodeURIComponent(path)}`)
       .then((res) => res.json())
       .then((data) => {
-        const modelFilter = data.parameters?.find((p) => p.name === 'model');
-        if (modelFilter && modelFilter.options) {
-          setModels(modelFilter.options);
+        if (Array.isArray(data)) {
+          setModels(data);
         } else {
           setModels([]);
         }
@@ -73,17 +76,17 @@ export default function App() {
     if (tab !== 'car' || !selectedBrand || !selectedModel) {
       setGenerations([]);
       setSelectedGeneration('');
+      setSelectedGenerationName('');
       return;
     }
 
-    const path = `offer-types/cars/filters/main/init?brand[0]=${selectedBrand}&model[0]=${selectedModel}`;
+    const path = `offer-types/cars/catalog/brand-items/${selectedBrand}/models/${selectedModel}/generations`;
 
     fetch(`/api/av?path=${encodeURIComponent(path)}`)
       .then((res) => res.json())
       .then((data) => {
-        const genFilter = data.parameters?.find((p) => p.name === 'generation');
-        if (genFilter && genFilter.options) {
-          setGenerations(genFilter.options);
+        if (Array.isArray(data)) {
+          setGenerations(data);
         } else {
           setGenerations([]);
         }
@@ -120,8 +123,11 @@ export default function App() {
     const payload = {
       type: tab,
       brand: selectedBrand,
+      brandName: selectedBrandName,
       model: selectedModel,
+      modelName: selectedModelName,
       generation: selectedGeneration,
+      generationName: selectedGenerationName,
       yearFrom: yearFrom ? Number(yearFrom) : null,
       priceTo: priceTo ? Number(priceTo) : null,
       engine: engine || null,
@@ -213,7 +219,16 @@ export default function App() {
           <div>
             <select
               value={selectedBrand}
-              onChange={(e) => setSelectedBrand(e.target.value)}
+              onChange={(e) => {
+                const val = e.target.value;
+                setSelectedBrand(val);
+                const found = brands.find((b) => String(b.id) === String(val));
+                setSelectedBrandName(found ? found.name : '');
+                setSelectedModel('');
+                setSelectedModelName('');
+                setSelectedGeneration('');
+                setSelectedGenerationName('');
+              }}
             >
               <option value="">Все марки</option>
               {brands.map((b) => (
@@ -228,7 +243,14 @@ export default function App() {
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
             <select
               value={selectedModel}
-              onChange={(e) => setSelectedModel(e.target.value)}
+              onChange={(e) => {
+                const val = e.target.value;
+                setSelectedModel(val);
+                const found = models.find((m) => String(m.id) === String(val));
+                setSelectedModelName(found ? found.name : '');
+                setSelectedGeneration('');
+                setSelectedGenerationName('');
+              }}
               disabled={!selectedBrand}
               style={{ opacity: !selectedBrand ? 0.5 : 1 }}
             >
@@ -243,7 +265,12 @@ export default function App() {
             {tab === 'car' ? (
               <select
                 value={selectedGeneration}
-                onChange={(e) => setSelectedGeneration(e.target.value)}
+                onChange={(e) => {
+                  const val = e.target.value;
+                  setSelectedGeneration(val);
+                  const found = generations.find((g) => String(g.id) === String(val));
+                  setSelectedGenerationName(found ? found.name : '');
+                }}
                 disabled={!selectedModel || generations.length === 0}
                 style={{ opacity: (!selectedModel || generations.length === 0) ? 0.5 : 1 }}
               >
@@ -326,44 +353,55 @@ export default function App() {
         {subscriptions.length === 0 ? (
           <p className="text-sm text-[#A1A1AA]">Нет активных подписок</p>
         ) : (
-          subscriptions.map((sub) => (
-            <div
-              key={sub._id || sub.id}
-              style={{
-                background: '#18181B',
-                border: '1px solid #27272A',
-                borderRadius: '10px',
-                padding: '12px 14px',
-                display: 'flex',
-                justifyContent: 'space-between',
-                alignItems: 'center'
-              }}
-            >
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
-                <span style={{ color: '#FAFAFA', fontWeight: 500, fontSize: '14px' }}>
-                  {sub.type === 'car' ? '🚗 Авто' : '🏍 Мото'} {sub.brand ? `• Марка ID: ${sub.brand}` : ''}
-                </span>
-                <span style={{ color: '#A1A1AA', fontSize: '12px' }}>
-                  {sub.yearFrom ? `От ${sub.yearFrom}г.` : ''} {sub.priceTo ? `До $${sub.priceTo}` : ''}
-                </span>
-              </div>
-              <button
-                type="button"
-                onClick={() => handleDelete(sub._id || sub.id)}
+          subscriptions.map((sub) => {
+            const title = `${sub.brandName || 'Любая марка'} ${sub.modelName || ''} ${sub.generationName ? `(${sub.generationName})` : ''}`.trim();
+            const details = [
+              sub.type === 'car' ? 'Авто' : 'Мото',
+              sub.yearFrom ? `от ${sub.yearFrom} г.` : null,
+              sub.priceTo ? `до ${sub.priceTo} $` : null,
+              sub.engine ? `двигатель: ${sub.engine}` : null,
+              sub.transmission ? `коробка: ${sub.transmission}` : null
+            ].filter(Boolean).join(', ');
+
+            return (
+              <div
+                key={sub._id || sub.id}
                 style={{
-                  background: 'transparent',
-                  border: 'none',
-                  color: '#A1A1AA',
-                  cursor: 'pointer',
-                  padding: '4px 8px',
-                  borderRadius: '6px'
+                  background: '#18181B',
+                  border: '1px solid #27272A',
+                  borderRadius: '10px',
+                  padding: '12px 14px',
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center'
                 }}
-                title="Удалить подписку"
               >
-                ✕
-              </button>
-            </div>
-          ))
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+                  <span style={{ color: '#FAFAFA', fontWeight: 500, fontSize: '14px' }}>
+                    {title}
+                  </span>
+                  <span style={{ color: '#A1A1AA', fontSize: '12px' }}>
+                    {details}
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => handleDelete(sub._id || sub.id)}
+                  style={{
+                    background: 'transparent',
+                    border: 'none',
+                    color: '#A1A1AA',
+                    cursor: 'pointer',
+                    padding: '4px 8px',
+                    borderRadius: '6px'
+                  }}
+                  title="Удалить подписку"
+                >
+                  ✕
+                </button>
+              </div>
+            );
+          })
         )}
       </div>
     </div>
