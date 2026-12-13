@@ -25,7 +25,8 @@ function SearchableSelect({
   disabled = false,
   isBrand = false,
   tab = 'car',
-  popularBrands = []
+  popularBrands = [],
+  searchable = true
 }) {
   const [isOpen, setIsOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
@@ -62,13 +63,15 @@ function SearchableSelect({
   useEffect(() => {
     if (isOpen) {
       setSearchQuery('');
-      setTimeout(() => {
-        if (inputRef.current) {
-          inputRef.current.focus();
-        }
-      }, 50);
+      if (searchable) {
+        setTimeout(() => {
+          if (inputRef.current) {
+            inputRef.current.focus();
+          }
+        }, 50);
+      }
     }
-  }, [isOpen]);
+  }, [isOpen, searchable]);
 
   const query = searchQuery.trim().toLowerCase();
 
@@ -165,6 +168,7 @@ function SearchableSelect({
           }}
         >
           {/* Search Input Row */}
+          {searchable && (
           <div style={{ position: 'relative', marginBottom: '6px' }}>
             <svg
               width="16"
@@ -230,6 +234,7 @@ function SearchableSelect({
               </button>
             )}
           </div>
+          )}
 
           {/* Options List */}
           <div
@@ -378,6 +383,164 @@ function SearchableSelect({
   );
 }
 
+function MultiSelect({
+  values = [],
+  onChange,
+  options,
+  placeholder = 'Любая область',
+  disabled = false
+}) {
+  const [isOpen, setIsOpen] = useState(false);
+  const containerRef = useRef(null);
+
+  useEffect(() => {
+    const handleClickOutside = (e) => {
+      if (containerRef.current && !containerRef.current.contains(e.target)) {
+        setIsOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    document.addEventListener('touchstart', handleClickOutside);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('touchstart', handleClickOutside);
+    };
+  }, []);
+
+  const toggleOption = (opt) => {
+    if (values.includes(opt)) {
+      onChange(values.filter(v => v !== opt));
+    } else {
+      onChange([...values, opt]);
+    }
+  };
+
+  let displayText = placeholder;
+  if (values.length === 1) {
+    displayText = values[0];
+  } else if (values.length > 1) {
+    displayText = `Выбрано: ${values.length}`;
+  }
+
+  return (
+    <div ref={containerRef} style={{ position: 'relative', width: '100%' }}>
+      <button
+        type="button"
+        disabled={disabled}
+        onClick={() => {
+          if (!disabled) setIsOpen(!isOpen);
+        }}
+        style={{
+          width: '100%',
+          boxSizing: 'border-box',
+          backgroundColor: '#09090B',
+          color: values.length > 0 ? '#FAFAFA' : '#A1A1AA',
+          border: '1px solid #27272A',
+          borderRadius: '8px',
+          padding: '10px 36px 10px 12px',
+          fontSize: '14px',
+          textAlign: 'left',
+          cursor: disabled ? 'not-allowed' : 'pointer',
+          opacity: disabled ? 0.5 : 1,
+          position: 'relative',
+          backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23A1A1AA' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")`,
+          backgroundRepeat: 'no-repeat',
+          backgroundPosition: 'right 12px center',
+          backgroundSize: '16px',
+          whiteSpace: 'nowrap',
+          overflow: 'hidden',
+          textOverflow: 'ellipsis'
+        }}
+      >
+        {displayText}
+      </button>
+
+      {isOpen && (
+        <div
+          style={{
+            position: 'absolute',
+            top: 'calc(100% + 4px)',
+            left: 0,
+            right: 0,
+            background: '#18181B',
+            border: '1px solid #27272A',
+            borderRadius: '12px',
+            boxShadow: '0 12px 32px rgba(0, 0, 0, 0.65)',
+            zIndex: 100,
+            display: 'flex',
+            flexDirection: 'column',
+            padding: '8px',
+            boxSizing: 'border-box'
+          }}
+        >
+          <div
+            style={{
+              maxHeight: '260px',
+              overflowY: 'auto',
+              scrollbarWidth: 'none',
+              msOverflowStyle: 'none',
+              display: 'flex',
+              flexDirection: 'column',
+              gap: '2px'
+            }}
+            className="searchable-list"
+          >
+            {options.map((opt) => {
+              const isSelected = values.includes(opt);
+              return (
+                <button
+                  key={opt}
+                  type="button"
+                  onClick={() => toggleOption(opt)}
+                  style={{
+                    width: '100%',
+                    padding: '10px 12px',
+                    borderRadius: '8px',
+                    border: 'none',
+                    background: isSelected ? 'rgba(99, 102, 241, 0.14)' : 'transparent',
+                    color: isSelected ? '#FAFAFA' : '#D4D4D8',
+                    fontSize: '14px',
+                    textAlign: 'left',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between',
+                    gap: '8px'
+                  }}
+                >
+                  <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                    {opt}
+                  </span>
+                  <span
+                    style={{
+                      width: '18px',
+                      height: '18px',
+                      minWidth: '18px',
+                      borderRadius: '4px',
+                      border: `1.5px solid ${isSelected ? '#6366F1' : '#52525B'}`,
+                      backgroundColor: isSelected ? '#6366F1' : 'transparent',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      transition: 'all 0.15s ease'
+                    }}
+                  >
+                    {isSelected && (
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                    )}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 export default function App() {
   const [activeNavTab, setActiveNavTab] = useState('create'); // 'create' or 'filters'
   const [isNavVisible, setIsNavVisible] = useState(true);
@@ -407,7 +570,7 @@ export default function App() {
   const [capacityTo, setCapacityTo] = useState('');
   const [bodyType, setBodyType] = useState('');
   const [driveType, setDriveType] = useState('');
-  const [region, setRegion] = useState('');
+  const [regions, setRegions] = useState([]);
   const [city, setCity] = useState('');
   const [mileageTo, setMileageTo] = useState('');
   const [condition, setCondition] = useState('');
@@ -609,7 +772,7 @@ export default function App() {
       capacityTo: capacityTo ? Number(capacityTo) : null,
       bodyType: bodyType || null,
       driveType: driveType || null,
-      region: region || null,
+      regions: regions,
       city: city || null,
       mileageTo: mileageTo ? Number(mileageTo) : null,
       condition: condition || null,
@@ -676,7 +839,7 @@ export default function App() {
     setCapacityTo(sub.capacityTo ? String(sub.capacityTo) : '');
     setBodyType(sub.bodyType || '');
     setDriveType(sub.driveType || '');
-    setRegion(sub.region || '');
+    setRegions(sub.regions?.length ? sub.regions : (sub.region ? [sub.region] : []));
     setCity(sub.city || '');
     setMileageTo(sub.mileageTo ? String(sub.mileageTo) : '');
     setCondition(sub.condition || '');
@@ -686,7 +849,7 @@ export default function App() {
 
     const hasAdvanced = Boolean(
       sub.priceFrom || sub.capacityFrom || sub.capacityTo || sub.bodyType ||
-      sub.driveType || sub.region || sub.city || sub.mileageTo ||
+      sub.driveType || (sub.regions?.length > 0) || sub.region || sub.city || sub.mileageTo ||
       (sub.condition && sub.condition !== '') || (sub.sellerType && sub.sellerType !== 'all')
     );
     setIsAdvancedOpen(hasAdvanced);
@@ -695,8 +858,8 @@ export default function App() {
 
   const activeCount = subscriptions.length;
 
-  const cityOptions = region
-    ? (BELARUS_LOCATIONS[region] || [])
+  const cityOptions = regions.length > 0
+    ? Array.from(new Set(regions.flatMap(r => BELARUS_LOCATIONS[r] || [])))
     : Array.from(new Set(Object.values(BELARUS_LOCATIONS).flat()));
 
   return (
@@ -818,24 +981,22 @@ export default function App() {
 
             {/* Row 3: Year from / Year to */}
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
-              <select
+              <SearchableSelect
                 value={yearFrom}
-                onChange={(e) => setYearFrom(e.target.value)}
-              >
-                <option value="">Год от (Любой)</option>
-                {YEAR_OPTIONS.map((y) => (
-                  <option key={`yf-${y}`} value={y}>{y}</option>
-                ))}
-              </select>
-              <select
+                onChange={(val) => setYearFrom(val)}
+                options={YEAR_OPTIONS.map(y => ({ id: String(y), name: String(y) }))}
+                placeholder="Год от (Любой)"
+                allOptionLabel="Год от (Любой)"
+                searchable={false}
+              />
+              <SearchableSelect
                 value={yearTo}
-                onChange={(e) => setYearTo(e.target.value)}
-              >
-                <option value="">Год до (Любой)</option>
-                {YEAR_OPTIONS.map((y) => (
-                  <option key={`yt-${y}`} value={y}>{y}</option>
-                ))}
-              </select>
+                onChange={(val) => setYearTo(val)}
+                options={YEAR_OPTIONS.map(y => ({ id: String(y), name: String(y) }))}
+                placeholder="Год до (Любой)"
+                allOptionLabel="Год до (Любой)"
+                searchable={false}
+              />
             </div>
 
             {/* Row 4: Price from / Price to / Currency */}
@@ -852,39 +1013,48 @@ export default function App() {
                 value={priceTo}
                 onChange={(e) => setPriceTo(e.target.value)}
               />
-              <select
+              <SearchableSelect
                 value={currency}
-                onChange={(e) => setCurrency(e.target.value)}
-                style={{ paddingLeft: '10px', paddingRight: '26px', backgroundPosition: 'right 8px center' }}
-              >
-                <option value="USD">USD</option>
-                <option value="BYN">BYN</option>
-                <option value="EUR">EUR</option>
-                <option value="RUB">RUB</option>
-              </select>
+                onChange={(val) => setCurrency(val)}
+                options={[
+                  { id: 'USD', name: 'USD' },
+                  { id: 'BYN', name: 'BYN' },
+                  { id: 'EUR', name: 'EUR' },
+                  { id: 'RUB', name: 'RUB' }
+                ]}
+                placeholder="USD"
+                allOptionLabel="USD"
+                searchable={false}
+              />
             </div>
 
             {/* Row 5: Engine + Transmission (Car only) */}
             {tab === 'car' ? (
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
-                <select
+                <SearchableSelect
                   value={engine}
-                  onChange={(e) => setEngine(e.target.value)}
-                >
-                  <option value="">Двигатель</option>
-                  <option value="gasoline">Бензин</option>
-                  <option value="diesel">Дизель</option>
-                  <option value="electro">Электро</option>
-                  <option value="hybrid">Гибрид</option>
-                </select>
-                <select
+                  onChange={(val) => setEngine(val)}
+                  options={[
+                    { id: 'gasoline', name: 'Бензин' },
+                    { id: 'diesel', name: 'Дизель' },
+                    { id: 'electro', name: 'Электро' },
+                    { id: 'hybrid', name: 'Гибрид' }
+                  ]}
+                  placeholder="Двигатель"
+                  allOptionLabel="Двигатель"
+                  searchable={false}
+                />
+                <SearchableSelect
                   value={transmission}
-                  onChange={(e) => setTransmission(e.target.value)}
-                >
-                  <option value="">Коробка</option>
-                  <option value="automatic">Автомат</option>
-                  <option value="manual">Механика</option>
-                </select>
+                  onChange={(val) => setTransmission(val)}
+                  options={[
+                    { id: 'automatic', name: 'Автомат' },
+                    { id: 'manual', name: 'Механика' }
+                  ]}
+                  placeholder="Коробка"
+                  allOptionLabel="Коробка"
+                  searchable={false}
+                />
               </div>
             ) : null}
 
@@ -931,24 +1101,22 @@ export default function App() {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', marginTop: '4px', animation: 'fadeIn 0.2s ease' }}>
                 {/* 6. Capacity from + Capacity to */}
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
-                  <select
+                  <SearchableSelect
                     value={capacityFrom}
-                    onChange={(e) => setCapacityFrom(e.target.value)}
-                  >
-                    <option value="">Объем от (Любой)</option>
-                    {CAPACITY_OPTIONS.map((cap) => (
-                      <option key={`cf-${cap}`} value={cap}>{cap} л.</option>
-                    ))}
-                  </select>
-                  <select
+                    onChange={(val) => setCapacityFrom(val)}
+                    options={CAPACITY_OPTIONS.map(cap => ({ id: String(cap), name: `${cap} л.` }))}
+                    placeholder="Объем от (Любой)"
+                    allOptionLabel="Объем от (Любой)"
+                    searchable={false}
+                  />
+                  <SearchableSelect
                     value={capacityTo}
-                    onChange={(e) => setCapacityTo(e.target.value)}
-                  >
-                    <option value="">Объем до (Любой)</option>
-                    {CAPACITY_OPTIONS.map((cap) => (
-                      <option key={`ct-${cap}`} value={cap}>{cap} л.</option>
-                    ))}
-                  </select>
+                    onChange={(val) => setCapacityTo(val)}
+                    options={CAPACITY_OPTIONS.map(cap => ({ id: String(cap), name: `${cap} л.` }))}
+                    placeholder="Объем до (Любой)"
+                    allOptionLabel="Объем до (Любой)"
+                    searchable={false}
+                  />
                 </div>
 
                 {/* Mileage to */}
@@ -963,44 +1131,47 @@ export default function App() {
 
                 {/* 7. Body Type + Drive Type */}
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
-                  <select
+                  <SearchableSelect
                     value={bodyType}
-                    onChange={(e) => setBodyType(e.target.value)}
-                  >
-                    <option value="">Кузов (все)</option>
-                    <option value="sedan">Седан</option>
-                    <option value="estate">Универсал</option>
-                    <option value="suv">Внедорожник</option>
-                    <option value="minivan">Минивэн</option>
-                    <option value="hatchback">Хэтчбек</option>
-                    <option value="coupe">Купе</option>
-                    <option value="liftback">Лифтбек</option>
-                  </select>
-                  <select
+                    onChange={(val) => setBodyType(val)}
+                    options={[
+                      { id: 'sedan', name: 'Седан' },
+                      { id: 'estate', name: 'Универсал' },
+                      { id: 'suv', name: 'Внедорожник' },
+                      { id: 'minivan', name: 'Минивэн' },
+                      { id: 'hatchback', name: 'Хэтчбек' },
+                      { id: 'coupe', name: 'Купе' },
+                      { id: 'liftback', name: 'Лифтбек' }
+                    ]}
+                    placeholder="Кузов (все)"
+                    allOptionLabel="Кузов (все)"
+                    searchable={false}
+                  />
+                  <SearchableSelect
                     value={driveType}
-                    onChange={(e) => setDriveType(e.target.value)}
-                  >
-                    <option value="">Привод (все)</option>
-                    <option value="front">Передний</option>
-                    <option value="rear">Задний</option>
-                    <option value="full">Полный</option>
-                  </select>
+                    onChange={(val) => setDriveType(val)}
+                    options={[
+                      { id: 'front', name: 'Передний' },
+                      { id: 'rear', name: 'Задний' },
+                      { id: 'full', name: 'Полный' }
+                    ]}
+                    placeholder="Привод (все)"
+                    allOptionLabel="Привод (все)"
+                    searchable={false}
+                  />
                 </div>
 
                 {/* 8. Region + City */}
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
-                  <select
-                    value={region}
-                    onChange={(e) => {
-                      setRegion(e.target.value);
+                  <MultiSelect
+                    values={regions}
+                    onChange={(newRegions) => {
+                      setRegions(newRegions);
                       setCity('');
                     }}
-                  >
-                    <option value="">Область (все)</option>
-                    {Object.keys(BELARUS_LOCATIONS).map((reg) => (
-                      <option key={reg} value={reg}>{reg}</option>
-                    ))}
-                  </select>
+                    options={Object.keys(BELARUS_LOCATIONS)}
+                    placeholder="Область (все)"
+                  />
                   <SearchableSelect
                     value={city}
                     onChange={(id) => setCity(id)}
@@ -1012,15 +1183,18 @@ export default function App() {
 
                 {/* 9. Condition */}
                 <div>
-                  <select
+                  <SearchableSelect
                     value={condition}
-                    onChange={(e) => setCondition(e.target.value)}
-                  >
-                    <option value="">Состояние (любое)</option>
-                    <option value="с пробегом">С пробегом</option>
-                    <option value="новый">Новый</option>
-                    <option value="аварийный">Аварийный</option>
-                  </select>
+                    onChange={(val) => setCondition(val)}
+                    options={[
+                      { id: 'с пробегом', name: 'С пробегом' },
+                      { id: 'новый', name: 'Новый' },
+                      { id: 'аварийный', name: 'Аварийный' }
+                    ]}
+                    placeholder="Состояние (любое)"
+                    allOptionLabel="Состояние (любое)"
+                    searchable={false}
+                  />
                 </div>
 
                 {/* 10. Seller Type (Segmented Switch: Все / Частник / Компания) */}
@@ -1146,10 +1320,16 @@ export default function App() {
                     ? `до ${sub.yearTo} г.`
                     : null;
 
+              const subRegions = sub.regions?.length ? sub.regions : (sub.region ? [sub.region] : []);
+              const regionStr = subRegions.length > 0 ? subRegions.join(', ') : null;
+              const cityStr = sub.city || null;
+              const locationStr = [regionStr, cityStr].filter(Boolean).join(', ');
+
               const details = [
                 sub.type === 'car' ? 'Авто' : 'Мото',
                 yearStr,
                 priceStr,
+                locationStr ? `📍 ${locationStr}` : null,
                 sub.engineType ? `двигатель: ${sub.engineType}` : null,
                 sub.transmission ? `коробка: ${sub.transmission}` : null
               ].filter(Boolean).join(', ');

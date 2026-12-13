@@ -74,7 +74,7 @@ async function getSubscriptions(req, res) {
 
 async function addSubscription(req, res) {
     try {
-        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, yearTo, engineType, transmission, price, priceFrom, currency, capacityFrom, capacityTo, bodyType, driveType, region, city, mileageTo, condition, sellerType, type } = req.body;
+        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, yearTo, engineType, transmission, price, priceFrom, currency, capacityFrom, capacityTo, bodyType, driveType, region, regions, city, mileageTo, condition, sellerType, type } = req.body;
         
         let user = await User.findOne({ userId: req.telegramUserId });
         if (!user) {
@@ -106,6 +106,7 @@ async function addSubscription(req, res) {
             bodyType: bodyType || undefined,
             driveType: driveType || undefined,
             region: region || undefined,
+            regions: Array.isArray(regions) ? regions : [],
             city: city || undefined,
             mileageTo: mileageTo ? Number(mileageTo) : undefined,
             condition: condition || undefined,
@@ -150,7 +151,7 @@ async function deleteSubscription(req, res) {
 async function updateSubscription(req, res) {
     try {
         const { subId } = req.params;
-        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, yearTo, engineType, transmission, price, priceFrom, currency, capacityFrom, capacityTo, bodyType, driveType, region, city, mileageTo, condition, sellerType, type } = req.body;
+        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, yearTo, engineType, transmission, price, priceFrom, currency, capacityFrom, capacityTo, bodyType, driveType, region, regions, city, mileageTo, condition, sellerType, type } = req.body;
 
         const user = await User.findOne({ userId: req.telegramUserId });
         if (!user) {
@@ -180,6 +181,7 @@ async function updateSubscription(req, res) {
         if (bodyType !== undefined) sub.bodyType = bodyType || undefined;
         if (driveType !== undefined) sub.driveType = driveType || undefined;
         if (region !== undefined) sub.region = region || undefined;
+        if (regions !== undefined) sub.regions = Array.isArray(regions) ? regions : [];
         if (city !== undefined) sub.city = city || undefined;
         if (mileageTo !== undefined) sub.mileageTo = mileageTo ? Number(mileageTo) : undefined;
         if (condition !== undefined) sub.condition = condition || undefined;

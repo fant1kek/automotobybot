@@ -21,6 +21,7 @@ const carSubscriptionSchema = new mongoose.Schema({
     bodyType: String,
     driveType: String,
     region: String,
+    regions: { type: [String], default: [] },
     city: String,
     mileageTo: Number,
     condition: String,

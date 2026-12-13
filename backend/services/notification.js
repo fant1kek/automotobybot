@@ -86,10 +86,20 @@ async function notification(newItem) {
                     if (sub.sellerType === 'company' && !advertIsCompany) return false;
                 }
 
-                // region
-                if (sub.region && sub.region.trim() !== '') {
-                    const subReg = sub.region.toLowerCase().trim();
-                    if (advertRegion && !advertRegion.includes(subReg) && !subReg.includes(advertRegion)) {
+                // region / regions
+                const targetRegions = sub.regions?.length ? sub.regions : (sub.region ? [sub.region] : []);
+                if (targetRegions.length > 0) {
+                    const normalizeRegion = (str) => str.toLowerCase().replace(/обл\.|область/g, '').trim();
+                    const normAdvertRegion = normalizeRegion(advertRegion);
+                    const isMatch = targetRegions.some((r) => {
+                        const normSubReg = normalizeRegion(r);
+                        if (normSubReg === 'минская' && advertCity && advertCity.includes('минск')) {
+                            return true;
+                        }
+                        if (!normAdvertRegion) return false;
+                        return normAdvertRegion.includes(normSubReg) || normSubReg.includes(normAdvertRegion);
+                    });
+                    if (!isMatch) {
                         return false;
                     }
                 }
