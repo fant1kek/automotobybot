@@ -585,7 +585,35 @@ export default function App() {
   const [subscriptionsLoading, setSubscriptionsLoading] = useState(true);
   const [editingSubId, setEditingSubId] = useState(null);
 
-  // Автоскрытие нижней панели навигации при прокрутке удалено
+  const [isNavVisible, setIsNavVisible] = useState(true);
+
+  useEffect(() => {
+    let lastScrollTop = 0;
+    const handleScroll = (e) => {
+      const target = e.target;
+      if (target instanceof HTMLElement && target.closest('.select-dropdown, .custom-dropdown')) return;
+
+      const currentScrollTop =
+        target === document || target === document.documentElement
+          ? window.scrollY || document.documentElement.scrollTop
+          : target.scrollTop;
+
+      if (typeof currentScrollTop !== 'number') return;
+      if (Math.abs(currentScrollTop - lastScrollTop) < 12) return;
+
+      if (currentScrollTop <= 20) {
+        setIsNavVisible(true);
+      } else if (currentScrollTop > lastScrollTop) {
+        setIsNavVisible(false);
+      } else {
+        setIsNavVisible(true);
+      }
+      lastScrollTop = currentScrollTop;
+    };
+
+    window.addEventListener('scroll', handleScroll, true);
+    return () => window.removeEventListener('scroll', handleScroll, true);
+  }, []);
 
   // Telegram WebApp init & viewport height sync
   useEffect(() => {
@@ -1394,7 +1422,7 @@ export default function App() {
       {/* Floating Capsule Nav Bar */}
       <nav 
         ref={navRef}
-        className={`bottom-nav ${activeNavTab === 'filters' && !isDragging ? 'tab-saved' : ''}`}
+        className={`bottom-nav ${activeNavTab === 'filters' && !isDragging ? 'tab-saved' : ''} ${!isNavVisible ? 'nav-hidden' : ''}`}
         onPointerDown={(e) => {
           dragStartRef.current = e.clientX;
           dragStartPosRef.current = { x: e.clientX, y: e.clientY };
@@ -1485,14 +1513,15 @@ export default function App() {
         <button
           type="button"
           className="nav-item"
-          onClick={() => {
-            if (!didDragRef.current) {
-              if (activeNavTab !== 'create') {
-                resetForm();
-              }
-              setActiveNavTab('create');
+        onClick={() => {
+          if (!didDragRef.current) {
+            setIsNavVisible(true);
+            if (activeNavTab !== 'create') {
+              resetForm();
             }
-          }}
+            setActiveNavTab('create');
+          }
+        }}
           style={{
             position: 'relative',
             zIndex: 2,
@@ -1520,11 +1549,12 @@ export default function App() {
         <button
           type="button"
           className="nav-item"
-          onClick={() => {
-            if (!didDragRef.current) {
-              setActiveNavTab('filters');
-            }
-          }}
+        onClick={() => {
+          if (!didDragRef.current) {
+            setIsNavVisible(true);
+            setActiveNavTab('filters');
+          }
+        }}
           style={{
             position: 'relative',
             zIndex: 2,
