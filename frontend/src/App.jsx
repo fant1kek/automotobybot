@@ -35,6 +35,9 @@ export default function App() {
     if (tg) {
       tg.ready();
       tg.expand();
+      if (typeof tg.disableVerticalSwipes === 'function') {
+        tg.disableVerticalSwipes();
+      }
 
       const updateAppHeight = () => {
         const height = tg.viewportStableHeight || window.innerHeight;

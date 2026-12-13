@@ -12,6 +12,7 @@ html, body {
   -ms-overflow-style: none;
   height: 100%;
   overflow: hidden;
+  overscroll-behavior: none;
 }
 
 html::-webkit-scrollbar, body::-webkit-scrollbar {
@@ -25,6 +26,7 @@ html::-webkit-scrollbar, body::-webkit-scrollbar {
   -ms-overflow-style: none;
   padding-bottom: calc(88px + env(safe-area-inset-bottom, 16px));
   box-sizing: border-box;
+  overscroll-behavior-y: none;
 }
 
 .app-container::-webkit-scrollbar {
