@@ -1512,9 +1512,6 @@ export default function App() {
           if (didDragRef.current) {
             const finalProgress = dragProgress;
             const targetTab = finalProgress >= 0.5 ? 'filters' : 'create';
-            if (targetTab === 'create' && activeNavTab !== 'create') {
-              resetForm();
-            }
             setActiveNavTab(targetTab);
           }
           setIsDragging(false);
@@ -1563,9 +1560,6 @@ export default function App() {
         onClick={() => {
           if (!didDragRef.current) {
             setIsNavVisible(true);
-            if (activeNavTab !== 'create') {
-              resetForm();
-            }
             setActiveNavTab('create');
           }
         }}
