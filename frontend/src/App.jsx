@@ -1,6 +1,15 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { BELARUS_LOCATIONS } from './data/belarusLocations';
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || '';
+
+const YEAR_OPTIONS = Array.from({ length: 2026 - 1970 + 1 }, (_, i) => 2026 - i);
+
+const CAPACITY_OPTIONS = [
+  '0.6',
+  '0.8',
+  ...Array.from({ length: 81 }, (_, i) => (1.0 + i * 0.1).toFixed(1))
+];
 
 const POPULAR_BRANDS = [
   'Audi', 'BMW', 'Mercedes-Benz', 'Volkswagen', 'Toyota',
@@ -388,6 +397,7 @@ export default function App() {
   const [selectedModelName, setSelectedModelName] = useState('');
   const [selectedGenerationName, setSelectedGenerationName] = useState('');
   const [yearFrom, setYearFrom] = useState('');
+  const [yearTo, setYearTo] = useState('');
   const [priceFrom, setPriceFrom] = useState('');
   const [priceTo, setPriceTo] = useState('');
   const [currency, setCurrency] = useState('USD');
@@ -532,6 +542,7 @@ export default function App() {
     setSelectedModelName('');
     setSelectedGenerationName('');
     setYearFrom('');
+    setYearTo('');
     setPriceFrom('');
     setPriceTo('');
     setCapacityFrom('');
@@ -562,6 +573,7 @@ export default function App() {
       generationId: selectedGeneration,
       generationName: selectedGenerationName,
       yearFrom: yearFrom ? Number(yearFrom) : null,
+      yearTo: yearTo ? Number(yearTo) : null,
       priceFrom: priceFrom ? Number(priceFrom) : null,
       price: priceTo ? Number(priceTo) : null,
       currency: currency,
@@ -628,6 +640,7 @@ export default function App() {
     setSelectedGeneration(sub.generationId || '');
     setSelectedGenerationName(sub.generationName || '');
     setYearFrom(sub.yearFrom ? String(sub.yearFrom) : '');
+    setYearTo(sub.yearTo ? String(sub.yearTo) : '');
     setPriceFrom(sub.priceFrom ? String(sub.priceFrom) : '');
     setPriceTo(sub.price ? String(sub.price) : '');
     setCurrency(sub.currency || 'USD');
@@ -654,8 +667,12 @@ export default function App() {
 
   const activeCount = subscriptions.length;
 
+  const cityOptions = region
+    ? (BELARUS_LOCATIONS[region] || [])
+    : Array.from(new Set(Object.values(BELARUS_LOCATIONS).flat()));
+
   return (
-    <div className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: '16px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
+    <div className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: '16px 16px 120px 16px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
       <h1 className="text-xl font-bold text-center text-[#FAFAFA]">
         {activeNavTab === 'create'
           ? (editingSubId ? 'Редактирование фильтра' : 'AutoMotoBy Фильтры')
@@ -663,7 +680,8 @@ export default function App() {
       </h1>
 
       {activeNavTab === 'create' ? (
-        <div style={{ background: '#18181B', border: '1px solid #27272A', borderRadius: '12px', padding: '16px' }}>
+        <>
+          <div style={{ background: '#18181B', border: '1px solid #27272A', borderRadius: '12px', padding: '16px' }}>
           {/* Tabs */}
           <div style={{ background: '#09090B', padding: '4px', borderRadius: '8px', display: 'flex', gap: '4px', marginBottom: '16px' }}>
             <button
@@ -770,63 +788,52 @@ export default function App() {
               )}
             </div>
 
-            {/* Row 3: Year from + Mileage to */}
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
-              <input
-                type="number"
-                placeholder="Год от"
+            {/* Row 3: Year from / Year to */}
+            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
+              <select
                 value={yearFrom}
                 onChange={(e) => setYearFrom(e.target.value)}
-              />
-              <input
-                type="number"
-                placeholder="Пробег до, км"
-                value={mileageTo}
-                onChange={(e) => setMileageTo(e.target.value)}
-              />
+              >
+                <option value="">Год от (Любой)</option>
+                {YEAR_OPTIONS.map((y) => (
+                  <option key={`yf-${y}`} value={y}>{y}</option>
+                ))}
+              </select>
+              <select
+                value={yearTo}
+                onChange={(e) => setYearTo(e.target.value)}
+              >
+                <option value="">Год до (Любой)</option>
+                {YEAR_OPTIONS.map((y) => (
+                  <option key={`yt-${y}`} value={y}>{y}</option>
+                ))}
+              </select>
             </div>
 
-            {/* Row 4: Currency segment switcher & Price from / Price to */}
-            <div style={{ display: 'flex', background: '#09090B', border: '1px solid #27272A', borderRadius: '8px', padding: '2px', gap: '2px' }}>
-              {['USD', 'BYN', 'EUR', 'RUB'].map((curr) => {
-                const isActive = currency === curr;
-                return (
-                  <button
-                    key={curr}
-                    type="button"
-                    onClick={() => setCurrency(curr)}
-                    style={{
-                      flex: 1,
-                      background: isActive ? '#27272A' : 'transparent',
-                      color: isActive ? '#FAFAFA' : '#A1A1AA',
-                      border: 'none',
-                      borderRadius: '6px',
-                      padding: '8px 0',
-                      fontSize: '13px',
-                      fontWeight: 600,
-                      cursor: 'pointer',
-                      transition: 'all 0.2s ease'
-                    }}
-                  >
-                    {curr}
-                  </button>
-                );
-              })}
-            </div>
-
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
+            {/* Row 4: Price from / Price to / Currency */}
+            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 78px', gap: '8px' }}>
               <input
                 type="number"
-                placeholder={`Цена от (${currency})`}
+                placeholder="Цена от"
                 value={priceFrom}
                 onChange={(e) => setPriceFrom(e.target.value)}
               />
               <input
                 type="number"
-                placeholder={`Цена до (${currency})`}
+                placeholder="Цена до"
                 value={priceTo}
                 onChange={(e) => setPriceTo(e.target.value)}
               />
+              <select
+                value={currency}
+                onChange={(e) => setCurrency(e.target.value)}
+                style={{ paddingLeft: '10px', paddingRight: '26px', backgroundPosition: 'right 8px center' }}
+              >
+                <option value="USD">USD</option>
+                <option value="BYN">BYN</option>
+                <option value="EUR">EUR</option>
+                <option value="RUB">RUB</option>
+              </select>
             </div>
 
             {/* Row 5: Engine + Transmission (Car only) */}
@@ -895,20 +902,34 @@ export default function App() {
             {isAdvancedOpen && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', marginTop: '4px', animation: 'fadeIn 0.2s ease' }}>
                 {/* 6. Capacity from + Capacity to */}
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
-                  <input
-                    type="number"
-                    step="0.1"
-                    placeholder="Объем от (л)"
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
+                  <select
                     value={capacityFrom}
                     onChange={(e) => setCapacityFrom(e.target.value)}
-                  />
-                  <input
-                    type="number"
-                    step="0.1"
-                    placeholder="Объем до (л)"
+                  >
+                    <option value="">Объем от (Любой)</option>
+                    {CAPACITY_OPTIONS.map((cap) => (
+                      <option key={`cf-${cap}`} value={cap}>{cap} л.</option>
+                    ))}
+                  </select>
+                  <select
                     value={capacityTo}
                     onChange={(e) => setCapacityTo(e.target.value)}
+                  >
+                    <option value="">Объем до (Любой)</option>
+                    {CAPACITY_OPTIONS.map((cap) => (
+                      <option key={`ct-${cap}`} value={cap}>{cap} л.</option>
+                    ))}
+                  </select>
+                </div>
+
+                {/* Mileage to */}
+                <div>
+                  <input
+                    type="number"
+                    placeholder="Пробег до, км"
+                    value={mileageTo}
+                    onChange={(e) => setMileageTo(e.target.value)}
                   />
                 </div>
 
@@ -939,24 +960,25 @@ export default function App() {
                 </div>
 
                 {/* 8. Region + City */}
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
                   <select
                     value={region}
-                    onChange={(e) => setRegion(e.target.value)}
+                    onChange={(e) => {
+                      setRegion(e.target.value);
+                      setCity('');
+                    }}
                   >
                     <option value="">Область (все)</option>
-                    <option value="Минская">Минская</option>
-                    <option value="Брестская">Брестская</option>
-                    <option value="Витебская">Витебская</option>
-                    <option value="Гомельская">Гомельская</option>
-                    <option value="Гродненская">Гродненская</option>
-                    <option value="Могилевская">Могилевская</option>
+                    {Object.keys(BELARUS_LOCATIONS).map((reg) => (
+                      <option key={reg} value={reg}>{reg}</option>
+                    ))}
                   </select>
-                  <input
-                    type="text"
-                    placeholder="Город"
+                  <SearchableSelect
                     value={city}
-                    onChange={(e) => setCity(e.target.value)}
+                    onChange={(id) => setCity(id)}
+                    options={cityOptions}
+                    placeholder="Все города"
+                    allOptionLabel="Все города"
                   />
                 </div>
 
@@ -1074,6 +1096,8 @@ export default function App() {
             </div>
           </form>
         </div>
+        <div style={{ height: '120px', flexShrink: 0 }} />
+        </>
       ) : (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
           {subscriptions.length === 0 ? (
@@ -1086,9 +1110,17 @@ export default function App() {
               const sym = symMap[curr] || '$';
               const priceStr = sub.price ? `до ${sub.price.toLocaleString('ru-RU')} ${sym}` : null;
 
+              const yearStr = sub.yearFrom && sub.yearTo
+                ? `${sub.yearFrom}–${sub.yearTo} г.`
+                : sub.yearFrom
+                  ? `от ${sub.yearFrom} г.`
+                  : sub.yearTo
+                    ? `до ${sub.yearTo} г.`
+                    : null;
+
               const details = [
                 sub.type === 'car' ? 'Авто' : 'Мото',
-                sub.yearFrom ? `от ${sub.yearFrom} г.` : null,
+                yearStr,
                 priceStr,
                 sub.engineType ? `двигатель: ${sub.engineType}` : null,
                 sub.transmission ? `коробка: ${sub.transmission}` : null
@@ -1164,6 +1196,7 @@ export default function App() {
               );
             })
           )}
+          <div style={{ height: '120px', flexShrink: 0 }} />
         </div>
       )}
 

@@ -74,7 +74,7 @@ async function getSubscriptions(req, res) {
 
 async function addSubscription(req, res) {
     try {
-        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, engineType, transmission, price, priceFrom, currency, capacityFrom, capacityTo, bodyType, driveType, region, city, mileageTo, condition, sellerType, type } = req.body;
+        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, yearTo, engineType, transmission, price, priceFrom, currency, capacityFrom, capacityTo, bodyType, driveType, region, city, mileageTo, condition, sellerType, type } = req.body;
         
         let user = await User.findOne({ userId: req.telegramUserId });
         if (!user) {
@@ -95,6 +95,7 @@ async function addSubscription(req, res) {
             generationName,
             generationId,
             yearFrom: yearFrom ? Number(yearFrom) : undefined,
+            yearTo: yearTo ? Number(yearTo) : undefined,
             engineType: engineType || undefined,
             transmission: transmission || undefined,
             price: price ? Number(price) : undefined,
@@ -149,7 +150,7 @@ async function deleteSubscription(req, res) {
 async function updateSubscription(req, res) {
     try {
         const { subId } = req.params;
-        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, engineType, transmission, price, priceFrom, currency, capacityFrom, capacityTo, bodyType, driveType, region, city, mileageTo, condition, sellerType, type } = req.body;
+        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, yearTo, engineType, transmission, price, priceFrom, currency, capacityFrom, capacityTo, bodyType, driveType, region, city, mileageTo, condition, sellerType, type } = req.body;
 
         const user = await User.findOne({ userId: req.telegramUserId });
         if (!user) {
@@ -168,6 +169,7 @@ async function updateSubscription(req, res) {
         if (generationId !== undefined) sub.generationId = generationId;
         if (generationName !== undefined) sub.generationName = generationName;
         if (yearFrom !== undefined) sub.yearFrom = yearFrom ? Number(yearFrom) : undefined;
+        if (yearTo !== undefined) sub.yearTo = yearTo ? Number(yearTo) : undefined;
         if (engineType !== undefined) sub.engineType = engineType || undefined;
         if (transmission !== undefined) sub.transmission = transmission || undefined;
         if (price !== undefined) sub.price = price ? Number(price) : undefined;

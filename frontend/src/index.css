@@ -24,7 +24,7 @@ html::-webkit-scrollbar, body::-webkit-scrollbar {
   overflow-y: auto;
   scrollbar-width: none;
   -ms-overflow-style: none;
-  padding-bottom: 84px;
+  padding-bottom: 120px;
   box-sizing: border-box;
   overscroll-behavior-y: none;
 }

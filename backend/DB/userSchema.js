@@ -10,6 +10,7 @@ const carSubscriptionSchema = new mongoose.Schema({
     generationName: String,
     generationId: Number,
     yearFrom: Number,
+    yearTo: Number,
     engineType: String,
     transmission: String,
     price: Number,

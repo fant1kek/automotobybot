@@ -47,6 +47,7 @@ async function notification(newItem) {
                 if (sub.priceFrom && Number(sub.priceFrom) !== 0 && adPrice < Number(sub.priceFrom)) return false;
 
                 if (sub.yearFrom && Number(sub.yearFrom) !== 0 && advertYear > 0 && advertYear < Number(sub.yearFrom)) return false;
+                if (sub.yearTo && Number(sub.yearTo) !== 0 && advertYear > 0 && advertYear > Number(sub.yearTo)) return false;
 
                 // capacityFrom / capacityTo
                 if (sub.capacityFrom && Number(sub.capacityFrom) > 0 && advertCapacity > 0 && advertCapacity < Number(sub.capacityFrom)) return false;
@@ -96,7 +97,7 @@ async function notification(newItem) {
                 // city
                 if (sub.city && sub.city.trim() !== '') {
                     const subCity = sub.city.toLowerCase().trim();
-                    if (advertCity && !advertCity.includes(subCity) && !subCity.includes(advertCity)) {
+                    if (!advertCity || !advertCity.includes(subCity)) {
                         return false;
                     }
                 }
