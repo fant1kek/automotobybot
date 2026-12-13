@@ -1329,7 +1329,7 @@ export default function App() {
             </div>
           </form>
         </div>
-        <div style={{ height: '120px', flexShrink: 0 }} />
+        <div style={{ height: '12px', flexShrink: 0 }} />
         </>
       ) : (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
