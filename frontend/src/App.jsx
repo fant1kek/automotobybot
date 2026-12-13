@@ -892,7 +892,7 @@ export default function App() {
     : Array.from(new Set(Object.values(BELARUS_LOCATIONS).flat()));
 
   return (
-    <div className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: '16px 16px 36px 16px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
+    <div className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: '16px 16px 16px 16px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
       <h1 className="text-xl font-bold text-center text-[#FAFAFA]">
         {activeNavTab === 'create'
           ? (editingSubId ? 'Редактирование фильтра' : 'AutoMotoBy Фильтры')
@@ -1329,7 +1329,6 @@ export default function App() {
             </div>
           </form>
         </div>
-        <div style={{ height: '12px', flexShrink: 0 }} />
         </>
       ) : (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
