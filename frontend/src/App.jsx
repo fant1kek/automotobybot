@@ -1354,7 +1354,7 @@ export default function App() {
               </div>
             </form>
           </div>
-          <div style={{ height: '6px', width: '100%', flexShrink: 0 }} />
+          <div className="bottom-spacer" />
         </>
       ) : (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
@@ -1462,7 +1462,7 @@ export default function App() {
               );
             })
           )}
-        <div style={{ height: '6px', width: '100%', flexShrink: 0 }} />
+        <div className="bottom-spacer" />
         </div>
       )}
 

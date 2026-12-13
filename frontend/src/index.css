@@ -67,9 +67,20 @@ html, body {
   width: 100%;
   scrollbar-width: none;
   ms-overflow-style: none;
-  padding-bottom: max(36px, calc(20px + var(--tg-content-safe-area-inset-bottom, env(safe-area-inset-bottom, 20px))));
+  padding-bottom: 12px;
   box-sizing: border-box;
   overscroll-behavior-y: none;
+}
+
+.bottom-spacer {
+  height: 6px;
+  width: 100%;
+  flex-shrink: 0;
+}
+@media (min-width: 600px) {
+  .bottom-spacer {
+    display: none;
+  }
 }
 
 .app-container::-webkit-scrollbar {
