@@ -13,6 +13,16 @@ const carSubscriptionSchema = new mongoose.Schema({
     engineType: String,
     transmission: String,
     price: Number,
+    priceFrom: Number,
+    capacityFrom: Number,
+    capacityTo: Number,
+    bodyType: String,
+    driveType: String,
+    region: String,
+    city: String,
+    mileageTo: Number,
+    condition: String,
+    sellerType: String,
     type: { type: String, enum: ['car', 'moto'], default: 'car' },
     updatedAt: { type: Date, default: Date.now }
 });

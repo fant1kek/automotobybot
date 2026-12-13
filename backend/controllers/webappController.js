@@ -74,7 +74,7 @@ async function getSubscriptions(req, res) {
 
 async function addSubscription(req, res) {
     try {
-        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, engineType, transmission, price, type } = req.body;
+        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, engineType, transmission, price, priceFrom, capacityFrom, capacityTo, bodyType, driveType, region, city, mileageTo, condition, sellerType, type } = req.body;
         
         let user = await User.findOne({ userId: req.telegramUserId });
         if (!user) {
@@ -98,6 +98,16 @@ async function addSubscription(req, res) {
             engineType: engineType || undefined,
             transmission: transmission || undefined,
             price: price ? Number(price) : undefined,
+            priceFrom: priceFrom ? Number(priceFrom) : undefined,
+            capacityFrom: capacityFrom ? Number(capacityFrom) : undefined,
+            capacityTo: capacityTo ? Number(capacityTo) : undefined,
+            bodyType: bodyType || undefined,
+            driveType: driveType || undefined,
+            region: region || undefined,
+            city: city || undefined,
+            mileageTo: mileageTo ? Number(mileageTo) : undefined,
+            condition: condition || undefined,
+            sellerType: sellerType || undefined,
             type: type || 'car',
             updatedAt: new Date()
         };
@@ -138,7 +148,7 @@ async function deleteSubscription(req, res) {
 async function updateSubscription(req, res) {
     try {
         const { subId } = req.params;
-        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, engineType, transmission, price, type } = req.body;
+        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, engineType, transmission, price, priceFrom, capacityFrom, capacityTo, bodyType, driveType, region, city, mileageTo, condition, sellerType, type } = req.body;
 
         const user = await User.findOne({ userId: req.telegramUserId });
         if (!user) {
@@ -160,6 +170,16 @@ async function updateSubscription(req, res) {
         if (engineType !== undefined) sub.engineType = engineType || undefined;
         if (transmission !== undefined) sub.transmission = transmission || undefined;
         if (price !== undefined) sub.price = price ? Number(price) : undefined;
+        if (priceFrom !== undefined) sub.priceFrom = priceFrom ? Number(priceFrom) : undefined;
+        if (capacityFrom !== undefined) sub.capacityFrom = capacityFrom ? Number(capacityFrom) : undefined;
+        if (capacityTo !== undefined) sub.capacityTo = capacityTo ? Number(capacityTo) : undefined;
+        if (bodyType !== undefined) sub.bodyType = bodyType || undefined;
+        if (driveType !== undefined) sub.driveType = driveType || undefined;
+        if (region !== undefined) sub.region = region || undefined;
+        if (city !== undefined) sub.city = city || undefined;
+        if (mileageTo !== undefined) sub.mileageTo = mileageTo ? Number(mileageTo) : undefined;
+        if (condition !== undefined) sub.condition = condition || undefined;
+        if (sellerType !== undefined) sub.sellerType = sellerType || undefined;
         if (type !== undefined) sub.type = type;
         sub.updatedAt = new Date();
 

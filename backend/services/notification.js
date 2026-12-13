@@ -16,6 +16,14 @@ async function notification(newItem) {
         const advertYear = Number(newItem.year) || 0;
         const advertEngineType = (newItem.engineType || '').toLowerCase().trim();
         const advertTransmission = (newItem.transmission || '').toLowerCase().trim();
+        const advertCapacity = newItem.engineCapacity ? parseFloat(String(newItem.engineCapacity).replace(',', '.')) : 0;
+        const advertBodyType = (newItem.bodyType || '').toLowerCase().trim();
+        const advertDriveType = (newItem.driveType || '').toLowerCase().trim();
+        const advertRegion = (newItem.region || '').toLowerCase().trim();
+        const advertCity = (newItem.city || '').toLowerCase().trim();
+        const advertMileage = Number(newItem.mileage) || 0;
+        const advertCondition = (newItem.condition || '').toLowerCase().trim();
+        const advertIsCompany = Boolean(newItem.isCompany);
 
         const allUsers = await User.find({
             isBanned: false,
@@ -29,8 +37,65 @@ async function notification(newItem) {
                 if (sub.type !== itemType || Number(sub.brandId) !== brandId) return false;
                 if (sub.modelId && Number(sub.modelId) !== 0 && Number(sub.modelId) !== modelId) return false;
                 if (sub.generationId && Number(sub.generationId) !== 0 && Number(sub.generationId) !== generationId) return false;
-                if (sub.price && Number(sub.price) !== 0 && Number(sub.price) < price) return false;
+                
+                // price: priceFrom and price (to)
+                if (sub.price && Number(sub.price) !== 0 && price > Number(sub.price)) return false;
+                if (sub.priceFrom && Number(sub.priceFrom) !== 0 && price < Number(sub.priceFrom)) return false;
+
                 if (sub.yearFrom && Number(sub.yearFrom) !== 0 && advertYear > 0 && advertYear < Number(sub.yearFrom)) return false;
+
+                // capacityFrom / capacityTo
+                if (sub.capacityFrom && Number(sub.capacityFrom) > 0 && advertCapacity > 0 && advertCapacity < Number(sub.capacityFrom)) return false;
+                if (sub.capacityTo && Number(sub.capacityTo) > 0 && advertCapacity > 0 && advertCapacity > Number(sub.capacityTo)) return false;
+
+                // mileageTo
+                if (sub.mileageTo && Number(sub.mileageTo) > 0 && advertMileage > 0 && advertMileage > Number(sub.mileageTo)) return false;
+
+                // bodyType
+                if (sub.bodyType && sub.bodyType.trim() !== '') {
+                    const subBody = sub.bodyType.toLowerCase().trim();
+                    if (advertBodyType && !advertBodyType.includes(subBody) && !subBody.includes(advertBodyType)) {
+                        return false;
+                    }
+                }
+
+                // driveType
+                if (sub.driveType && sub.driveType.trim() !== '') {
+                    const subDrive = sub.driveType.toLowerCase().trim();
+                    if (advertDriveType && !advertDriveType.includes(subDrive) && !subDrive.includes(advertDriveType)) {
+                        return false;
+                    }
+                }
+
+                // condition
+                if (sub.condition && sub.condition.trim() !== '' && sub.condition !== 'любое') {
+                    const subCond = sub.condition.toLowerCase().trim();
+                    if (advertCondition && !advertCondition.includes(subCond) && !subCond.includes(advertCondition)) {
+                        return false;
+                    }
+                }
+
+                // sellerType: 'all', 'private', 'company'
+                if (sub.sellerType && sub.sellerType !== 'all') {
+                    if (sub.sellerType === 'private' && advertIsCompany) return false;
+                    if (sub.sellerType === 'company' && !advertIsCompany) return false;
+                }
+
+                // region
+                if (sub.region && sub.region.trim() !== '') {
+                    const subReg = sub.region.toLowerCase().trim();
+                    if (advertRegion && !advertRegion.includes(subReg) && !subReg.includes(advertRegion)) {
+                        return false;
+                    }
+                }
+
+                // city
+                if (sub.city && sub.city.trim() !== '') {
+                    const subCity = sub.city.toLowerCase().trim();
+                    if (advertCity && !advertCity.includes(subCity) && !subCity.includes(advertCity)) {
+                        return false;
+                    }
+                }
 
                 if (sub.engineType && sub.engineType.trim() !== '') {
                     const subEng = sub.engineType.toLowerCase().trim();

@@ -16,6 +16,13 @@ const carSchema = new mongoose.Schema({
     engineCapacity: String,
     transmission: String,
     type: String,
+    bodyType: String,
+    driveType: String,
+    region: String,
+    city: String,
+    mileage: Number,
+    condition: String,
+    isCompany: Boolean,
     lastSeen: { 
         type: Date, 
         default: Date.now, 

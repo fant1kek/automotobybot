@@ -388,9 +388,18 @@ export default function App() {
   const [selectedModelName, setSelectedModelName] = useState('');
   const [selectedGenerationName, setSelectedGenerationName] = useState('');
   const [yearFrom, setYearFrom] = useState('');
+  const [priceFrom, setPriceFrom] = useState('');
   const [priceTo, setPriceTo] = useState('');
-  const [engine, setEngine] = useState('');
-  const [transmission, setTransmission] = useState('');
+  const [capacityFrom, setCapacityFrom] = useState('');
+  const [capacityTo, setCapacityTo] = useState('');
+  const [bodyType, setBodyType] = useState('');
+  const [driveType, setDriveType] = useState('');
+  const [region, setRegion] = useState('');
+  const [city, setCity] = useState('');
+  const [mileageTo, setMileageTo] = useState('');
+  const [condition, setCondition] = useState('');
+  const [sellerType, setSellerType] = useState('all');
+  const [isAdvancedOpen, setIsAdvancedOpen] = useState(false);
 
   const [subscriptions, setSubscriptions] = useState([]);
   const [popularBrands, setPopularBrands] = useState([]);
@@ -520,9 +529,20 @@ export default function App() {
     setSelectedModelName('');
     setSelectedGenerationName('');
     setYearFrom('');
+    setPriceFrom('');
     setPriceTo('');
+    setCapacityFrom('');
+    setCapacityTo('');
+    setBodyType('');
+    setDriveType('');
+    setRegion('');
+    setCity('');
+    setMileageTo('');
+    setCondition('');
+    setSellerType('all');
     setEngine('');
     setTransmission('');
+    setIsAdvancedOpen(false);
   };
 
   const handleSubmit = (e) => {
@@ -539,7 +559,17 @@ export default function App() {
       generationId: selectedGeneration,
       generationName: selectedGenerationName,
       yearFrom: yearFrom ? Number(yearFrom) : null,
+      priceFrom: priceFrom ? Number(priceFrom) : null,
       price: priceTo ? Number(priceTo) : null,
+      capacityFrom: capacityFrom ? Number(capacityFrom) : null,
+      capacityTo: capacityTo ? Number(capacityTo) : null,
+      bodyType: bodyType || null,
+      driveType: driveType || null,
+      region: region || null,
+      city: city || null,
+      mileageTo: mileageTo ? Number(mileageTo) : null,
+      condition: condition || null,
+      sellerType: sellerType || 'all',
       engineType: engine || null,
       transmission: transmission || null
     };
@@ -594,9 +624,26 @@ export default function App() {
     setSelectedGeneration(sub.generationId || '');
     setSelectedGenerationName(sub.generationName || '');
     setYearFrom(sub.yearFrom ? String(sub.yearFrom) : '');
+    setPriceFrom(sub.priceFrom ? String(sub.priceFrom) : '');
     setPriceTo(sub.price ? String(sub.price) : '');
+    setCapacityFrom(sub.capacityFrom ? String(sub.capacityFrom) : '');
+    setCapacityTo(sub.capacityTo ? String(sub.capacityTo) : '');
+    setBodyType(sub.bodyType || '');
+    setDriveType(sub.driveType || '');
+    setRegion(sub.region || '');
+    setCity(sub.city || '');
+    setMileageTo(sub.mileageTo ? String(sub.mileageTo) : '');
+    setCondition(sub.condition || '');
+    setSellerType(sub.sellerType || 'all');
     setEngine(sub.engineType || '');
     setTransmission(sub.transmission || '');
+
+    const hasAdvanced = Boolean(
+      sub.priceFrom || sub.capacityFrom || sub.capacityTo || sub.bodyType ||
+      sub.driveType || sub.region || sub.city || sub.mileageTo ||
+      (sub.condition && sub.condition !== '') || (sub.sellerType && sub.sellerType !== 'all')
+    );
+    setIsAdvancedOpen(hasAdvanced);
     setActiveNavTab('create');
   };
 
@@ -718,7 +765,7 @@ export default function App() {
               )}
             </div>
 
-            {/* Row 3: Year from & Price to */}
+            {/* Row 3: Year from + Mileage to */}
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
               <input
                 type="number"
@@ -728,13 +775,29 @@ export default function App() {
               />
               <input
                 type="number"
+                placeholder="Пробег до, км"
+                value={mileageTo}
+                onChange={(e) => setMileageTo(e.target.value)}
+              />
+            </div>
+
+            {/* Row 4: Price from ($) + Price to ($) */}
+            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
+              <input
+                type="number"
+                placeholder="Цена от ($)"
+                value={priceFrom}
+                onChange={(e) => setPriceFrom(e.target.value)}
+              />
+              <input
+                type="number"
                 placeholder="Цена до ($)"
                 value={priceTo}
                 onChange={(e) => setPriceTo(e.target.value)}
               />
             </div>
 
-            {/* Row 4: Engine & Transmission (Car only) */}
+            {/* Row 5: Engine + Transmission (Car only) */}
             {tab === 'car' ? (
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
                 <select
@@ -757,6 +820,186 @@ export default function App() {
                 </select>
               </div>
             ) : null}
+
+            {/* Accordion Button for Advanced Parameters */}
+            <button
+              type="button"
+              onClick={() => setIsAdvancedOpen(!isAdvancedOpen)}
+              style={{
+                background: '#09090B',
+                border: '1px solid #27272A',
+                borderRadius: '8px',
+                padding: '10px 12px',
+                color: '#FAFAFA',
+                fontSize: '14px',
+                fontWeight: 500,
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'center',
+                cursor: 'pointer',
+                marginTop: '4px'
+              }}
+            >
+              <span>Дополнительные параметры</span>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                style={{
+                  transform: isAdvancedOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                  transition: 'transform 0.2s ease'
+                }}
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+
+            {/* Advanced Parameters Block */}
+            {isAdvancedOpen && (
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', marginTop: '4px', animation: 'fadeIn 0.2s ease' }}>
+                {/* 6. Capacity from + Capacity to */}
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
+                  <input
+                    type="number"
+                    step="0.1"
+                    placeholder="Объем от (л)"
+                    value={capacityFrom}
+                    onChange={(e) => setCapacityFrom(e.target.value)}
+                  />
+                  <input
+                    type="number"
+                    step="0.1"
+                    placeholder="Объем до (л)"
+                    value={capacityTo}
+                    onChange={(e) => setCapacityTo(e.target.value)}
+                  />
+                </div>
+
+                {/* 7. Body Type + Drive Type */}
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
+                  <select
+                    value={bodyType}
+                    onChange={(e) => setBodyType(e.target.value)}
+                  >
+                    <option value="">Кузов (все)</option>
+                    <option value="sedan">Седан</option>
+                    <option value="estate">Универсал</option>
+                    <option value="suv">Внедорожник</option>
+                    <option value="minivan">Минивэн</option>
+                    <option value="hatchback">Хэтчбек</option>
+                    <option value="coupe">Купе</option>
+                    <option value="liftback">Лифтбек</option>
+                  </select>
+                  <select
+                    value={driveType}
+                    onChange={(e) => setDriveType(e.target.value)}
+                  >
+                    <option value="">Привод (все)</option>
+                    <option value="front">Передний</option>
+                    <option value="rear">Задний</option>
+                    <option value="full">Полный</option>
+                  </select>
+                </div>
+
+                {/* 8. Region + City */}
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
+                  <select
+                    value={region}
+                    onChange={(e) => setRegion(e.target.value)}
+                  >
+                    <option value="">Область (все)</option>
+                    <option value="Минская">Минская</option>
+                    <option value="Брестская">Брестская</option>
+                    <option value="Витебская">Витебская</option>
+                    <option value="Гомельская">Гомельская</option>
+                    <option value="Гродненская">Гродненская</option>
+                    <option value="Могилевская">Могилевская</option>
+                  </select>
+                  <input
+                    type="text"
+                    placeholder="Город"
+                    value={city}
+                    onChange={(e) => setCity(e.target.value)}
+                  />
+                </div>
+
+                {/* 9. Condition */}
+                <div>
+                  <select
+                    value={condition}
+                    onChange={(e) => setCondition(e.target.value)}
+                  >
+                    <option value="">Состояние (любое)</option>
+                    <option value="с пробегом">С пробегом</option>
+                    <option value="новый">Новый</option>
+                    <option value="аварийный">Аварийный</option>
+                  </select>
+                </div>
+
+                {/* 10. Seller Type (Segmented Switch: Все / Частник / Компания) */}
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
+                  <span style={{ fontSize: '12px', color: '#A1A1AA' }}>Продавец</span>
+                  <div style={{ background: '#09090B', padding: '3px', borderRadius: '8px', display: 'flex', gap: '3px', border: '1px solid #27272A' }}>
+                    <button
+                      type="button"
+                      onClick={() => setSellerType('all')}
+                      style={{
+                        flex: 1,
+                        padding: '8px 4px',
+                        borderRadius: '6px',
+                        border: 'none',
+                        cursor: 'pointer',
+                        fontSize: '13px',
+                        fontWeight: 500,
+                        background: sellerType === 'all' ? '#27272A' : 'transparent',
+                        color: '#FAFAFA'
+                      }}
+                    >
+                      Все
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setSellerType('private')}
+                      style={{
+                        flex: 1,
+                        padding: '8px 4px',
+                        borderRadius: '6px',
+                        border: 'none',
+                        cursor: 'pointer',
+                        fontSize: '13px',
+                        fontWeight: 500,
+                        background: sellerType === 'private' ? '#27272A' : 'transparent',
+                        color: '#FAFAFA'
+                      }}
+                    >
+                      Частник
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setSellerType('company')}
+                      style={{
+                        flex: 1,
+                        padding: '8px 4px',
+                        borderRadius: '6px',
+                        border: 'none',
+                        cursor: 'pointer',
+                        fontSize: '13px',
+                        fontWeight: 500,
+                        background: sellerType === 'company' ? '#27272A' : 'transparent',
+                        color: '#FAFAFA'
+                      }}
+                    >
+                      Компания
+                    </button>
+                  </div>
+                </div>
+              </div>
+            )}
 
             <div style={{ display: 'flex', gap: '10px', marginTop: '4px' }}>
               <button
