@@ -892,7 +892,7 @@ export default function App() {
     : Array.from(new Set(Object.values(BELARUS_LOCATIONS).flat()));
 
   return (
-    <div className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: '16px 16px 16px 16px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
+    <div className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: '0 16px 16px 16px', display: 'flex', flexDirection: 'column', gap: '16px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%' }}>
       <header className="app-header">
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
           <div style={{
@@ -900,12 +900,12 @@ export default function App() {
             height: '36px',
             minWidth: '36px',
             borderRadius: '10px',
-            background: 'rgba(99, 102, 241, 0.14)',
-            border: '1px solid rgba(99, 102, 241, 0.3)',
+            background: 'rgba(255, 255, 255, 0.16)',
+            border: '1px solid rgba(255, 255, 255, 0.24)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            color: '#6366F1'
+            color: '#FFFFFF'
           }}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
@@ -913,19 +913,19 @@ export default function App() {
             </svg>
           </div>
           <div>
-            <h1 style={{ fontSize: '16px', fontWeight: 600, color: '#FAFAFA', margin: 0 }}>
+            <h1 style={{ fontSize: '16px', fontWeight: 600, color: '#FFFFFF', margin: 0 }}>
               {activeNavTab === 'filters' ? 'Мои подписки' : (editingSubId ? 'Редактирование' : 'Новая подписка')}
             </h1>
-            <p style={{ fontSize: '12px', color: '#A1A1AA', margin: '2px 0 0' }}>
+            <p style={{ fontSize: '12px', color: 'rgba(255, 255, 255, 0.85)', margin: '2px 0 0' }}>
               {activeNavTab === 'filters' ? `Активных фильтров: ${subscriptions.length}` : (editingSubId ? 'Измените параметры поиска' : 'Уведомления о свежих авто')}
             </p>
           </div>
         </div>
         <div style={{
           fontSize: '11px',
-          color: '#A1A1AA',
-          background: '#18181B',
-          border: '1px solid #27272A',
+          color: '#FFFFFF',
+          background: 'rgba(9, 9, 11, 0.28)',
+          border: '1px solid rgba(255, 255, 255, 0.2)',
           padding: '4px 10px',
           borderRadius: '999px',
           flexShrink: 0
@@ -1323,47 +1323,48 @@ export default function App() {
               </div>
             )}
 
-            <div style={{ display: 'flex', gap: '10px', marginTop: '4px' }}>
-              <button
-                type="submit"
-                disabled={loading}
-                style={{
-                  flex: 1,
-                  background: '#FFFFFF',
-                  color: '#09090B',
-                  fontWeight: 600,
-                  border: 'none',
-                  borderRadius: '8px',
-                  padding: '12px',
-                  cursor: 'pointer',
-                  opacity: loading ? 0.7 : 1
-                }}
-              >
-                {loading ? 'Сохранение...' : (editingSubId ? 'Сохранить изменения' : 'Сохранить подписку')}
-              </button>
-              {editingSubId && (
+              <div style={{ display: 'flex', gap: '10px', marginTop: '4px' }}>
                 <button
-                  type="button"
-                  onClick={() => {
-                    resetForm();
-                    setActiveNavTab('filters');
-                  }}
+                  type="submit"
+                  disabled={loading}
                   style={{
-                    background: '#27272A',
-                    color: '#FAFAFA',
+                    flex: 1,
+                    background: '#FFFFFF',
+                    color: '#09090B',
                     fontWeight: 600,
                     border: 'none',
                     borderRadius: '8px',
-                    padding: '12px 16px',
-                    cursor: 'pointer'
+                    padding: '12px',
+                    cursor: 'pointer',
+                    opacity: loading ? 0.7 : 1
                   }}
                 >
-                  Отмена
+                  {loading ? 'Сохранение...' : (editingSubId ? 'Сохранить изменения' : 'Сохранить подписку')}
                 </button>
-              )}
-            </div>
-          </form>
-        </div>
+                {editingSubId && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      resetForm();
+                      setActiveNavTab('filters');
+                    }}
+                    style={{
+                      background: '#27272A',
+                      color: '#FAFAFA',
+                      fontWeight: 600,
+                      border: 'none',
+                      borderRadius: '8px',
+                      padding: '12px 16px',
+                      cursor: 'pointer'
+                    }}
+                  >
+                    Отмена
+                  </button>
+                )}
+              </div>
+            </form>
+          </div>
+          <div style={{ height: '40px', width: '100%', flexShrink: 0 }} />
         </>
       ) : (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
@@ -1471,7 +1472,7 @@ export default function App() {
               );
             })
           )}
-        <div style={{ height: '36px', flexShrink: 0 }} />
+        <div style={{ height: '40px', width: '100%', flexShrink: 0 }} />
         </div>
       )}
 
