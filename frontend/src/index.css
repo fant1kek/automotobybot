@@ -74,7 +74,7 @@ select:focus, input:focus {
   user-select: none;
   -webkit-user-select: none;
   pointer-events: auto;
-  z-index: 50;
+  z-index: 999;
 }
 
 .nav-indicator {
@@ -116,6 +116,9 @@ select:focus, input:focus {
 }
 
 .nav-item {
+  position: relative;
+  z-index: 2;
+  cursor: pointer;
   padding: 0 16px;
   border: none;
   font-size: 13px;

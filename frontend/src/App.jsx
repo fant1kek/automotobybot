@@ -582,6 +582,7 @@ export default function App() {
   const [subscriptions, setSubscriptions] = useState([]);
   const [popularBrands, setPopularBrands] = useState([]);
   const [loading, setLoading] = useState(false);
+  const [subscriptionsLoading, setSubscriptionsLoading] = useState(true);
   const [editingSubId, setEditingSubId] = useState(null);
 
   // Автоскрытие нижней панели навигации при прокрутке удалено
@@ -692,8 +693,12 @@ export default function App() {
             setPopularBrands(data.popularBrands);
           }
         }
+        setSubscriptionsLoading(false);
       })
-      .catch((err) => console.error('Error fetching subscriptions:', err));
+      .catch((err) => {
+        console.error('Error fetching subscriptions:', err);
+        setSubscriptionsLoading(false);
+      });
   };
 
   useEffect(() => {
@@ -976,7 +981,7 @@ export default function App() {
             </div>
 
             {/* Row 4: Price from / Price to / Currency */}
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 78px', gap: '8px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 84px', gap: '8px' }}>
               <input
                 type="number"
                 placeholder="Цена от"
@@ -1278,7 +1283,9 @@ export default function App() {
         </>
       ) : (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
-          {subscriptions.length === 0 ? (
+          {subscriptionsLoading ? (
+            <p className="text-sm text-[#A1A1AA] text-center" style={{ marginTop: '32px' }}>Загрузка...</p>
+          ) : subscriptions.length === 0 ? (
             <p className="text-sm text-[#A1A1AA] text-center" style={{ marginTop: '32px' }}>Нет активных подписок</p>
           ) : (
             subscriptions.map((sub) => {
