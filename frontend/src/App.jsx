@@ -399,6 +399,8 @@ export default function App() {
   const [mileageTo, setMileageTo] = useState('');
   const [condition, setCondition] = useState('');
   const [sellerType, setSellerType] = useState('all');
+  const [engine, setEngine] = useState('');
+  const [transmission, setTransmission] = useState('');
   const [isAdvancedOpen, setIsAdvancedOpen] = useState(false);
 
   const [subscriptions, setSubscriptions] = useState([]);
