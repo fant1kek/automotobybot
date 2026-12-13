@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Astra",
+    "id": 5821,
+    "slug": "astra"
+  },
+  {
+    "name": "Aura",
+    "id": 5295,
+    "slug": "aura"
+  },
+  {
+    "name": "ION",
+    "id": 5694,
+    "slug": "ion"
+  },
+  {
+    "name": "LS",
+    "id": 1911,
+    "slug": "ls"
+  },
+  {
+    "name": "LW",
+    "id": 1705,
+    "slug": "lw"
+  },
+  {
+    "name": "Outlook",
+    "id": 5962,
+    "slug": "outlook"
+  },
+  {
+    "name": "SC",
+    "id": 1706,
+    "slug": "sc"
+  },
+  {
+    "name": "Sky",
+    "id": 2308,
+    "slug": "sky"
+  },
+  {
+    "name": "SL",
+    "id": 1707,
+    "slug": "sl"
+  },
+  {
+    "name": "SW",
+    "id": 1708,
+    "slug": "sw"
+  },
+  {
+    "name": "VUE",
+    "id": 1709,
+    "slug": "vue"
+  }
+]

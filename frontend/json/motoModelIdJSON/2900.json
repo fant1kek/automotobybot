@@ -1,0 +1,47 @@
+[
+  {
+    "name": "500-2",
+    "id": 10202,
+    "slug": "500-2"
+  },
+  {
+    "name": "Persheron",
+    "id": 4802,
+    "slug": "persheron"
+  },
+  {
+    "name": "RM-Gamax",
+    "id": 4803,
+    "slug": "rm-gamax"
+  },
+  {
+    "name": "Tiksy",
+    "id": 4804,
+    "slug": "tiksy"
+  },
+  {
+    "name": "Буран",
+    "id": 4805,
+    "slug": "buran"
+  },
+  {
+    "name": "РМ",
+    "id": 4806,
+    "slug": "rm"
+  },
+  {
+    "name": "Рыбинка",
+    "id": 4807,
+    "slug": "rybinka"
+  },
+  {
+    "name": "Рысь",
+    "id": 4808,
+    "slug": "rys"
+  },
+  {
+    "name": "Тайга",
+    "id": 4809,
+    "slug": "tajga"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "name": "300AC",
+    "id": 10074,
+    "slug": "300ac"
+  },
+  {
+    "name": "300ACT",
+    "id": 10076,
+    "slug": "300act"
+  },
+  {
+    "name": "300ACX",
+    "id": 10075,
+    "slug": "300acx"
+  },
+  {
+    "name": "300DS",
+    "id": 10078,
+    "slug": "300ds"
+  },
+  {
+    "name": "300DS-Adventure",
+    "id": 10079,
+    "slug": "300DS-adventure"
+  },
+  {
+    "name": "300R",
+    "id": 10072,
+    "slug": "300r"
+  },
+  {
+    "name": "300Rally",
+    "id": 10077,
+    "slug": "300rally"
+  },
+  {
+    "name": "300RR",
+    "id": 10073,
+    "slug": "300rr"
+  },
+  {
+    "name": "500AC",
+    "id": 10081,
+    "slug": "500ac"
+  },
+  {
+    "name": "500DS",
+    "id": 10082,
+    "slug": "500ds"
+  },
+  {
+    "name": "500DS-Adventure",
+    "id": 10084,
+    "slug": "500DS-adventure"
+  },
+  {
+    "name": "500DSX",
+    "id": 10083,
+    "slug": "500dsx"
+  },
+  {
+    "name": "500DSX-Adventure",
+    "id": 10085,
+    "slug": "500DSX-adventure"
+  },
+  {
+    "name": "500R",
+    "id": 10080,
+    "slug": "500r"
+  },
+  {
+    "name": "525AC",
+    "id": 10731,
+    "slug": "525ac"
+  },
+  {
+    "name": "525DSX",
+    "id": 10390,
+    "slug": "525dsx"
+  },
+  {
+    "name": "525R",
+    "id": 10729,
+    "slug": "525r"
+  },
+  {
+    "name": "525RR",
+    "id": 10724,
+    "slug": "525rr"
+  },
+  {
+    "name": "650DS",
+    "id": 10088,
+    "slug": "650ds"
+  },
+  {
+    "name": "650DSX",
+    "id": 10086,
+    "slug": "650dsx"
+  },
+  {
+    "name": "650DSX-ADV",
+    "id": 10087,
+    "slug": "650dsx-adv"
+  },
+  {
+    "name": "900DSX",
+    "id": 10726,
+    "slug": "900dsx"
+  },
+  {
+    "name": "900DSX ADV",
+    "id": 10727,
+    "slug": "900dsx-adv"
+  },
+  {
+    "name": "AC525X",
+    "id": 10730,
+    "slug": "ac525x"
+  },
+  {
+    "name": "CU525",
+    "id": 10725,
+    "slug": "cu525"
+  },
+  {
+    "name": "CU625",
+    "id": 11169,
+    "slug": "cu625"
+  },
+  {
+    "name": "DS800 Rally",
+    "id": 10732,
+    "slug": "ds800-rally"
+  },
+  {
+    "name": "DSX625",
+    "id": 10728,
+    "slug": "dsx625"
+  },
+  {
+    "name": "DSX625 ADV",
+    "id": 11170,
+    "slug": "dsx625-adv"
+  },
+  {
+    "name": "RR660S",
+    "id": 10723,
+    "slug": "rr660s"
+  },
+  {
+    "name": "SR3",
+    "id": 11271,
+    "slug": "sr3"
+  },
+  {
+    "name": "SR4 Max ",
+    "id": 10910,
+    "slug": "sr4-max"
+  }
+]

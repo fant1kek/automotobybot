@@ -1,0 +1,50 @@
+[
+  {
+    "name": "II",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1976,
+    "yearFrom": 2006,
+    "yearTo": 2009,
+    "carBodyTypes": [
+      {
+        "name": "кабриолет",
+        "id": 7
+      },
+      {
+        "name": "родстер",
+        "id": 18
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12476,
+    "yearFrom": 1968,
+    "yearTo": 1973,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

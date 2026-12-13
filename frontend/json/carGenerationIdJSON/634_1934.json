@@ -1,0 +1,101 @@
+[
+  {
+    "name": "II · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": true,
+    "id": 12379,
+    "yearFrom": 2020,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1431,
+    "yearFrom": 2015,
+    "yearTo": 2021,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I · 2-й рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1428,
+    "yearFrom": 2012,
+    "yearTo": 2015,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1429,
+    "yearFrom": 2009,
+    "yearTo": 2012,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1430,
+    "yearFrom": 2006,
+    "yearTo": 2009,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

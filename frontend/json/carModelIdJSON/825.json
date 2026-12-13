@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Capri",
+    "id": 826,
+    "slug": "capri"
+  },
+  {
+    "name": "Cougar",
+    "id": 827,
+    "slug": "cougar"
+  },
+  {
+    "name": "Grand Marquis",
+    "id": 828,
+    "slug": "grand-marquis"
+  },
+  {
+    "name": "Marauder",
+    "id": 5638,
+    "slug": "marauder"
+  },
+  {
+    "name": "Mariner",
+    "id": 2311,
+    "slug": "mariner"
+  },
+  {
+    "name": "Milan",
+    "id": 2099,
+    "slug": "milan"
+  },
+  {
+    "name": "Montego",
+    "id": 5639,
+    "slug": "montego"
+  },
+  {
+    "name": "Monterey",
+    "id": 5949,
+    "slug": "monterey"
+  },
+  {
+    "name": "Mountaineer",
+    "id": 829,
+    "slug": "mountaineer"
+  },
+  {
+    "name": "Mystique",
+    "id": 1715,
+    "slug": "mystique"
+  },
+  {
+    "name": "Sable",
+    "id": 830,
+    "slug": "sable"
+  },
+  {
+    "name": "Topaz",
+    "id": 831,
+    "slug": "topaz"
+  },
+  {
+    "name": "Tracer",
+    "id": 832,
+    "slug": "tracer"
+  },
+  {
+    "name": "Villager",
+    "id": 833,
+    "slug": "villager"
+  }
+]

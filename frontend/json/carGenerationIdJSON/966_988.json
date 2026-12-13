@@ -1,0 +1,121 @@
+[
+  {
+    "name": "C · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 4388,
+    "yearFrom": 2016,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "C",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1964,
+    "yearFrom": 2011,
+    "yearTo": 2016,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "B · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 4387,
+    "yearFrom": 2008,
+    "yearTo": 2014,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "B",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1965,
+    "yearFrom": 2005,
+    "yearTo": 2008,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "A · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1968,
+    "yearFrom": 2003,
+    "yearTo": 2005,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "A",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1966,
+    "yearFrom": 1999,
+    "yearTo": 2003,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

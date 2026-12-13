@@ -1,0 +1,62 @@
+[
+  {
+    "name": "II",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1416,
+    "yearFrom": 2007,
+    "yearTo": 2011,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1417,
+    "yearFrom": 2004,
+    "yearTo": 2007,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1418,
+    "yearFrom": 2000,
+    "yearTo": 2004,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

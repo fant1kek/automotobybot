@@ -1,0 +1,101 @@
+[
+  {
+    "name": "II · 2-й рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4799,
+    "yearFrom": 2016,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2586,
+    "yearFrom": 2010,
+    "yearTo": 2016,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2584,
+    "yearFrom": 2007,
+    "yearTo": 2010,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2587,
+    "yearFrom": 2004,
+    "yearTo": 2007,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2585,
+    "yearFrom": 2001,
+    "yearTo": 2004,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

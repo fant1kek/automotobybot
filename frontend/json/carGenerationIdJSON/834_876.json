@@ -1,0 +1,194 @@
+[
+  {
+    "name": "IV · 2-й рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1556,
+    "yearFrom": 2014,
+    "yearTo": 2022,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      },
+      {
+        "name": "внедорожник 3 дв.",
+        "id": 23
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "IV · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1557,
+    "yearFrom": 2011,
+    "yearTo": 2014,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      },
+      {
+        "name": "внедорожник 3 дв.",
+        "id": 23
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "IV",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1552,
+    "yearFrom": 2006,
+    "yearTo": 2011,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      },
+      {
+        "name": "внедорожник 3 дв.",
+        "id": 23
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "III · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 11732,
+    "yearFrom": 2003,
+    "yearTo": 2006,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      },
+      {
+        "name": "внедорожник 3 дв.",
+        "id": 23
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "III",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1553,
+    "yearFrom": 1999,
+    "yearTo": 2003,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      },
+      {
+        "name": "внедорожник 3 дв.",
+        "id": 23
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1559,
+    "yearFrom": 1997,
+    "yearTo": 2004,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      },
+      {
+        "name": "внедорожник 3 дв.",
+        "id": 23
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1554,
+    "yearFrom": 1991,
+    "yearTo": 1997,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      },
+      {
+        "name": "внедорожник 3 дв.",
+        "id": 23
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1555,
+    "yearFrom": 1982,
+    "yearTo": 1991,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      },
+      {
+        "name": "внедорожник 3 дв.",
+        "id": 23
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

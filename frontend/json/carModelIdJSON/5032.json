@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Aquila",
+    "id": 5033,
+    "slug": "aquila"
+  },
+  {
+    "name": "C10",
+    "id": 5035,
+    "slug": "c10"
+  },
+  {
+    "name": "C190",
+    "id": 5036,
+    "slug": "c190"
+  },
+  {
+    "name": "Road Partner",
+    "id": 5037,
+    "slug": "road-partner"
+  },
+  {
+    "name": "Tager",
+    "id": 5038,
+    "slug": "tager"
+  },
+  {
+    "name": "Vega",
+    "id": 5039,
+    "slug": "vega"
+  }
+]

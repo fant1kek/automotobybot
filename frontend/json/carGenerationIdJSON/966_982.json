@@ -1,0 +1,222 @@
+[
+  {
+    "name": "E · II",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12498,
+    "yearFrom": 1982,
+    "yearTo": 1986,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "E · I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4385,
+    "yearFrom": 1977,
+    "yearTo": 1982,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "D",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12497,
+    "yearFrom": 1971,
+    "yearTo": 1977,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "пикап",
+        "id": 8
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "C",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12496,
+    "yearFrom": 1966,
+    "yearTo": 1971,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "B",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12495,
+    "yearFrom": 1965,
+    "yearTo": 1966,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "A",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12494,
+    "yearFrom": 1963,
+    "yearTo": 1965,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "P · II",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12493,
+    "yearFrom": 1960,
+    "yearTo": 1963,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "P · I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12492,
+    "yearFrom": 1957,
+    "yearTo": 1960,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

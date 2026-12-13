@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Aviator",
+    "id": 602,
+    "slug": "aviator"
+  },
+  {
+    "name": "Continental",
+    "id": 603,
+    "slug": "continental"
+  },
+  {
+    "name": "Corsair",
+    "id": 10055,
+    "slug": "corsair"
+  },
+  {
+    "name": "LS",
+    "id": 604,
+    "slug": "ls"
+  },
+  {
+    "name": "Mark LT",
+    "id": 5632,
+    "slug": "mark-lt"
+  },
+  {
+    "name": "Mark VII",
+    "id": 605,
+    "slug": "mark-vii"
+  },
+  {
+    "name": "Mark VIII",
+    "id": 10057,
+    "slug": "mark-viii"
+  },
+  {
+    "name": "MKC",
+    "id": 5824,
+    "slug": "mkc"
+  },
+  {
+    "name": "MKS",
+    "id": 2310,
+    "slug": "mks"
+  },
+  {
+    "name": "MKT",
+    "id": 5777,
+    "slug": "mkt"
+  },
+  {
+    "name": "MKX",
+    "id": 1919,
+    "slug": "mkx"
+  },
+  {
+    "name": "MKZ",
+    "id": 2175,
+    "slug": "mkz"
+  },
+  {
+    "name": "Nautilus",
+    "id": 6012,
+    "slug": "nautilus"
+  },
+  {
+    "name": "Navigator",
+    "id": 607,
+    "slug": "navigator"
+  },
+  {
+    "name": "Town Car",
+    "id": 608,
+    "slug": "town-car"
+  }
+]

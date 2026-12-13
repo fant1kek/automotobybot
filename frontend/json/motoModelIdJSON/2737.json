@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Apollo",
+    "id": 3210,
+    "slug": "apollo"
+  },
+  {
+    "name": "BT",
+    "id": 3211,
+    "slug": "bt"
+  },
+  {
+    "name": "Citibike",
+    "id": 3212,
+    "slug": "citibike"
+  },
+  {
+    "name": "Eagle",
+    "id": 3214,
+    "slug": "eagle"
+  },
+  {
+    "name": "Evolution",
+    "id": 3216,
+    "slug": "evolution"
+  },
+  {
+    "name": "Falcon",
+    "id": 3213,
+    "slug": "falcon"
+  },
+  {
+    "name": "Monza",
+    "id": 3215,
+    "slug": "monza"
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "name": "R35 · 3-й рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1878,
+    "yearFrom": 2016,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "R35 · 2-й рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1876,
+    "yearFrom": 2013,
+    "yearTo": 2016,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "R35 · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1875,
+    "yearFrom": 2010,
+    "yearTo": 2013,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "R35",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1877,
+    "yearFrom": 2007,
+    "yearTo": 2010,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

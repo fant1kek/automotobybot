@@ -1,0 +1,82 @@
+[
+  {
+    "name": "GP",
+    "id": 4648,
+    "slug": "gp"
+  },
+  {
+    "name": "JZV",
+    "id": 4649,
+    "slug": "jzv"
+  },
+  {
+    "name": "KID",
+    "id": 4651,
+    "slug": "kid"
+  },
+  {
+    "name": "Lavissa",
+    "id": 4650,
+    "slug": "lavissa"
+  },
+  {
+    "name": "Manic",
+    "id": 4652,
+    "slug": "manic"
+  },
+  {
+    "name": "Otis",
+    "id": 4653,
+    "slug": "otis"
+  },
+  {
+    "name": "Parco",
+    "id": 4654,
+    "slug": "parco"
+  },
+  {
+    "name": "Pro",
+    "id": 4655,
+    "slug": "pro"
+  },
+  {
+    "name": "Quantum",
+    "id": 4656,
+    "slug": "quantum"
+  },
+  {
+    "name": "Raven",
+    "id": 4657,
+    "slug": "raven"
+  },
+  {
+    "name": "Roadstar",
+    "id": 4658,
+    "slug": "roadstar"
+  },
+  {
+    "name": "Shock",
+    "id": 5430,
+    "slug": "shock"
+  },
+  {
+    "name": "Steed",
+    "id": 4659,
+    "slug": "steed"
+  },
+  {
+    "name": "Tops",
+    "id": 4660,
+    "slug": "tops"
+  },
+  {
+    "name": "Volteno",
+    "id": 4661,
+    "slug": "volteno"
+  },
+  {
+    "name": "VZ",
+    "id": 4662,
+    "slug": "vz"
+  }
+]

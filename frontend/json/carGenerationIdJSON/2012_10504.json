@@ -1,0 +1,41 @@
+[
+  {
+    "name": "I · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": true,
+    "id": 13196,
+    "yearFrom": 2021,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": true,
+    "hasSixSeats": true,
+    "id": 13195,
+    "yearFrom": 2019,
+    "yearTo": 2022,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

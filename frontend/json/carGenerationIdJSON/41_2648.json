@@ -1,0 +1,61 @@
+[
+  {
+    "name": "III",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 13454,
+    "yearFrom": 2022,
+    "carBodyTypes": [
+      {
+        "name": "пикап",
+        "id": 8
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3263,
+    "yearFrom": 2012,
+    "yearTo": 2022,
+    "carBodyTypes": [
+      {
+        "name": "пикап",
+        "id": 8
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 381,
+    "yearFrom": 2004,
+    "yearTo": 2013,
+    "carBodyTypes": [
+      {
+        "name": "пикап",
+        "id": 8
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

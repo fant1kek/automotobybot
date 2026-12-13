@@ -1,0 +1,49 @@
+[
+  {
+    "name": "S",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3068,
+    "yearFrom": 2013,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "лифтбек",
+        "id": 26
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3069,
+    "yearFrom": 2010,
+    "yearTo": 2013,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "лифтбек",
+        "id": 26
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "name": "718 Spyder",
+    "id": 10841,
+    "slug": "718-spyder"
+  },
+  {
+    "name": "911",
+    "id": 1486,
+    "slug": "911"
+  },
+  {
+    "name": "912",
+    "id": 5669,
+    "slug": "912"
+  },
+  {
+    "name": "914",
+    "id": 5670,
+    "slug": "914"
+  },
+  {
+    "name": "918",
+    "id": 5671,
+    "slug": "918"
+  },
+  {
+    "name": "924",
+    "id": 1487,
+    "slug": "924"
+  },
+  {
+    "name": "928",
+    "id": 1488,
+    "slug": "928"
+  },
+  {
+    "name": "944",
+    "id": 1489,
+    "slug": "944"
+  },
+  {
+    "name": "959",
+    "id": 1490,
+    "slug": "959"
+  },
+  {
+    "name": "968",
+    "id": 1491,
+    "slug": "968"
+  },
+  {
+    "name": "Boxster",
+    "id": 1492,
+    "slug": "boxster"
+  },
+  {
+    "name": "Carrera GT",
+    "id": 5672,
+    "slug": "carrera-gt"
+  },
+  {
+    "name": "Cayenne",
+    "id": 1493,
+    "slug": "cayenne"
+  },
+  {
+    "name": "Cayenne Coupe",
+    "id": 10023,
+    "slug": "cayenne-coupe"
+  },
+  {
+    "name": "Cayman",
+    "id": 1838,
+    "slug": "cayman"
+  },
+  {
+    "name": "Cayman GT4",
+    "id": 10147,
+    "slug": "cayman-gt4"
+  },
+  {
+    "name": "Macan",
+    "id": 2558,
+    "slug": "macan"
+  },
+  {
+    "name": "Panamera",
+    "id": 2100,
+    "slug": "panamera"
+  },
+  {
+    "name": "Taycan",
+    "id": 6004,
+    "slug": "taycan"
+  }
+]

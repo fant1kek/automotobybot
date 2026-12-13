@@ -1,0 +1,62 @@
+[
+  {
+    "name": "II",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 348,
+    "yearFrom": 2009,
+    "yearTo": 2012,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 11948,
+    "yearFrom": 2005,
+    "yearTo": 2009,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 350,
+    "yearFrom": 2001,
+    "yearTo": 2004,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "name": "I · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2722,
+    "yearFrom": 2016,
+    "carBodyTypes": [
+      {
+        "name": "пикап",
+        "id": 8
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2721,
+    "yearFrom": 2010,
+    "yearTo": 2016,
+    "carBodyTypes": [
+      {
+        "name": "пикап",
+        "id": 8
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

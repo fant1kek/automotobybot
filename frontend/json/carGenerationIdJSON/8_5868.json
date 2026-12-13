@@ -1,0 +1,22 @@
+[
+  {
+    "name": "E30",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4482,
+    "yearFrom": 1988,
+    "yearTo": 1991,
+    "carBodyTypes": [
+      {
+        "name": "родстер",
+        "id": 18
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

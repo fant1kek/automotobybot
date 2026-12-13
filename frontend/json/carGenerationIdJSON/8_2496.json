@@ -1,0 +1,113 @@
+[
+  {
+    "name": "G22, G23, G26· Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 13713,
+    "yearFrom": 2024,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      },
+      {
+        "name": "лифтбек",
+        "id": 26
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": " G22, G23, G26",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 10073,
+    "yearFrom": 2020,
+    "yearTo": 2024,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      },
+      {
+        "name": "лифтбек",
+        "id": 26
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "F32, F33, F36 (Рестайлинг)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4434,
+    "yearFrom": 2017,
+    "yearTo": 2020,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      },
+      {
+        "name": "лифтбек",
+        "id": 26
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "F32, F33, F36",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4433,
+    "yearFrom": 2013,
+    "yearTo": 2017,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "кабриолет",
+        "id": 7
+      },
+      {
+        "name": "лифтбек",
+        "id": 26
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "name": "1125",
+    "id": 3313,
+    "slug": "1125"
+  },
+  {
+    "name": "1190",
+    "id": 3314,
+    "slug": "1190"
+  },
+  {
+    "name": "Blast",
+    "id": 3315,
+    "slug": "blast"
+  },
+  {
+    "name": "Cyclone",
+    "id": 3316,
+    "slug": "cyclone"
+  },
+  {
+    "name": "Firebolt",
+    "id": 3317,
+    "slug": "firebolt"
+  },
+  {
+    "name": "Lightning",
+    "id": 3318,
+    "slug": "lightning"
+  },
+  {
+    "name": "Police",
+    "id": 3319,
+    "slug": "police"
+  },
+  {
+    "name": "Thunderbolt",
+    "id": 3320,
+    "slug": "thunderbolt"
+  },
+  {
+    "name": "Ulysses",
+    "id": 3321,
+    "slug": "ulysses"
+  },
+  {
+    "name": "XBRR",
+    "id": 3322,
+    "slug": "xbrr"
+  }
+]

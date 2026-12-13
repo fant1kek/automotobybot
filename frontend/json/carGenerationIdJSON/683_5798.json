@@ -1,0 +1,26 @@
+[
+  {
+    "name": "631",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4657,
+    "yearFrom": 1981,
+    "yearTo": 1996,
+    "carBodyTypes": [
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      },
+      {
+        "name": "микроавтобус грузопассажирский",
+        "id": 21
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

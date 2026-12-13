@@ -1,0 +1,150 @@
+[
+  {
+    "name": "VII",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2069,
+    "yearFrom": 2003,
+    "yearTo": 2008,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "VI",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2070,
+    "yearFrom": 1996,
+    "yearTo": 2003,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "V",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4105,
+    "yearFrom": 1988,
+    "yearTo": 1996,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "IV",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4104,
+    "yearFrom": 1978,
+    "yearTo": 1987,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "III",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4103,
+    "yearFrom": 1972,
+    "yearTo": 1977,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4102,
+    "yearFrom": 1968,
+    "yearTo": 1972,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4101,
+    "yearFrom": 1962,
+    "yearTo": 1968,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

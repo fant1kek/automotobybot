@@ -1,0 +1,82 @@
+[
+  {
+    "name": "III (XR50)",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 2448,
+    "yearFrom": 2007,
+    "yearTo": 2020,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II (XR30, XR40) · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 2449,
+    "yearFrom": 2005,
+    "yearTo": 2006,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II (XR30, XR40)",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 2451,
+    "yearFrom": 2001,
+    "yearTo": 2004,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I (XR10, XR20)",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 2450,
+    "yearFrom": 1990,
+    "yearTo": 2000,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

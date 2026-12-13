@@ -1,0 +1,197 @@
+[
+  {
+    "name": "ALPHA CITY",
+    "id": 10474,
+    "slug": "alpha-city"
+  },
+  {
+    "name": "ALPHA CLASSIC",
+    "id": 11141,
+    "slug": "alpha-classic"
+  },
+  {
+    "name": "ALPHA COMFORT",
+    "id": 10941,
+    "slug": "alpha-comfort"
+  },
+  {
+    "name": "ALPHA DYNAMIC",
+    "id": 11078,
+    "slug": "alpha-dynamic"
+  },
+  {
+    "name": "ALPHA RESTYLE",
+    "id": 11236,
+    "slug": "alpha-restyle"
+  },
+  {
+    "name": "BASIC 125",
+    "id": 10798,
+    "slug": "basic-125"
+  },
+  {
+    "name": "BASIC 125E",
+    "id": 10797,
+    "slug": "basilc-125e"
+  },
+  {
+    "name": "DAKAR",
+    "id": 10500,
+    "slug": "dakar"
+  },
+  {
+    "name": "GS 2 Origine 250",
+    "id": 10701,
+    "slug": "gs-2-origine-250"
+  },
+  {
+    "name": "GS 2 Origine 300",
+    "id": 10987,
+    "slug": "gs-2-origine-300"
+  },
+  {
+    "name": "GS 2-L Outlander",
+    "id": 11027,
+    "slug": "gs-2-l-outlander"
+  },
+  {
+    "name": "GS 7 Tribute 250",
+    "id": 10700,
+    "slug": "gs-7-tribute-250"
+  },
+  {
+    "name": "GS 8 Rush 2.0",
+    "id": 11026,
+    "slug": "gs-8-rush-2-0"
+  },
+  {
+    "name": "GS1-L Hotred",
+    "id": 11177,
+    "slug": "gs1-l-hotred"
+  },
+  {
+    "name": "GS5-L Redline",
+    "id": 10988,
+    "slug": "gs5-l-redline"
+  },
+  {
+    "name": "GS7 ALL-TERRAIN 250",
+    "id": 10699,
+    "slug": "gs7-all-terrain-250"
+  },
+  {
+    "name": "GS7-PRO Chaser 300",
+    "id": 10986,
+    "slug": "gs7-pro-chaser-300"
+  },
+  {
+    "name": "GS7L Strive 250",
+    "id": 10698,
+    "slug": "gs7l-strive-250"
+  },
+  {
+    "name": "HI-TECH 125",
+    "id": 10696,
+    "slug": "hi-tech-125"
+  },
+  {
+    "name": "HI-TECH 140",
+    "id": 10799,
+    "slug": "hi-tech-140"
+  },
+  {
+    "name": "Horizon",
+    "id": 11231,
+    "slug": "horizon"
+  },
+  {
+    "name": "HOUND 250",
+    "id": 10389,
+    "slug": "hound-250"
+  },
+  {
+    "name": "Hound 300",
+    "id": 10413,
+    "slug": "hound-300"
+  },
+  {
+    "name": "JOG",
+    "id": 11216,
+    "slug": "jog"
+  },
+  {
+    "name": "LEGEND",
+    "id": 10878,
+    "slug": "legend"
+  },
+  {
+    "name": "Montana",
+    "id": 11230,
+    "slug": "montana"
+  },
+  {
+    "name": "QUEST 150",
+    "id": 10784,
+    "slug": "quest-150"
+  },
+  {
+    "name": "R5F Raptor 250",
+    "id": 10697,
+    "slug": "r5f-raptor-250"
+  },
+  {
+    "name": "R5H Cyclone",
+    "id": 11012,
+    "slug": "r5h-cyclone"
+  },
+  {
+    "name": "R5L Foxfire 250",
+    "id": 10989,
+    "slug": "r5l-foxfire-250"
+  },
+  {
+    "name": "R5S Pride 150",
+    "id": 10702,
+    "slug": "r5s-pride-150"
+  },
+  {
+    "name": "R5X Rampage 300",
+    "id": 10985,
+    "slug": "r5x-rampage-300"
+  },
+  {
+    "name": "RENTAL 125",
+    "id": 10800,
+    "slug": "rental-125"
+  },
+  {
+    "name": "RS250",
+    "id": 10566,
+    "slug": "rs250"
+  },
+  {
+    "name": "SCRAMBLER",
+    "id": 10946,
+    "slug": "scrambler"
+  },
+  {
+    "name": "Warrior",
+    "id": 11232,
+    "slug": "warrior"
+  },
+  {
+    "name": "XR250",
+    "id": 10705,
+    "slug": "xr250"
+  },
+  {
+    "name": "ZR 250",
+    "id": 11005,
+    "slug": "zr-250"
+  },
+  {
+    "name": "АLРНА Тourist",
+    "id": 10386,
+    "slug": "alpha-tourist"
+  }
+]

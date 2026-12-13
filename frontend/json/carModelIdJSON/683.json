@@ -1,0 +1,392 @@
+[
+  {
+    "name": "190 (W201)",
+    "id": 761,
+    "slug": "190-w201"
+  },
+  {
+    "name": "A-Класс",
+    "id": 1642,
+    "slug": "a-klass"
+  },
+  {
+    "name": "A-Класс AMG",
+    "id": 5878,
+    "slug": "a-klass-amg"
+  },
+  {
+    "name": "AMG GT",
+    "id": 5488,
+    "slug": "amg-gt"
+  },
+  {
+    "name": "B-Класс",
+    "id": 1645,
+    "slug": "b-klass"
+  },
+  {
+    "name": "C-Класс",
+    "id": 5879,
+    "slug": "c-klass"
+  },
+  {
+    "name": "C-Класс All-Terrain",
+    "id": 10917,
+    "slug": "c-klass-all-terrain"
+  },
+  {
+    "name": "C-Класс AMG",
+    "id": 5880,
+    "slug": "c-klass-amg"
+  },
+  {
+    "name": "Citan",
+    "id": 2526,
+    "slug": "citan"
+  },
+  {
+    "name": "CL",
+    "id": 747,
+    "slug": "cl"
+  },
+  {
+    "name": "CL AMG",
+    "id": 5881,
+    "slug": "cl-amg"
+  },
+  {
+    "name": "CLA",
+    "id": 2444,
+    "slug": "cla"
+  },
+  {
+    "name": "CLA AMG",
+    "id": 5882,
+    "slug": "cla-amg"
+  },
+  {
+    "name": "CLC",
+    "id": 2409,
+    "slug": "clc"
+  },
+  {
+    "name": "CLE",
+    "id": 10492,
+    "slug": "cle"
+  },
+  {
+    "name": "CLK",
+    "id": 751,
+    "slug": "clk"
+  },
+  {
+    "name": "CLK AMG",
+    "id": 5883,
+    "slug": "clk-amg"
+  },
+  {
+    "name": "CLS",
+    "id": 1734,
+    "slug": "cls"
+  },
+  {
+    "name": "CLS AMG",
+    "id": 5954,
+    "slug": "cls-amg"
+  },
+  {
+    "name": "E-Класс",
+    "id": 5884,
+    "slug": "e-klass"
+  },
+  {
+    "name": "E-Класс All-Terrain",
+    "id": 10361,
+    "slug": "e-klass-all-terrain"
+  },
+  {
+    "name": "E-Класс AMG",
+    "id": 5885,
+    "slug": "e-klass-amg"
+  },
+  {
+    "name": "EQA",
+    "id": 10343,
+    "slug": "eqa"
+  },
+  {
+    "name": "EQB",
+    "id": 10402,
+    "slug": "eqb"
+  },
+  {
+    "name": "EQC",
+    "id": 10022,
+    "slug": "eqc"
+  },
+  {
+    "name": "EQE",
+    "id": 10229,
+    "slug": "eqe"
+  },
+  {
+    "name": "EQE AMG",
+    "id": 10929,
+    "slug": "eqe-amg"
+  },
+  {
+    "name": "EQE SUV",
+    "id": 10377,
+    "slug": "eqe-suv"
+  },
+  {
+    "name": "EQS",
+    "id": 10130,
+    "slug": "eqs"
+  },
+  {
+    "name": "EQS AMG",
+    "id": 11056,
+    "slug": "eqs-amg"
+  },
+  {
+    "name": "EQS SUV",
+    "id": 10271,
+    "slug": "eqs-suv"
+  },
+  {
+    "name": "EQV",
+    "id": 10332,
+    "slug": "eqv"
+  },
+  {
+    "name": "G-Класс",
+    "id": 774,
+    "slug": "g-klass"
+  },
+  {
+    "name": "G-Класс AMG",
+    "id": 5886,
+    "slug": "g-klass-amg"
+  },
+  {
+    "name": "GL-Класс",
+    "id": 1944,
+    "slug": "gl-klass"
+  },
+  {
+    "name": "GL-Класс AMG",
+    "id": 5887,
+    "slug": "gl-klass-amg"
+  },
+  {
+    "name": "GLA",
+    "id": 2537,
+    "slug": "gla"
+  },
+  {
+    "name": "GLA AMG",
+    "id": 5888,
+    "slug": "gla-amg"
+  },
+  {
+    "name": "GLB",
+    "id": 10041,
+    "slug": "glb"
+  },
+  {
+    "name": "GLB AMG",
+    "id": 10822,
+    "slug": "glb-amg"
+  },
+  {
+    "name": "GLC",
+    "id": 2718,
+    "slug": "glc"
+  },
+  {
+    "name": "GLC AMG",
+    "id": 5889,
+    "slug": "glc-amg"
+  },
+  {
+    "name": "GLC Coupe",
+    "id": 5890,
+    "slug": "glc-coupe"
+  },
+  {
+    "name": "GLC Coupe AMG",
+    "id": 5891,
+    "slug": "glc-coupe-amg"
+  },
+  {
+    "name": "GLE",
+    "id": 2675,
+    "slug": "gle"
+  },
+  {
+    "name": "GLE AMG",
+    "id": 5892,
+    "slug": "gle-amg"
+  },
+  {
+    "name": "GLE Coupe",
+    "id": 5893,
+    "slug": "gle-coupe"
+  },
+  {
+    "name": "GLE Coupe AMG",
+    "id": 5894,
+    "slug": "gle-coupe-amg"
+  },
+  {
+    "name": "GLK",
+    "id": 2040,
+    "slug": "glk"
+  },
+  {
+    "name": "GLS",
+    "id": 5250,
+    "slug": "gls"
+  },
+  {
+    "name": "GLS AMG",
+    "id": 5895,
+    "slug": "gls-amg"
+  },
+  {
+    "name": "M-Класс",
+    "id": 789,
+    "slug": "m-klass"
+  },
+  {
+    "name": "M-Класс AMG",
+    "id": 5904,
+    "slug": "m-klass-amg"
+  },
+  {
+    "name": "Marco Polo",
+    "id": 10630,
+    "slug": "marco-polo"
+  },
+  {
+    "name": "Maybach",
+    "id": 785,
+    "slug": "maybach"
+  },
+  {
+    "name": "Maybach GLS",
+    "id": 10155,
+    "slug": "maybach-gls"
+  },
+  {
+    "name": "MB",
+    "id": 5798,
+    "slug": "mb"
+  },
+  {
+    "name": "Metris",
+    "id": 10217,
+    "slug": "metris"
+  },
+  {
+    "name": "R-Класс",
+    "id": 1837,
+    "slug": "r-klass"
+  },
+  {
+    "name": "R-Класс AMG",
+    "id": 5896,
+    "slug": "r-klass-amg"
+  },
+  {
+    "name": "S-Класс",
+    "id": 5897,
+    "slug": "s-klass"
+  },
+  {
+    "name": "S-Класс AMG",
+    "id": 5898,
+    "slug": "s-klass-amg"
+  },
+  {
+    "name": "SL",
+    "id": 811,
+    "slug": "sl"
+  },
+  {
+    "name": "SL AMG",
+    "id": 5899,
+    "slug": "sl-amg"
+  },
+  {
+    "name": "SLC",
+    "id": 5900,
+    "slug": "slc"
+  },
+  {
+    "name": "SLC AMG",
+    "id": 5901,
+    "slug": "slc-amg"
+  },
+  {
+    "name": "SLK",
+    "id": 812,
+    "slug": "slk"
+  },
+  {
+    "name": "SLK AMG",
+    "id": 5902,
+    "slug": "slk-amg"
+  },
+  {
+    "name": "SLR McLaren",
+    "id": 815,
+    "slug": "slr-mclaren"
+  },
+  {
+    "name": "SLS AMG",
+    "id": 5761,
+    "slug": "sls-amg"
+  },
+  {
+    "name": "T-Класс",
+    "id": 10792,
+    "slug": "t-klass"
+  },
+  {
+    "name": "V-Класс",
+    "id": 1910,
+    "slug": "v-klass"
+  },
+  {
+    "name": "Vaneo",
+    "id": 818,
+    "slug": "vaneo"
+  },
+  {
+    "name": "Viano",
+    "id": 820,
+    "slug": "viano"
+  },
+  {
+    "name": "Vito",
+    "id": 821,
+    "slug": "vito"
+  },
+  {
+    "name": "W110",
+    "id": 10165,
+    "slug": "w110"
+  },
+  {
+    "name": "W186",
+    "id": 10953,
+    "slug": "w186"
+  },
+  {
+    "name": "X-класс",
+    "id": 5903,
+    "slug": "x-klass"
+  }
+]

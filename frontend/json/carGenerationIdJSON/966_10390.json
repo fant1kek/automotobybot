@@ -1,0 +1,68 @@
+[
+  {
+    "name": "PCMA",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 13023,
+    "yearFrom": 2021,
+    "carBodyTypes": [
+      {
+        "name": "легковой фургон",
+        "id": 20
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "E",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 13022,
+    "yearFrom": 2018,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      },
+      {
+        "name": "легковой фургон",
+        "id": 20
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "D",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 13021,
+    "yearFrom": 2011,
+    "yearTo": 2020,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      },
+      {
+        "name": "легковой фургон",
+        "id": 20
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

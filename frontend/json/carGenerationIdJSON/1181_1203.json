@@ -1,0 +1,304 @@
+[
+  {
+    "name": "J300 ",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 10142,
+    "yearFrom": 2021,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "J200 · 2-й рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 2437,
+    "yearFrom": 2015,
+    "yearTo": 2021,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "J200 · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 2435,
+    "yearFrom": 2012,
+    "yearTo": 2015,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "J200",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 2428,
+    "yearFrom": 2007,
+    "yearTo": 2013,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "J70 · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 12836,
+    "yearFrom": 2007,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      },
+      {
+        "name": "пикап",
+        "id": 8
+      },
+      {
+        "name": "внедорожник 3 дв.",
+        "id": 23
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "J100 · 2-й рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 2436,
+    "yearFrom": 2005,
+    "yearTo": 2007,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "J100 · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 2438,
+    "yearFrom": 2002,
+    "yearTo": 2005,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "J100",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 2439,
+    "yearFrom": 1997,
+    "yearTo": 2002,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "J80 · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 11995,
+    "yearFrom": 1995,
+    "yearTo": 1997,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "J80",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 2431,
+    "yearFrom": 1989,
+    "yearTo": 1995,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "J60 · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12019,
+    "yearFrom": 1987,
+    "yearTo": 1990,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "J70",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 2432,
+    "yearFrom": 1984,
+    "yearTo": 2007,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      },
+      {
+        "name": "пикап",
+        "id": 8
+      },
+      {
+        "name": "внедорожник 3 дв.",
+        "id": 23
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "J60",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 2433,
+    "yearFrom": 1980,
+    "yearTo": 1987,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "J40",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 2434,
+    "yearFrom": 1960,
+    "yearTo": 1984,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      },
+      {
+        "name": "пикап",
+        "id": 8
+      },
+      {
+        "name": "внедорожник 3 дв.",
+        "id": 23
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

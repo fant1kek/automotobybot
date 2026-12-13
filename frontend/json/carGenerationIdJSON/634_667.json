@@ -1,0 +1,141 @@
+[
+  {
+    "name": "IV",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 3317,
+    "yearFrom": 2015,
+    "carBodyTypes": [
+      {
+        "name": "родстер",
+        "id": 18
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "NC · 2-й рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12389,
+    "yearFrom": 2012,
+    "yearTo": 2015,
+    "carBodyTypes": [
+      {
+        "name": "родстер",
+        "id": 18
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "NC · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1400,
+    "yearFrom": 2008,
+    "yearTo": 2012,
+    "carBodyTypes": [
+      {
+        "name": "родстер",
+        "id": 18
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "NC",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1396,
+    "yearFrom": 2005,
+    "yearTo": 2008,
+    "carBodyTypes": [
+      {
+        "name": "родстер",
+        "id": 18
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "NB · Рестайлинг",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1399,
+    "yearFrom": 2000,
+    "yearTo": 2005,
+    "carBodyTypes": [
+      {
+        "name": "родстер",
+        "id": 18
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "NB",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1397,
+    "yearFrom": 1997,
+    "yearTo": 2000,
+    "carBodyTypes": [
+      {
+        "name": "родстер",
+        "id": 18
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "NA",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1398,
+    "yearFrom": 1989,
+    "yearTo": 1997,
+    "carBodyTypes": [
+      {
+        "name": "родстер",
+        "id": 18
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

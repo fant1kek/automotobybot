@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Allante",
+    "id": 106,
+    "slug": "allante"
+  },
+  {
+    "name": "ATS",
+    "id": 2555,
+    "slug": "ats"
+  },
+  {
+    "name": "BLS",
+    "id": 1972,
+    "slug": "bls"
+  },
+  {
+    "name": "Brougham",
+    "id": 107,
+    "slug": "brougham"
+  },
+  {
+    "name": "Catera",
+    "id": 108,
+    "slug": "catera"
+  },
+  {
+    "name": "Cimarron",
+    "id": 109,
+    "slug": "cimarron"
+  },
+  {
+    "name": "CT4",
+    "id": 10295,
+    "slug": "ct4"
+  },
+  {
+    "name": "CT5",
+    "id": 10323,
+    "slug": "ct5"
+  },
+  {
+    "name": "CT6",
+    "id": 5834,
+    "slug": "ct6"
+  },
+  {
+    "name": "CTS",
+    "id": 110,
+    "slug": "cts"
+  },
+  {
+    "name": "CTS-V",
+    "id": 5557,
+    "slug": "cts-v"
+  },
+  {
+    "name": "De Ville",
+    "id": 111,
+    "slug": "de-ville"
+  },
+  {
+    "name": "DTS",
+    "id": 1989,
+    "slug": "dts"
+  },
+  {
+    "name": "Eldorado",
+    "id": 112,
+    "slug": "eldorado"
+  },
+  {
+    "name": "ELR",
+    "id": 5856,
+    "slug": "elr"
+  },
+  {
+    "name": "Escalade",
+    "id": 113,
+    "slug": "escalade"
+  },
+  {
+    "name": "Fleetwood",
+    "id": 115,
+    "slug": "fleetwood"
+  },
+  {
+    "name": "IQ Proud Song",
+    "id": 10780,
+    "slug": "iq-proud-song"
+  },
+  {
+    "name": "iQ Ruige",
+    "id": 10781,
+    "slug": "iq-ruige-2024"
+  },
+  {
+    "name": "Lyriq",
+    "id": 10637,
+    "slug": "lyriq"
+  },
+  {
+    "name": "Seville",
+    "id": 116,
+    "slug": "seville"
+  },
+  {
+    "name": "SRX",
+    "id": 117,
+    "slug": "srx"
+  },
+  {
+    "name": "STS",
+    "id": 118,
+    "slug": "sts"
+  },
+  {
+    "name": "XLR",
+    "id": 120,
+    "slug": "xlr"
+  },
+  {
+    "name": "XT4",
+    "id": 10077,
+    "slug": "xt4"
+  },
+  {
+    "name": "XT5",
+    "id": 5514,
+    "slug": "xt5"
+  },
+  {
+    "name": "XT6",
+    "id": 10103,
+    "slug": "xt6"
+  },
+  {
+    "name": "XTS",
+    "id": 2554,
+    "slug": "xts"
+  }
+]

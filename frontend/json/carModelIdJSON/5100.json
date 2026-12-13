@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Corniche",
+    "id": 5107,
+    "slug": "corniche"
+  },
+  {
+    "name": "Cullinan",
+    "id": 10650,
+    "slug": "cullinan"
+  },
+  {
+    "name": "Dawn",
+    "id": 5690,
+    "slug": "dawn"
+  },
+  {
+    "name": "Ghost",
+    "id": 5101,
+    "slug": "ghost"
+  },
+  {
+    "name": "Park Ward",
+    "id": 5106,
+    "slug": "park-ward"
+  },
+  {
+    "name": "Phantom",
+    "id": 5102,
+    "slug": "phantom"
+  },
+  {
+    "name": "Silver Seraph",
+    "id": 5104,
+    "slug": "silver-seraph"
+  },
+  {
+    "name": "Silver Shadow",
+    "id": 5105,
+    "slug": "silver-shadow"
+  },
+  {
+    "name": "Silver Spirit",
+    "id": 5691,
+    "slug": "silver-spirit"
+  },
+  {
+    "name": "Silver Spur",
+    "id": 5939,
+    "slug": "silver-spur"
+  },
+  {
+    "name": "Spectre",
+    "id": 10542,
+    "slug": "spectre"
+  },
+  {
+    "name": "Wraith",
+    "id": 5689,
+    "slug": "wraith"
+  }
+]

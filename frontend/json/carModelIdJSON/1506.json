@@ -1,0 +1,127 @@
+[
+  {
+    "name": "Apollo",
+    "id": 1507,
+    "slug": "apollo"
+  },
+  {
+    "name": "Cascada",
+    "id": 10150,
+    "slug": "cascada"
+  },
+  {
+    "name": "Century",
+    "id": 1508,
+    "slug": "century"
+  },
+  {
+    "name": "Electra",
+    "id": 1509,
+    "slug": "electra"
+  },
+  {
+    "name": "Electra E4",
+    "id": 11028,
+    "slug": "electra-e4"
+  },
+  {
+    "name": "Electra E5",
+    "id": 10906,
+    "slug": "electra-e5"
+  },
+  {
+    "name": "Enclave",
+    "id": 2447,
+    "slug": "enclave"
+  },
+  {
+    "name": "Encore",
+    "id": 2570,
+    "slug": "encore"
+  },
+  {
+    "name": "Encore GX",
+    "id": 10058,
+    "slug": "encore-gx"
+  },
+  {
+    "name": "Envision",
+    "id": 5923,
+    "slug": "envision"
+  },
+  {
+    "name": "Envista",
+    "id": 10554,
+    "slug": "envista"
+  },
+  {
+    "name": "GL8",
+    "id": 1510,
+    "slug": "gl8"
+  },
+  {
+    "name": "LaCrosse",
+    "id": 2536,
+    "slug": "lacrosse"
+  },
+  {
+    "name": "Le Sabre",
+    "id": 1511,
+    "slug": "le-sabre"
+  },
+  {
+    "name": "Lucerne",
+    "id": 1512,
+    "slug": "lucerne"
+  },
+  {
+    "name": "Park Avenue",
+    "id": 1513,
+    "slug": "park-avenue"
+  },
+  {
+    "name": "Rainier",
+    "id": 5556,
+    "slug": "rainier"
+  },
+  {
+    "name": "Reatta",
+    "id": 1514,
+    "slug": "reatta"
+  },
+  {
+    "name": "Regal",
+    "id": 1515,
+    "slug": "regal"
+  },
+  {
+    "name": "RendezVous",
+    "id": 1516,
+    "slug": "rendezvous"
+  },
+  {
+    "name": "Riviera",
+    "id": 1517,
+    "slug": "riviera"
+  },
+  {
+    "name": "Roadmaster",
+    "id": 1518,
+    "slug": "roadmaster"
+  },
+  {
+    "name": "Skylark",
+    "id": 1519,
+    "slug": "skylark"
+  },
+  {
+    "name": "Special SE",
+    "id": 10096,
+    "slug": "specialse"
+  },
+  {
+    "name": "Velite 6",
+    "id": 10135,
+    "slug": "velite-6"
+  }
+]

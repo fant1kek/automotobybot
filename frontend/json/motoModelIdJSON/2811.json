@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Arena",
+    "id": 3911,
+    "slug": "arena"
+  },
+  {
+    "name": "Black Line",
+    "id": 3912,
+    "slug": "black-line"
+  },
+  {
+    "name": "Duna",
+    "id": 3913,
+    "slug": "duna"
+  },
+  {
+    "name": "Furia",
+    "id": 3914,
+    "slug": "furia"
+  },
+  {
+    "name": "KN1",
+    "id": 3915,
+    "slug": "kn1"
+  },
+  {
+    "name": "MH7",
+    "id": 3916,
+    "slug": "mh7"
+  },
+  {
+    "name": "RX",
+    "id": 3917,
+    "slug": "rx"
+  },
+  {
+    "name": "RYZ",
+    "id": 3918,
+    "slug": "ryz"
+  }
+]

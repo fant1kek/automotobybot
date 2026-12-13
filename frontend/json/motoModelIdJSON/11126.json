@@ -1,0 +1,32 @@
+[
+  {
+    "name": "D200",
+    "id": 11148,
+    "slug": "d200"
+  },
+  {
+    "name": "D300",
+    "id": 11131,
+    "slug": "d300"
+  },
+  {
+    "name": "P300 PROMAX",
+    "id": 11128,
+    "slug": "p300-promax"
+  },
+  {
+    "name": "P300 PROMAX EFI",
+    "id": 11127,
+    "slug": "p300-promax-efi"
+  },
+  {
+    "name": "P420 Promax EFI",
+    "id": 11130,
+    "slug": "p420-promax-efi"
+  },
+  {
+    "name": "PATHFINDER F320",
+    "id": 11129,
+    "slug": "pathfinder-f320"
+  }
+]

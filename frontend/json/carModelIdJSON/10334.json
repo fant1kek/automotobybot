@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Binguo",
+    "id": 10574,
+    "slug": "binguo"
+  },
+  {
+    "name": "Binguo Plus",
+    "id": 10981,
+    "slug": "binguo-plus"
+  },
+  {
+    "name": "Hongguang",
+    "id": 10924,
+    "slug": "hongguang"
+  },
+  {
+    "name": "Hongguang S",
+    "id": 10699,
+    "slug": "hongguang-s"
+  },
+  {
+    "name": "Journey",
+    "id": 10919,
+    "slug": "journey"
+  },
+  {
+    "name": "MINI EV",
+    "id": 10335,
+    "slug": "mini-ev"
+  },
+  {
+    "name": "Victory",
+    "id": 10812,
+    "slug": "victory"
+  },
+  {
+    "name": "Xingguang EV",
+    "id": 10982,
+    "slug": "xingguang-ev"
+  },
+  {
+    "name": "Xingguang S",
+    "id": 11048,
+    "slug": "xingguang-s"
+  },
+  {
+    "name": "Yangguang",
+    "id": 10922,
+    "slug": "yangguang"
+  },
+  {
+    "name": "Zhiguan",
+    "id": 10954,
+    "slug": "zhiguan"
+  }
+]

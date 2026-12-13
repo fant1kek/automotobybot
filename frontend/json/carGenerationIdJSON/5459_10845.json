@@ -1,0 +1,21 @@
+[
+  {
+    "name": "I ",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 13657,
+    "yearFrom": 2025,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

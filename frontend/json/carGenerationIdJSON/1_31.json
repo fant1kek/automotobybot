@@ -1,0 +1,22 @@
+[
+  {
+    "name": "916",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 19,
+    "yearFrom": 1995,
+    "yearTo": 2006,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

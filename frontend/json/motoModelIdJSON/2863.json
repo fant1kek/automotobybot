@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Apache",
+    "id": 4410,
+    "slug": "apache"
+  },
+  {
+    "name": "Centra",
+    "id": 4411,
+    "slug": "centra"
+  },
+  {
+    "name": "Fiero",
+    "id": 4412,
+    "slug": "fiero"
+  },
+  {
+    "name": "Flame",
+    "id": 4413,
+    "slug": "flame"
+  },
+  {
+    "name": "Jive",
+    "id": 4414,
+    "slug": "jive"
+  },
+  {
+    "name": "Max",
+    "id": 4415,
+    "slug": "max"
+  },
+  {
+    "name": "Metro",
+    "id": 4416,
+    "slug": "metro"
+  },
+  {
+    "name": "Neo",
+    "id": 4417,
+    "slug": "neo"
+  },
+  {
+    "name": "Rockz",
+    "id": 4418,
+    "slug": "rockz"
+  },
+  {
+    "name": "Scooty",
+    "id": 4419,
+    "slug": "scooty"
+  },
+  {
+    "name": "Sport",
+    "id": 4420,
+    "slug": "sport"
+  },
+  {
+    "name": "Star",
+    "id": 4421,
+    "slug": "star"
+  },
+  {
+    "name": "Victor",
+    "id": 4422,
+    "slug": "victor"
+  },
+  {
+    "name": "XL",
+    "id": 4423,
+    "slug": "xl"
+  }
+]

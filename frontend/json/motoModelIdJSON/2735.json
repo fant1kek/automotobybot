@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Bravo",
+    "id": 3174,
+    "slug": "bravo"
+  },
+  {
+    "name": "Calypso",
+    "id": 3175,
+    "slug": "calypso"
+  },
+  {
+    "name": "Chopper",
+    "id": 3176,
+    "slug": "chopper"
+  },
+  {
+    "name": "City",
+    "id": 3177,
+    "slug": "city"
+  },
+  {
+    "name": "Cruiser",
+    "id": 3178,
+    "slug": "cruiser"
+  },
+  {
+    "name": "Dakota",
+    "id": 3179,
+    "slug": "dakota"
+  },
+  {
+    "name": "Delta",
+    "id": 3180,
+    "slug": "delta"
+  },
+  {
+    "name": "Derby",
+    "id": 3181,
+    "slug": "derby"
+  },
+  {
+    "name": "Driver",
+    "id": 3182,
+    "slug": "driver"
+  },
+  {
+    "name": "Galaxy",
+    "id": 3183,
+    "slug": "galaxy"
+  },
+  {
+    "name": "Legend",
+    "id": 3184,
+    "slug": "legend"
+  },
+  {
+    "name": "Pilot",
+    "id": 5882,
+    "slug": "pilot"
+  },
+  {
+    "name": "Runner",
+    "id": 3185,
+    "slug": "runner"
+  },
+  {
+    "name": "Sirius",
+    "id": 3186,
+    "slug": "sirius"
+  },
+  {
+    "name": "Sprint",
+    "id": 3187,
+    "slug": "sprint"
+  },
+  {
+    "name": "Stalker",
+    "id": 3188,
+    "slug": "stalker"
+  },
+  {
+    "name": "Storm",
+    "id": 3189,
+    "slug": "storm"
+  },
+  {
+    "name": "Tornado",
+    "id": 3190,
+    "slug": "tornado"
+  },
+  {
+    "name": "Viking",
+    "id": 3191,
+    "slug": "viking"
+  },
+  {
+    "name": "Zenith",
+    "id": 3192,
+    "slug": "zenith"
+  }
+]

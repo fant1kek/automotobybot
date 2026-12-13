@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Avant",
+    "id": 10887,
+    "slug": "avant"
+  },
+  {
+    "name": "Booster",
+    "id": 10901,
+    "slug": "booster"
+  },
+  {
+    "name": "Eco",
+    "id": 10886,
+    "slug": "eco"
+  },
+  {
+    "name": "HS4",
+    "id": 10888,
+    "slug": "hs4"
+  },
+  {
+    "name": "Monster",
+    "id": 10902,
+    "slug": "monster"
+  },
+  {
+    "name": "Pixel",
+    "id": 10889,
+    "slug": "pixel"
+  },
+  {
+    "name": "Zevs",
+    "id": 10890,
+    "slug": "zevs"
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Atlantis",
+    "id": 3459,
+    "slug": "atlantis"
+  },
+  {
+    "name": "Boulevard",
+    "id": 3460,
+    "slug": "boulevard"
+  },
+  {
+    "name": "Cross City",
+    "id": 3461,
+    "slug": "cross-city"
+  },
+  {
+    "name": "DFW",
+    "id": 3462,
+    "slug": "dfw"
+  },
+  {
+    "name": "Dirt Boy",
+    "id": 3463,
+    "slug": "dirt-boy"
+  },
+  {
+    "name": "Dirt Kid",
+    "id": 3464,
+    "slug": "dirt-kid"
+  },
+  {
+    "name": "DRD",
+    "id": 3465,
+    "slug": "drd"
+  },
+  {
+    "name": "DXR",
+    "id": 3466,
+    "slug": "dxr"
+  },
+  {
+    "name": "GP1",
+    "id": 3467,
+    "slug": "gp1"
+  },
+  {
+    "name": "GPR",
+    "id": 3468,
+    "slug": "gpr"
+  },
+  {
+    "name": "Mulhacen",
+    "id": 3469,
+    "slug": "mulhacen"
+  },
+  {
+    "name": "Predator",
+    "id": 3470,
+    "slug": "predator"
+  },
+  {
+    "name": "Rambla",
+    "id": 3471,
+    "slug": "rambla"
+  },
+  {
+    "name": "Red Bullet",
+    "id": 3472,
+    "slug": "red-bullet"
+  },
+  {
+    "name": "Revolution",
+    "id": 3473,
+    "slug": "revolution"
+  },
+  {
+    "name": "Senda",
+    "id": 3474,
+    "slug": "senda"
+  },
+  {
+    "name": "Sonar",
+    "id": 3475,
+    "slug": "sonar"
+  },
+  {
+    "name": "Supermotard",
+    "id": 3476,
+    "slug": "supermotard"
+  },
+  {
+    "name": "Terra",
+    "id": 3477,
+    "slug": "terra"
+  },
+  {
+    "name": "Variant",
+    "id": 3478,
+    "slug": "variant"
+  },
+  {
+    "name": "X-Race",
+    "id": 3479,
+    "slug": "x-race"
+  }
+]

@@ -1,0 +1,217 @@
+[
+  {
+    "name": "Adam",
+    "id": 5183,
+    "slug": "adam"
+  },
+  {
+    "name": "Agila",
+    "id": 1591,
+    "slug": "agila"
+  },
+  {
+    "name": "Ampera",
+    "id": 2715,
+    "slug": "ampera"
+  },
+  {
+    "name": "Antara",
+    "id": 2180,
+    "slug": "antara"
+  },
+  {
+    "name": "Arena",
+    "id": 967,
+    "slug": "arena"
+  },
+  {
+    "name": "Ascona",
+    "id": 968,
+    "slug": "ascona"
+  },
+  {
+    "name": "Astra",
+    "id": 5815,
+    "slug": "astra"
+  },
+  {
+    "name": "Astra OPC",
+    "id": 10329,
+    "slug": "astra-opc"
+  },
+  {
+    "name": "Calibra",
+    "id": 970,
+    "slug": "calibra"
+  },
+  {
+    "name": "Campo",
+    "id": 971,
+    "slug": "campo"
+  },
+  {
+    "name": "Cascada",
+    "id": 5292,
+    "slug": "cascada"
+  },
+  {
+    "name": "Combo",
+    "id": 972,
+    "slug": "combo"
+  },
+  {
+    "name": "Combo XL",
+    "id": 10390,
+    "slug": "combo-xl"
+  },
+  {
+    "name": "Commodore",
+    "id": 973,
+    "slug": "commodore"
+  },
+  {
+    "name": "Corsa",
+    "id": 974,
+    "slug": "corsa"
+  },
+  {
+    "name": "Crossland X",
+    "id": 5943,
+    "slug": "crossland-x"
+  },
+  {
+    "name": "Diplomat",
+    "id": 975,
+    "slug": "diplomat"
+  },
+  {
+    "name": "Frontera",
+    "id": 976,
+    "slug": "frontera"
+  },
+  {
+    "name": "Grandland X",
+    "id": 5944,
+    "slug": "grandland-x"
+  },
+  {
+    "name": "GT",
+    "id": 2116,
+    "slug": "gt"
+  },
+  {
+    "name": "Insignia",
+    "id": 2183,
+    "slug": "insignia"
+  },
+  {
+    "name": "Insignia OPC",
+    "id": 10345,
+    "slug": "insignia-opc"
+  },
+  {
+    "name": "Kadett",
+    "id": 977,
+    "slug": "kadett"
+  },
+  {
+    "name": "Kapitan",
+    "id": 5830,
+    "slug": "kapitan"
+  },
+  {
+    "name": "Karl",
+    "id": 5854,
+    "slug": "karl"
+  },
+  {
+    "name": "Lotus Omega",
+    "id": 10920,
+    "slug": "lotus-omega"
+  },
+  {
+    "name": "Manta",
+    "id": 978,
+    "slug": "manta"
+  },
+  {
+    "name": "Meriva",
+    "id": 1563,
+    "slug": "meriva"
+  },
+  {
+    "name": "Mokka",
+    "id": 2530,
+    "slug": "mokka"
+  },
+  {
+    "name": "Monterey",
+    "id": 979,
+    "slug": "monterey"
+  },
+  {
+    "name": "Monza",
+    "id": 980,
+    "slug": "monza"
+  },
+  {
+    "name": "Omega",
+    "id": 981,
+    "slug": "omega"
+  },
+  {
+    "name": "Rekord",
+    "id": 982,
+    "slug": "rekord"
+  },
+  {
+    "name": "Senator",
+    "id": 983,
+    "slug": "senator"
+  },
+  {
+    "name": "Signum",
+    "id": 984,
+    "slug": "signum"
+  },
+  {
+    "name": "Sintra",
+    "id": 985,
+    "slug": "sintra"
+  },
+  {
+    "name": "Speedster",
+    "id": 5664,
+    "slug": "speedster"
+  },
+  {
+    "name": "Tigra",
+    "id": 986,
+    "slug": "tigra"
+  },
+  {
+    "name": "Vectra",
+    "id": 987,
+    "slug": "vectra"
+  },
+  {
+    "name": "Vectra OPC",
+    "id": 10632,
+    "slug": "vectra-opc"
+  },
+  {
+    "name": "Vivaro",
+    "id": 5778,
+    "slug": "vivaro"
+  },
+  {
+    "name": "Zafira",
+    "id": 988,
+    "slug": "zafira"
+  },
+  {
+    "name": "Zafira Life",
+    "id": 10113,
+    "slug": "zafira-life"
+  }
+]

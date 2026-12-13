@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Aceman",
+    "id": 10951,
+    "slug": "aceman"
+  },
+  {
+    "name": "Cabrio",
+    "id": 5795,
+    "slug": "cabrio"
+  },
+  {
+    "name": "Clubman",
+    "id": 2461,
+    "slug": "clubman"
+  },
+  {
+    "name": "Cooper",
+    "id": 1851,
+    "slug": "cooper"
+  },
+  {
+    "name": "Cooper SE",
+    "id": 10143,
+    "slug": "cooper-se"
+  },
+  {
+    "name": "Countryman",
+    "id": 2654,
+    "slug": "countryman"
+  },
+  {
+    "name": "Coupe",
+    "id": 5972,
+    "slug": "coupe"
+  },
+  {
+    "name": "Paceman",
+    "id": 5817,
+    "slug": "paceman"
+  }
+]

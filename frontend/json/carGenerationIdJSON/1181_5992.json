@@ -1,0 +1,73 @@
+[
+  {
+    "name": "II · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 13564,
+    "yearFrom": 2024,
+    "carBodyTypes": [
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": true
+    }
+  },
+  {
+    "name": "II",
+    "hasSevenSeats": true,
+    "hasSixSeats": true,
+    "id": 4926,
+    "yearFrom": 2016,
+    "yearTo": 2024,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      },
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": true
+    }
+  },
+  {
+    "name": "I",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 12762,
+    "yearFrom": 2013,
+    "yearTo": 2016,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      },
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      },
+      {
+        "name": "микроавтобус грузопассажирский",
+        "id": 21
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": true
+    }
+  }
+]

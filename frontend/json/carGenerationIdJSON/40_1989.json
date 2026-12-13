@@ -1,0 +1,26 @@
+[
+  {
+    "name": "I",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 158,
+    "yearFrom": 2006,
+    "yearTo": 2011,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "лимузин",
+        "id": 22
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

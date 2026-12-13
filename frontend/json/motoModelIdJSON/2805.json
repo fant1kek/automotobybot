@@ -1,0 +1,102 @@
+[
+  {
+    "name": "200 Dominator",
+    "id": 11132,
+    "slug": "200-dominator"
+  },
+  {
+    "name": "300RR",
+    "id": 5892,
+    "slug": "300rr"
+  },
+  {
+    "name": "ATV200",
+    "id": 3860,
+    "slug": "atv200"
+  },
+  {
+    "name": "Bokser",
+    "id": 3861,
+    "slug": "bokser"
+  },
+  {
+    "name": "CR4 II",
+    "id": 11164,
+    "slug": "cr4-ii"
+  },
+  {
+    "name": "DS250 Rally",
+    "id": 11163,
+    "slug": "ds250-rally"
+  },
+  {
+    "name": "KXD",
+    "id": 3862,
+    "slug": "kxd"
+  },
+  {
+    "name": "LX",
+    "id": 3863,
+    "slug": "lx"
+  },
+  {
+    "name": "MS 250",
+    "id": 11165,
+    "slug": "ms-250"
+  },
+  {
+    "name": "TRV350 Pro 22",
+    "id": 11134,
+    "slug": "trv350-pro-22"
+  },
+  {
+    "name": "TRV350 Pro Max",
+    "id": 11133,
+    "slug": "trv350-pro-max"
+  },
+  {
+    "name": "Voge 300AC",
+    "id": 5787,
+    "slug": "voge-300ac"
+  },
+  {
+    "name": "Voge 300R",
+    "id": 5790,
+    "slug": "voge-300r"
+  },
+  {
+    "name": "Voge 500R",
+    "id": 5791,
+    "slug": "voge-500r"
+  },
+  {
+    "name": "XWolf 1000",
+    "id": 10801,
+    "slug": "xwolf-1000"
+  },
+  {
+    "name": "XWolf 200",
+    "id": 10806,
+    "slug": "xwolf-200"
+  },
+  {
+    "name": "XWolf 300",
+    "id": 10805,
+    "slug": "xwolf-300"
+  },
+  {
+    "name": "XWolf 500",
+    "id": 10804,
+    "slug": "xwolf-500"
+  },
+  {
+    "name": "XWolf 550",
+    "id": 10803,
+    "slug": "xwolf-550"
+  },
+  {
+    "name": "XWolf 700",
+    "id": 10802,
+    "slug": "xwolf-700"
+  }
+]

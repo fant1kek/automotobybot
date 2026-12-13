@@ -1,0 +1,302 @@
+[
+  {
+    "name": "3000GT",
+    "id": 835,
+    "slug": "3000gt"
+  },
+  {
+    "name": "Airtrek",
+    "id": 836,
+    "slug": "airtrek"
+  },
+  {
+    "name": "Aspire",
+    "id": 837,
+    "slug": "aspire"
+  },
+  {
+    "name": "ASX",
+    "id": 2184,
+    "slug": "asx"
+  },
+  {
+    "name": "Attrage",
+    "id": 10692,
+    "slug": "attrage"
+  },
+  {
+    "name": "Carisma",
+    "id": 840,
+    "slug": "carisma"
+  },
+  {
+    "name": "Celeste",
+    "id": 5646,
+    "slug": "celeste"
+  },
+  {
+    "name": "Chariot",
+    "id": 843,
+    "slug": "chariot"
+  },
+  {
+    "name": "Colt",
+    "id": 844,
+    "slug": "colt"
+  },
+  {
+    "name": "Cordia",
+    "id": 845,
+    "slug": "cordia"
+  },
+  {
+    "name": "Debonair",
+    "id": 846,
+    "slug": "debonair"
+  },
+  {
+    "name": "Delica",
+    "id": 847,
+    "slug": "delica"
+  },
+  {
+    "name": "Diamante",
+    "id": 848,
+    "slug": "diamante"
+  },
+  {
+    "name": "Dignity",
+    "id": 849,
+    "slug": "dignity"
+  },
+  {
+    "name": "Dingo",
+    "id": 850,
+    "slug": "dingo"
+  },
+  {
+    "name": "Dion",
+    "id": 851,
+    "slug": "dion"
+  },
+  {
+    "name": "Eclipse",
+    "id": 852,
+    "slug": "eclipse"
+  },
+  {
+    "name": "Eclipse Cross",
+    "id": 5956,
+    "slug": "eclipse-cross"
+  },
+  {
+    "name": "EK-Space",
+    "id": 10200,
+    "slug": "ek-space"
+  },
+  {
+    "name": "Emeraude",
+    "id": 854,
+    "slug": "emeraude"
+  },
+  {
+    "name": "Endeavor",
+    "id": 1924,
+    "slug": "endeavor"
+  },
+  {
+    "name": "Eterna",
+    "id": 855,
+    "slug": "eterna"
+  },
+  {
+    "name": "Freeca",
+    "id": 5647,
+    "slug": "freeca"
+  },
+  {
+    "name": "FTO",
+    "id": 857,
+    "slug": "fto"
+  },
+  {
+    "name": "Galant",
+    "id": 860,
+    "slug": "galant"
+  },
+  {
+    "name": "Grandis",
+    "id": 861,
+    "slug": "grandis"
+  },
+  {
+    "name": "i-MiEV",
+    "id": 2582,
+    "slug": "i-miev"
+  },
+  {
+    "name": "L200",
+    "id": 864,
+    "slug": "l200"
+  },
+  {
+    "name": "L300",
+    "id": 865,
+    "slug": "l300"
+  },
+  {
+    "name": "L400",
+    "id": 10152,
+    "slug": "l-400"
+  },
+  {
+    "name": "Lancer",
+    "id": 867,
+    "slug": "lancer"
+  },
+  {
+    "name": "Lancer Evolution",
+    "id": 868,
+    "slug": "lancer-evolution"
+  },
+  {
+    "name": "Lancer Ralliart",
+    "id": 10218,
+    "slug": "lancer-ralliart"
+  },
+  {
+    "name": "Legnum",
+    "id": 869,
+    "slug": "legnum"
+  },
+  {
+    "name": "Libero",
+    "id": 870,
+    "slug": "libero"
+  },
+  {
+    "name": "Minica",
+    "id": 872,
+    "slug": "minica"
+  },
+  {
+    "name": "Mirage",
+    "id": 873,
+    "slug": "mirage"
+  },
+  {
+    "name": "Montero",
+    "id": 874,
+    "slug": "montero"
+  },
+  {
+    "name": "Montero Sport",
+    "id": 5648,
+    "slug": "montero-sport"
+  },
+  {
+    "name": "Outlander",
+    "id": 875,
+    "slug": "outlander"
+  },
+  {
+    "name": "Outlander Sport",
+    "id": 10099,
+    "slug": "outlander-sport"
+  },
+  {
+    "name": "Pajero",
+    "id": 876,
+    "slug": "pajero"
+  },
+  {
+    "name": "Pajero Mini",
+    "id": 5178,
+    "slug": "pajero-mini"
+  },
+  {
+    "name": "Pajero Pinin",
+    "id": 5177,
+    "slug": "pajero-pinin"
+  },
+  {
+    "name": "Pajero Sport",
+    "id": 5176,
+    "slug": "pajero-sport"
+  },
+  {
+    "name": "Proudia",
+    "id": 878,
+    "slug": "proudia"
+  },
+  {
+    "name": "Raider",
+    "id": 5819,
+    "slug": "raider"
+  },
+  {
+    "name": "RVR",
+    "id": 879,
+    "slug": "rvr"
+  },
+  {
+    "name": "Sapporo",
+    "id": 5169,
+    "slug": "sapporo"
+  },
+  {
+    "name": "Sigma",
+    "id": 881,
+    "slug": "sigma"
+  },
+  {
+    "name": "Space Gear",
+    "id": 882,
+    "slug": "space-gear"
+  },
+  {
+    "name": "Space Runner",
+    "id": 883,
+    "slug": "space-runner"
+  },
+  {
+    "name": "Space Star",
+    "id": 884,
+    "slug": "space-star"
+  },
+  {
+    "name": "Space Wagon",
+    "id": 885,
+    "slug": "space-wagon"
+  },
+  {
+    "name": "Starion",
+    "id": 886,
+    "slug": "starion"
+  },
+  {
+    "name": "Strada",
+    "id": 887,
+    "slug": "strada"
+  },
+  {
+    "name": "Toppo",
+    "id": 889,
+    "slug": "toppo"
+  },
+  {
+    "name": "Town Box",
+    "id": 890,
+    "slug": "town-box"
+  },
+  {
+    "name": "Tredia",
+    "id": 891,
+    "slug": "tredia"
+  },
+  {
+    "name": "Xpander",
+    "id": 10333,
+    "slug": "xpander"
+  }
+]

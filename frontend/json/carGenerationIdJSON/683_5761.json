@@ -1,0 +1,26 @@
+[
+  {
+    "name": "C197, R197",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1446,
+    "yearFrom": 2010,
+    "yearTo": 2014,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "родстер",
+        "id": 18
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

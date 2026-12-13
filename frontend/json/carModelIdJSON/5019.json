@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Автодом",
+    "id": 5849,
+    "slug": "avtodom"
+  },
+  {
+    "name": "Багги",
+    "id": 5541,
+    "slug": "baggi"
+  },
+  {
+    "name": "Вездеход",
+    "id": 5416,
+    "slug": "vezdehod"
+  },
+  {
+    "name": "Военная техника",
+    "id": 5415,
+    "slug": "voennaya-tehnika"
+  },
+  {
+    "name": "Карт",
+    "id": 5417,
+    "slug": "kart"
+  },
+  {
+    "name": "Редкая модель",
+    "id": 5023,
+    "slug": "redkaya-model"
+  },
+  {
+    "name": "Ретро",
+    "id": 5024,
+    "slug": "retro"
+  },
+  {
+    "name": "Самодельный",
+    "id": 5025,
+    "slug": "samodelnyj"
+  },
+  {
+    "name": "Спорт",
+    "id": 5026,
+    "slug": "sport"
+  }
+]

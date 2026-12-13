@@ -1,0 +1,137 @@
+[
+  {
+    "name": "W447 · 2-й Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": true,
+    "id": 13589,
+    "yearFrom": 2023,
+    "carBodyTypes": [
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "W447 · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": true,
+    "id": 13590,
+    "yearFrom": 2019,
+    "yearTo": 2023,
+    "carBodyTypes": [
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": true
+    }
+  },
+  {
+    "name": "W447",
+    "hasSevenSeats": true,
+    "hasSixSeats": true,
+    "id": 1443,
+    "yearFrom": 2014,
+    "yearTo": 2021,
+    "carBodyTypes": [
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      },
+      {
+        "name": "микроавтобус грузопассажирский",
+        "id": 21
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": true
+    }
+  },
+  {
+    "name": "W639 · Рестайлинг",
+    "hasSevenSeats": true,
+    "hasSixSeats": true,
+    "id": 1440,
+    "yearFrom": 2010,
+    "yearTo": 2014,
+    "carBodyTypes": [
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      },
+      {
+        "name": "микроавтобус грузопассажирский",
+        "id": 21
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "W639",
+    "hasSevenSeats": true,
+    "hasSixSeats": true,
+    "id": 1441,
+    "yearFrom": 2003,
+    "yearTo": 2010,
+    "carBodyTypes": [
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      },
+      {
+        "name": "микроавтобус грузопассажирский",
+        "id": 21
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "W638",
+    "hasSevenSeats": true,
+    "hasSixSeats": true,
+    "id": 1442,
+    "yearFrom": 1995,
+    "yearTo": 2003,
+    "carBodyTypes": [
+      {
+        "name": "микроавтобус пассажирский",
+        "id": 11
+      },
+      {
+        "name": "микроавтобус грузопассажирский",
+        "id": 21
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": true,
+      "hasSevenSeats": true,
+      "hasEightSeats": true,
+      "hasNineSeats": true
+    }
+  }
+]

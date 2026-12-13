@@ -1,0 +1,22 @@
+[
+  {
+    "name": "IX",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 781,
+    "yearFrom": 1995,
+    "yearTo": 1999,
+    "carBodyTypes": [
+      {
+        "name": "внедорожник 5 дв.",
+        "id": 6
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

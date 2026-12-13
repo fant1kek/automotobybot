@@ -1,0 +1,42 @@
+[
+  {
+    "name": "CE",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 797,
+    "yearFrom": 1993,
+    "yearTo": 1997,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "CB",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 798,
+    "yearFrom": 1989,
+    "yearTo": 1993,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

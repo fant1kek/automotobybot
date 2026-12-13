@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Bars",
+    "id": 4226,
+    "slug": "bars"
+  },
+  {
+    "name": "Bird",
+    "id": 4227,
+    "slug": "bird"
+  },
+  {
+    "name": "Bravo",
+    "id": 4228,
+    "slug": "bravo"
+  },
+  {
+    "name": "Bullet",
+    "id": 4229,
+    "slug": "bullet"
+  },
+  {
+    "name": "Dragon",
+    "id": 4230,
+    "slug": "dragon"
+  },
+  {
+    "name": "Eagle",
+    "id": 4231,
+    "slug": "eagle"
+  },
+  {
+    "name": "Flame",
+    "id": 4232,
+    "slug": "flame"
+  },
+  {
+    "name": "Leopard",
+    "id": 4233,
+    "slug": "leopard"
+  },
+  {
+    "name": "Matador",
+    "id": 4234,
+    "slug": "matador"
+  },
+  {
+    "name": "Outman",
+    "id": 4235,
+    "slug": "outman"
+  },
+  {
+    "name": "Panda",
+    "id": 4236,
+    "slug": "panda"
+  },
+  {
+    "name": "Patrol",
+    "id": 4237,
+    "slug": "patrol"
+  },
+  {
+    "name": "Pony",
+    "id": 4238,
+    "slug": "pony"
+  },
+  {
+    "name": "Prime",
+    "id": 4239,
+    "slug": "prime"
+  },
+  {
+    "name": "Puma",
+    "id": 4240,
+    "slug": "puma"
+  },
+  {
+    "name": "Quest",
+    "id": 4241,
+    "slug": "quest"
+  },
+  {
+    "name": "Ranger",
+    "id": 4242,
+    "slug": "ranger"
+  },
+  {
+    "name": "Rio",
+    "id": 4243,
+    "slug": "rio"
+  },
+  {
+    "name": "Simple",
+    "id": 4244,
+    "slug": "simple"
+  },
+  {
+    "name": "Solo",
+    "id": 5434,
+    "slug": "solo"
+  },
+  {
+    "name": "Vista",
+    "id": 4245,
+    "slug": "vista"
+  },
+  {
+    "name": "Wolf",
+    "id": 4246,
+    "slug": "wolf"
+  }
+]

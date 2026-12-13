@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Blatino",
+    "id": 3270,
+    "slug": "blatino"
+  },
+  {
+    "name": "Elite",
+    "id": 3271,
+    "slug": "elite"
+  },
+  {
+    "name": "Enduro",
+    "id": 3272,
+    "slug": "enduro"
+  },
+  {
+    "name": "Funky",
+    "id": 3273,
+    "slug": "funky"
+  },
+  {
+    "name": "Minibike",
+    "id": 3274,
+    "slug": "minibike"
+  },
+  {
+    "name": "Minimotard",
+    "id": 3275,
+    "slug": "minimotard"
+  },
+  {
+    "name": "Motard",
+    "id": 3276,
+    "slug": "motard"
+  },
+  {
+    "name": "Origami",
+    "id": 3277,
+    "slug": "origami"
+  },
+  {
+    "name": "Style",
+    "id": 3278,
+    "slug": "style"
+  }
+]

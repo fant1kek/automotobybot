@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Defender",
+    "id": 585,
+    "slug": "defender"
+  },
+  {
+    "name": "Discovery",
+    "id": 586,
+    "slug": "discovery"
+  },
+  {
+    "name": "Discovery Sport",
+    "id": 5509,
+    "slug": "discovery-sport"
+  },
+  {
+    "name": "Freelander",
+    "id": 587,
+    "slug": "freelander"
+  },
+  {
+    "name": "Range Rover",
+    "id": 588,
+    "slug": "range-rover"
+  },
+  {
+    "name": "Range Rover Evoque",
+    "id": 2429,
+    "slug": "range-rover-evoque"
+  },
+  {
+    "name": "Range Rover Sport",
+    "id": 2026,
+    "slug": "range-rover-sport"
+  },
+  {
+    "name": "Range Rover Velar",
+    "id": 5829,
+    "slug": "range-rover-velar"
+  }
+]

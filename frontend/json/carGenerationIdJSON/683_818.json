@@ -1,0 +1,22 @@
+[
+  {
+    "name": "W414",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1437,
+    "yearFrom": 2001,
+    "yearTo": 2005,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

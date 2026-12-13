@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Dingo",
+    "id": 3750,
+    "slug": "dingo"
+  },
+  {
+    "name": "Falcon",
+    "id": 3751,
+    "slug": "falcon"
+  },
+  {
+    "name": "Gator",
+    "id": 3752,
+    "slug": "gator"
+  },
+  {
+    "name": "Jaguar",
+    "id": 3753,
+    "slug": "jaguar"
+  },
+  {
+    "name": "Lacosta",
+    "id": 3754,
+    "slug": "lacosta"
+  },
+  {
+    "name": "Mammoth",
+    "id": 3755,
+    "slug": "mammoth"
+  },
+  {
+    "name": "Wombat",
+    "id": 3756,
+    "slug": "wombat"
+  }
+]

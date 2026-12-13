@@ -1,0 +1,42 @@
+[
+  {
+    "name": "BLAZER 250",
+    "id": 10921,
+    "slug": "blazer-250"
+  },
+  {
+    "name": "DARTER",
+    "id": 11136,
+    "slug": "darter"
+  },
+  {
+    "name": "NIMBLER",
+    "id": 11137,
+    "slug": "nimbler"
+  },
+  {
+    "name": "Outlaw",
+    "id": 11139,
+    "slug": "outlaw"
+  },
+  {
+    "name": "Prime",
+    "id": 11138,
+    "slug": "prime"
+  },
+  {
+    "name": "Strider 450",
+    "id": 10919,
+    "slug": "strider-450"
+  },
+  {
+    "name": "TREKKER 300",
+    "id": 10920,
+    "slug": "trekker-300"
+  },
+  {
+    "name": "VIGOR 150",
+    "id": 10922,
+    "slug": "vigor-150"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "name": "GT-X9",
+    "id": 11276,
+    "slug": "gt-x9"
+  },
+  {
+    "name": "SMD",
+    "id": 5820,
+    "slug": "smd"
+  },
+  {
+    "name": "Wild Wheel 3000w",
+    "id": 5842,
+    "slug": "wild-wheel-3000w"
+  },
+  {
+    "name": "X1 mini",
+    "id": 10067,
+    "slug": "x1-mini"
+  },
+  {
+    "name": "X1 Pro",
+    "id": 10339,
+    "slug": "x1-pro"
+  },
+  {
+    "name": "X11",
+    "id": 10070,
+    "slug": "x-11"
+  },
+  {
+    "name": "X2",
+    "id": 10411,
+    "slug": "x2"
+  },
+  {
+    "name": "X2 PRO",
+    "id": 10068,
+    "slug": "x2-pro"
+  },
+  {
+    "name": "X4",
+    "id": 10439,
+    "slug": "x4"
+  },
+  {
+    "name": "X7",
+    "id": 10188,
+    "slug": "x7"
+  },
+  {
+    "name": "X7 PRO",
+    "id": 10069,
+    "slug": "x7-pro"
+  },
+  {
+    "name": "Е1",
+    "id": 10232,
+    "slug": "e1"
+  },
+  {
+    "name": "Е3",
+    "id": 10480,
+    "slug": "e3"
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "name": "1 серия",
+    "id": 5860,
+    "slug": "1-seriya"
+  },
+  {
+    "name": "1M",
+    "id": 2497,
+    "slug": "1m"
+  },
+  {
+    "name": "2 серия",
+    "id": 2575,
+    "slug": "2-seriya"
+  },
+  {
+    "name": "2 серия Active Tourer",
+    "id": 5861,
+    "slug": "2-seriya-active-tourer"
+  },
+  {
+    "name": "2 серия Gran Tourer",
+    "id": 5862,
+    "slug": "2-seriya-gran-tourer"
+  },
+  {
+    "name": "2000 C/CS",
+    "id": 10445,
+    "slug": "2000-c-cs"
+  },
+  {
+    "name": "3 серия",
+    "id": 5863,
+    "slug": "3-seriya"
+  },
+  {
+    "name": "340 Baumaster",
+    "id": 5974,
+    "slug": "340-baumaster"
+  },
+  {
+    "name": "4 серия",
+    "id": 2496,
+    "slug": "4-seriya"
+  },
+  {
+    "name": "5 серия",
+    "id": 5865,
+    "slug": "5-seriya"
+  },
+  {
+    "name": "6 серия",
+    "id": 83,
+    "slug": "6-seriya"
+  },
+  {
+    "name": "7 серия",
+    "id": 5866,
+    "slug": "7-seriya"
+  },
+  {
+    "name": "8 серия",
+    "id": 1635,
+    "slug": "8-seriya"
+  },
+  {
+    "name": "i3",
+    "id": 2691,
+    "slug": "i3"
+  },
+  {
+    "name": "i4",
+    "id": 10243,
+    "slug": "i4"
+  },
+  {
+    "name": "i5",
+    "id": 10581,
+    "slug": "i5"
+  },
+  {
+    "name": "i7",
+    "id": 10473,
+    "slug": "i7"
+  },
+  {
+    "name": "i8",
+    "id": 2596,
+    "slug": "i8"
+  },
+  {
+    "name": "iX",
+    "id": 10124,
+    "slug": "ix"
+  },
+  {
+    "name": "iX1",
+    "id": 10524,
+    "slug": "ix1"
+  },
+  {
+    "name": "iX3",
+    "id": 10139,
+    "slug": "ix3"
+  },
+  {
+    "name": "M2",
+    "id": 5769,
+    "slug": "m2"
+  },
+  {
+    "name": "M3",
+    "id": 52,
+    "slug": "m3"
+  },
+  {
+    "name": "M4",
+    "id": 5469,
+    "slug": "m4"
+  },
+  {
+    "name": "M5",
+    "id": 81,
+    "slug": "m5"
+  },
+  {
+    "name": "M6",
+    "id": 2430,
+    "slug": "m6"
+  },
+  {
+    "name": "M8",
+    "id": 10073,
+    "slug": "m8"
+  },
+  {
+    "name": "X1",
+    "id": 2207,
+    "slug": "x1"
+  },
+  {
+    "name": "X2",
+    "id": 5841,
+    "slug": "x2"
+  },
+  {
+    "name": "X3",
+    "id": 1661,
+    "slug": "x3"
+  },
+  {
+    "name": "X3M",
+    "id": 10204,
+    "slug": "x3m"
+  },
+  {
+    "name": "X4",
+    "id": 2563,
+    "slug": "x4"
+  },
+  {
+    "name": "X4M",
+    "id": 5984,
+    "slug": "x4m"
+  },
+  {
+    "name": "X5",
+    "id": 5867,
+    "slug": "x5"
+  },
+  {
+    "name": "X5M",
+    "id": 5873,
+    "slug": "x5m"
+  },
+  {
+    "name": "X6",
+    "id": 1946,
+    "slug": "x6"
+  },
+  {
+    "name": "X6M",
+    "id": 5874,
+    "slug": "x6m"
+  },
+  {
+    "name": "X7",
+    "id": 5965,
+    "slug": "x7"
+  },
+  {
+    "name": "XM",
+    "id": 10328,
+    "slug": "xm"
+  },
+  {
+    "name": "Z1",
+    "id": 5868,
+    "slug": "z1"
+  },
+  {
+    "name": "Z3",
+    "id": 5870,
+    "slug": "z3"
+  },
+  {
+    "name": "Z3M",
+    "id": 5875,
+    "slug": "z3m"
+  },
+  {
+    "name": "Z4",
+    "id": 5871,
+    "slug": "z4"
+  },
+  {
+    "name": "Z4M",
+    "id": 5876,
+    "slug": "z4m"
+  },
+  {
+    "name": "Z8",
+    "id": 5872,
+    "slug": "z8"
+  }
+]

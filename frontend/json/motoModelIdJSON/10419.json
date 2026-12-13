@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Bandit CB300F",
+    "id": 10458,
+    "slug": "bandit-cb300f"
+  },
+  {
+    "name": "Bandit CB300RL",
+    "id": 10747,
+    "slug": "bandit-cb300rl"
+  },
+  {
+    "name": "Bandit PR300",
+    "id": 10459,
+    "slug": "bandit-pr300"
+  },
+  {
+    "name": "Bandit YB300R",
+    "id": 10691,
+    "slug": "bandit-yb300r"
+  },
+  {
+    "name": "Fury CB300RL",
+    "id": 10533,
+    "slug": "fury-cb300rl"
+  },
+  {
+    "name": "Fury MT250",
+    "id": 10534,
+    "slug": "fury-mt250"
+  },
+  {
+    "name": "Fury NB300",
+    "id": 10535,
+    "slug": "fury-nb300"
+  },
+  {
+    "name": "Fury PR300",
+    "id": 11218,
+    "slug": "fury-pr300"
+  },
+  {
+    "name": "Fury YB300H",
+    "id": 11220,
+    "slug": "fury-yb300h"
+  },
+  {
+    "name": "Fury YB300S",
+    "id": 11219,
+    "slug": "fury-yb300s"
+  },
+  {
+    "name": "Maniac CB250D",
+    "id": 10530,
+    "slug": "maniac-cb250d"
+  },
+  {
+    "name": "Maniac CB300F",
+    "id": 10420,
+    "slug": "maniac-cb300f"
+  },
+  {
+    "name": "Maniac PR300",
+    "id": 10421,
+    "slug": "maniac-pr300"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Cygnet",
+    "id": 5547,
+    "slug": "cygnet"
+  },
+  {
+    "name": "DB11",
+    "id": 10943,
+    "slug": "db11"
+  },
+  {
+    "name": "DB7",
+    "id": 2326,
+    "slug": "db7"
+  },
+  {
+    "name": "DB9",
+    "id": 2327,
+    "slug": "db9"
+  },
+  {
+    "name": "DBS",
+    "id": 2328,
+    "slug": "dbs"
+  },
+  {
+    "name": "DBX",
+    "id": 10846,
+    "slug": "dbx"
+  },
+  {
+    "name": "Rapide",
+    "id": 2330,
+    "slug": "rapide"
+  },
+  {
+    "name": "V12 Vantage",
+    "id": 2331,
+    "slug": "v12-vantage"
+  },
+  {
+    "name": "V8 Vantage",
+    "id": 2332,
+    "slug": "v8-vantage"
+  },
+  {
+    "name": "Virage",
+    "id": 5548,
+    "slug": "virage"
+  }
+]

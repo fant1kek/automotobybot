@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Battle Green",
+    "id": 4156,
+    "slug": "battle-green"
+  },
+  {
+    "name": "Bear 650",
+    "id": 10984,
+    "slug": "bear-650"
+  },
+  {
+    "name": "Bullet",
+    "id": 4157,
+    "slug": "bullet"
+  },
+  {
+    "name": "Classic",
+    "id": 4158,
+    "slug": "classic"
+  },
+  {
+    "name": "Continental",
+    "id": 4159,
+    "slug": "continental"
+  },
+  {
+    "name": "Desert",
+    "id": 4160,
+    "slug": "desert"
+  },
+  {
+    "name": "Fury",
+    "id": 4161,
+    "slug": "fury"
+  },
+  {
+    "name": "Guerrilla 450",
+    "id": 10981,
+    "slug": "guerrilla-450"
+  },
+  {
+    "name": "Himalayan",
+    "id": 5841,
+    "slug": "himalayan"
+  },
+  {
+    "name": "Hunter 350",
+    "id": 10692,
+    "slug": "hunter-350"
+  },
+  {
+    "name": "Interceptor 650",
+    "id": 10047,
+    "slug": "interceptor-650"
+  },
+  {
+    "name": "Meteor 350",
+    "id": 10980,
+    "slug": "meteor-350"
+  },
+  {
+    "name": "Shotgun 650",
+    "id": 10982,
+    "slug": "shotgun-650"
+  },
+  {
+    "name": "Super Meteor 650",
+    "id": 10983,
+    "slug": "super-meteor-650"
+  },
+  {
+    "name": "Trial",
+    "id": 4162,
+    "slug": "trial"
+  }
+]

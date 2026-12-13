@@ -1,0 +1,62 @@
+[
+  {
+    "name": "III (M12)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4020,
+    "yearFrom": 1998,
+    "yearTo": 2004,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II (M11)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1766,
+    "yearFrom": 1988,
+    "yearTo": 1998,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I (M10)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 4019,
+    "yearFrom": 1982,
+    "yearTo": 1988,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

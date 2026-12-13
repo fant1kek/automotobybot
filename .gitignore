@@ -14,3 +14,12 @@ npm-debug.log*
 .idea/
 .DS_Store
 Thumbs.db
+
+# Kilo Code / AI agents artifacts
+.kilocode/
+.kilo/
+.kilocoderules
+.roo/
+.roomodes
+*.bak
+*.tmp

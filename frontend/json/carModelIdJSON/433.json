@@ -1,0 +1,337 @@
+[
+  {
+    "name": "Accent",
+    "id": 434,
+    "slug": "accent"
+  },
+  {
+    "name": "Atos",
+    "id": 435,
+    "slug": "atos"
+  },
+  {
+    "name": "Avante",
+    "id": 5217,
+    "slug": "avante"
+  },
+  {
+    "name": "Bayon",
+    "id": 10264,
+    "slug": "bayon"
+  },
+  {
+    "name": "Casper",
+    "id": 10980,
+    "slug": "casper"
+  },
+  {
+    "name": "Centennial",
+    "id": 5816,
+    "slug": "centennial"
+  },
+  {
+    "name": "Coupe",
+    "id": 437,
+    "slug": "coupe"
+  },
+  {
+    "name": "Creta",
+    "id": 5384,
+    "slug": "creta"
+  },
+  {
+    "name": "Custin",
+    "id": 10739,
+    "slug": "custin"
+  },
+  {
+    "name": "Custo",
+    "id": 10897,
+    "slug": "custo"
+  },
+  {
+    "name": "Dynasty",
+    "id": 438,
+    "slug": "dynasty"
+  },
+  {
+    "name": "Elantra",
+    "id": 439,
+    "slug": "elantra"
+  },
+  {
+    "name": "Elantra N",
+    "id": 10789,
+    "slug": "elantra-n"
+  },
+  {
+    "name": "Encino",
+    "id": 10317,
+    "slug": "encino"
+  },
+  {
+    "name": "Entourage",
+    "id": 10983,
+    "slug": "entourage"
+  },
+  {
+    "name": "Equus",
+    "id": 2185,
+    "slug": "equus"
+  },
+  {
+    "name": "Excel",
+    "id": 440,
+    "slug": "excel"
+  },
+  {
+    "name": "Galloper",
+    "id": 441,
+    "slug": "galloper"
+  },
+  {
+    "name": "Genesis",
+    "id": 2186,
+    "slug": "genesis"
+  },
+  {
+    "name": "Genesis coupe",
+    "id": 5930,
+    "slug": "genesis-coupe"
+  },
+  {
+    "name": "Getz",
+    "id": 442,
+    "slug": "getz"
+  },
+  {
+    "name": "Grace",
+    "id": 443,
+    "slug": "grace"
+  },
+  {
+    "name": "Grand Santa Fe",
+    "id": 5613,
+    "slug": "grand-santa-fe"
+  },
+  {
+    "name": "Grand Starex",
+    "id": 6009,
+    "slug": "grand-starex"
+  },
+  {
+    "name": "Grandeur",
+    "id": 2021,
+    "slug": "grandeur"
+  },
+  {
+    "name": "H-1(Starex)",
+    "id": 445,
+    "slug": "h-1-starex"
+  },
+  {
+    "name": "H100",
+    "id": 446,
+    "slug": "h100"
+  },
+  {
+    "name": "H200",
+    "id": 6007,
+    "slug": "h200"
+  },
+  {
+    "name": "i10",
+    "id": 2309,
+    "slug": "i10"
+  },
+  {
+    "name": "i20",
+    "id": 2201,
+    "slug": "i20"
+  },
+  {
+    "name": "i30",
+    "id": 2020,
+    "slug": "i30"
+  },
+  {
+    "name": "i40",
+    "id": 2414,
+    "slug": "i40"
+  },
+  {
+    "name": "Ioniq",
+    "id": 6016,
+    "slug": "ioniq"
+  },
+  {
+    "name": "Ioniq 5",
+    "id": 10430,
+    "slug": "ioniq-5"
+  },
+  {
+    "name": "Ioniq 5 N",
+    "id": 10431,
+    "slug": "ioniq-5-n"
+  },
+  {
+    "name": "Ioniq 6",
+    "id": 10432,
+    "slug": "ioniq-6"
+  },
+  {
+    "name": "ix20",
+    "id": 2391,
+    "slug": "ix20"
+  },
+  {
+    "name": "ix25",
+    "id": 10890,
+    "slug": "ix25"
+  },
+  {
+    "name": "ix35",
+    "id": 2268,
+    "slug": "ix35"
+  },
+  {
+    "name": "ix55",
+    "id": 2415,
+    "slug": "ix55"
+  },
+  {
+    "name": "Kona",
+    "id": 5994,
+    "slug": "kona"
+  },
+  {
+    "name": "Kona N",
+    "id": 10664,
+    "slug": "kona-n"
+  },
+  {
+    "name": "Lafesta",
+    "id": 10654,
+    "slug": "lafesta"
+  },
+  {
+    "name": "Lantra",
+    "id": 447,
+    "slug": "lantra"
+  },
+  {
+    "name": "Marcia",
+    "id": 448,
+    "slug": "marcia"
+  },
+  {
+    "name": "Matrix",
+    "id": 449,
+    "slug": "matrix"
+  },
+  {
+    "name": "Mufasa",
+    "id": 10771,
+    "slug": "mufasa"
+  },
+  {
+    "name": "Palisade",
+    "id": 10047,
+    "slug": "palisade"
+  },
+  {
+    "name": "Pony",
+    "id": 450,
+    "slug": "pony"
+  },
+  {
+    "name": "S Coupe",
+    "id": 452,
+    "slug": "s-coupe"
+  },
+  {
+    "name": "Santa Cruz",
+    "id": 10215,
+    "slug": "santa-cruz"
+  },
+  {
+    "name": "Santa Fe",
+    "id": 453,
+    "slug": "santa-fe"
+  },
+  {
+    "name": "Santamo",
+    "id": 454,
+    "slug": "santamo"
+  },
+  {
+    "name": "Solaris",
+    "id": 2336,
+    "slug": "solaris"
+  },
+  {
+    "name": "Sonata",
+    "id": 455,
+    "slug": "sonata"
+  },
+  {
+    "name": "Staria",
+    "id": 10212,
+    "slug": "staria"
+  },
+  {
+    "name": "Stellar",
+    "id": 456,
+    "slug": "stellar"
+  },
+  {
+    "name": "Terracan",
+    "id": 457,
+    "slug": "terracan"
+  },
+  {
+    "name": "Tiburon",
+    "id": 458,
+    "slug": "tiburon"
+  },
+  {
+    "name": "Trajet",
+    "id": 459,
+    "slug": "trajet"
+  },
+  {
+    "name": "Tucson",
+    "id": 1638,
+    "slug": "tucson"
+  },
+  {
+    "name": "Tuscani",
+    "id": 5530,
+    "slug": "tuscani"
+  },
+  {
+    "name": "Veloster",
+    "id": 2390,
+    "slug": "veloster"
+  },
+  {
+    "name": "Veloster N",
+    "id": 10678,
+    "slug": "veloster-n"
+  },
+  {
+    "name": "Venue",
+    "id": 10310,
+    "slug": "venue"
+  },
+  {
+    "name": "Veracruz",
+    "id": 1931,
+    "slug": "veracruz"
+  },
+  {
+    "name": "XG",
+    "id": 460,
+    "slug": "xg"
+  }
+]

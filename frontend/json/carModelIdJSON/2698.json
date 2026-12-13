@@ -1,0 +1,42 @@
+[
+  {
+    "name": "FR-S",
+    "id": 2699,
+    "slug": "fr-s"
+  },
+  {
+    "name": "iA",
+    "id": 2700,
+    "slug": "ia"
+  },
+  {
+    "name": "iM",
+    "id": 2701,
+    "slug": "im"
+  },
+  {
+    "name": "iQ",
+    "id": 2702,
+    "slug": "iq"
+  },
+  {
+    "name": "tC",
+    "id": 2703,
+    "slug": "tc"
+  },
+  {
+    "name": "xA",
+    "id": 2704,
+    "slug": "xa"
+  },
+  {
+    "name": "xB",
+    "id": 2705,
+    "slug": "xb"
+  },
+  {
+    "name": "xD",
+    "id": 2706,
+    "slug": "xd"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "name": "EN",
+    "id": 4361,
+    "slug": "en"
+  },
+  {
+    "name": "MX",
+    "id": 4362,
+    "slug": "mx"
+  },
+  {
+    "name": "SMM",
+    "id": 4363,
+    "slug": "smm"
+  },
+  {
+    "name": "SMR",
+    "id": 4364,
+    "slug": "smr"
+  },
+  {
+    "name": "SMX",
+    "id": 4365,
+    "slug": "smx"
+  }
+]

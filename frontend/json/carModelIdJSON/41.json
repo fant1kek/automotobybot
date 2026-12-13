@@ -1,0 +1,362 @@
+[
+  {
+    "name": "Alero",
+    "id": 121,
+    "slug": "alero"
+  },
+  {
+    "name": "Astro",
+    "id": 122,
+    "slug": "astro"
+  },
+  {
+    "name": "Avalanche",
+    "id": 1673,
+    "slug": "avalanche"
+  },
+  {
+    "name": "Aveo",
+    "id": 1565,
+    "slug": "aveo"
+  },
+  {
+    "name": "Beretta",
+    "id": 123,
+    "slug": "beretta"
+  },
+  {
+    "name": "Blazer",
+    "id": 124,
+    "slug": "blazer"
+  },
+  {
+    "name": "Blazer EV",
+    "id": 10910,
+    "slug": "blazer-ev"
+  },
+  {
+    "name": "Bolt",
+    "id": 5986,
+    "slug": "bolt"
+  },
+  {
+    "name": "Bolt EUV",
+    "id": 10352,
+    "slug": "bolt-euv"
+  },
+  {
+    "name": "C/K",
+    "id": 125,
+    "slug": "c-k"
+  },
+  {
+    "name": "Camaro",
+    "id": 126,
+    "slug": "camaro"
+  },
+  {
+    "name": "Caprice",
+    "id": 127,
+    "slug": "caprice"
+  },
+  {
+    "name": "Captiva",
+    "id": 2008,
+    "slug": "captiva"
+  },
+  {
+    "name": "Captiva Sport",
+    "id": 10629,
+    "slug": "captiva-sport"
+  },
+  {
+    "name": "Cavalier",
+    "id": 128,
+    "slug": "cavalier"
+  },
+  {
+    "name": "Celebrity",
+    "id": 129,
+    "slug": "celebrity"
+  },
+  {
+    "name": "City Express",
+    "id": 10029,
+    "slug": "city-express"
+  },
+  {
+    "name": "Cobalt",
+    "id": 1941,
+    "slug": "cobalt"
+  },
+  {
+    "name": "Cobalt SS",
+    "id": 10753,
+    "slug": "cobalt-ss"
+  },
+  {
+    "name": "Colorado",
+    "id": 2648,
+    "slug": "colorado"
+  },
+  {
+    "name": "Corsica",
+    "id": 130,
+    "slug": "corsica"
+  },
+  {
+    "name": "Corvair",
+    "id": 10977,
+    "slug": "corvair"
+  },
+  {
+    "name": "Corvette",
+    "id": 131,
+    "slug": "corvette"
+  },
+  {
+    "name": "Cruze",
+    "id": 2264,
+    "slug": "cruze"
+  },
+  {
+    "name": "Epica",
+    "id": 1970,
+    "slug": "epica"
+  },
+  {
+    "name": "Equinox",
+    "id": 1596,
+    "slug": "equinox"
+  },
+  {
+    "name": "Equinox EV",
+    "id": 10957,
+    "slug": "equinox-ev"
+  },
+  {
+    "name": "Evanda",
+    "id": 5185,
+    "slug": "evanda"
+  },
+  {
+    "name": "Express",
+    "id": 132,
+    "slug": "express"
+  },
+  {
+    "name": "Geo Storm",
+    "id": 133,
+    "slug": "geo-storm"
+  },
+  {
+    "name": "HHR",
+    "id": 1765,
+    "slug": "hhr"
+  },
+  {
+    "name": "Impala",
+    "id": 134,
+    "slug": "impala"
+  },
+  {
+    "name": "Kalos",
+    "id": 5258,
+    "slug": "kalos"
+  },
+  {
+    "name": "Lacetti",
+    "id": 1936,
+    "slug": "lacetti"
+  },
+  {
+    "name": "Lanos",
+    "id": 1967,
+    "slug": "lanos"
+  },
+  {
+    "name": "Lumina",
+    "id": 135,
+    "slug": "lumina"
+  },
+  {
+    "name": "Lumina APV",
+    "id": 5786,
+    "slug": "lumina-apv"
+  },
+  {
+    "name": "Malibu",
+    "id": 136,
+    "slug": "malibu"
+  },
+  {
+    "name": "Matiz",
+    "id": 5150,
+    "slug": "matiz"
+  },
+  {
+    "name": "Menlo",
+    "id": 10340,
+    "slug": "menlo"
+  },
+  {
+    "name": "Metro",
+    "id": 137,
+    "slug": "metro"
+  },
+  {
+    "name": "Monte Carlo",
+    "id": 138,
+    "slug": "monte-carlo"
+  },
+  {
+    "name": "Monza",
+    "id": 10274,
+    "slug": "monza"
+  },
+  {
+    "name": "Nexia",
+    "id": 10900,
+    "slug": "nexia"
+  },
+  {
+    "name": "Niva",
+    "id": 139,
+    "slug": "niva"
+  },
+  {
+    "name": "Nova",
+    "id": 140,
+    "slug": "nova"
+  },
+  {
+    "name": "Nubira",
+    "id": 2208,
+    "slug": "nubira"
+  },
+  {
+    "name": "Onix",
+    "id": 10380,
+    "slug": "onix"
+  },
+  {
+    "name": "Orlando",
+    "id": 2265,
+    "slug": "orlando"
+  },
+  {
+    "name": "Prizm",
+    "id": 141,
+    "slug": "prizm"
+  },
+  {
+    "name": "Rezzo",
+    "id": 2007,
+    "slug": "rezzo"
+  },
+  {
+    "name": "S-10",
+    "id": 5471,
+    "slug": "s-10"
+  },
+  {
+    "name": "Seeker ",
+    "id": 11007,
+    "slug": "seeker"
+  },
+  {
+    "name": "Silverado",
+    "id": 5385,
+    "slug": "silverado"
+  },
+  {
+    "name": "Sonic",
+    "id": 10059,
+    "slug": "sonic"
+  },
+  {
+    "name": "Spark",
+    "id": 2006,
+    "slug": "spark"
+  },
+  {
+    "name": "Sprint",
+    "id": 145,
+    "slug": "sprint"
+  },
+  {
+    "name": "SSR",
+    "id": 5559,
+    "slug": "ssr"
+  },
+  {
+    "name": "Suburban",
+    "id": 146,
+    "slug": "suburban"
+  },
+  {
+    "name": "Tacuma",
+    "id": 2694,
+    "slug": "tacuma"
+  },
+  {
+    "name": "Tahoe",
+    "id": 147,
+    "slug": "tahoe"
+  },
+  {
+    "name": "Tracker",
+    "id": 148,
+    "slug": "tracker"
+  },
+  {
+    "name": "TrailBlazer",
+    "id": 149,
+    "slug": "trailblazer"
+  },
+  {
+    "name": "Trans Sport",
+    "id": 150,
+    "slug": "trans-sport"
+  },
+  {
+    "name": "Traverse",
+    "id": 5953,
+    "slug": "traverse"
+  },
+  {
+    "name": "Trax",
+    "id": 2594,
+    "slug": "trax"
+  },
+  {
+    "name": "Uplander",
+    "id": 2076,
+    "slug": "uplander"
+  },
+  {
+    "name": "Van",
+    "id": 151,
+    "slug": "van"
+  },
+  {
+    "name": "Venture",
+    "id": 152,
+    "slug": "venture"
+  },
+  {
+    "name": "Viva",
+    "id": 5561,
+    "slug": "viva"
+  },
+  {
+    "name": "Volt",
+    "id": 2524,
+    "slug": "volt"
+  },
+  {
+    "name": "Zafira",
+    "id": 154,
+    "slug": "zafira"
+  }
+]

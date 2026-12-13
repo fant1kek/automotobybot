@@ -1,0 +1,412 @@
+[
+  {
+    "name": "Aerostar",
+    "id": 331,
+    "slug": "aerostar"
+  },
+  {
+    "name": "Aspire",
+    "id": 332,
+    "slug": "aspire"
+  },
+  {
+    "name": "B-MAX",
+    "id": 2603,
+    "slug": "b-max"
+  },
+  {
+    "name": "Bronco",
+    "id": 333,
+    "slug": "bronco"
+  },
+  {
+    "name": "Bronco Raptor",
+    "id": 10356,
+    "slug": "bronco-raptor"
+  },
+  {
+    "name": "Bronco Sport",
+    "id": 10105,
+    "slug": "bronco-sport"
+  },
+  {
+    "name": "C-MAX",
+    "id": 1747,
+    "slug": "c-max"
+  },
+  {
+    "name": "Capri",
+    "id": 334,
+    "slug": "capri"
+  },
+  {
+    "name": "Consul",
+    "id": 5172,
+    "slug": "consul"
+  },
+  {
+    "name": "Contour",
+    "id": 336,
+    "slug": "contour"
+  },
+  {
+    "name": "Cougar",
+    "id": 337,
+    "slug": "cougar"
+  },
+  {
+    "name": "Courier",
+    "id": 1559,
+    "slug": "courier"
+  },
+  {
+    "name": "Crown Victoria",
+    "id": 338,
+    "slug": "crown-victoria"
+  },
+  {
+    "name": "Econoline",
+    "id": 339,
+    "slug": "econoline"
+  },
+  {
+    "name": "Econovan",
+    "id": 340,
+    "slug": "econovan"
+  },
+  {
+    "name": "EcoSport",
+    "id": 2642,
+    "slug": "ecosport"
+  },
+  {
+    "name": "Edge",
+    "id": 2079,
+    "slug": "edge"
+  },
+  {
+    "name": "Equator",
+    "id": 10755,
+    "slug": "equator"
+  },
+  {
+    "name": "Equator Sport",
+    "id": 10783,
+    "slug": "equator-sport"
+  },
+  {
+    "name": "Escape",
+    "id": 341,
+    "slug": "escape"
+  },
+  {
+    "name": "Escort",
+    "id": 342,
+    "slug": "escort"
+  },
+  {
+    "name": "Escort (USA)",
+    "id": 10638,
+    "slug": "escort-usa"
+  },
+  {
+    "name": "Evos",
+    "id": 10969,
+    "slug": "evos"
+  },
+  {
+    "name": "Excursion",
+    "id": 343,
+    "slug": "excursion"
+  },
+  {
+    "name": "Expedition",
+    "id": 344,
+    "slug": "expedition"
+  },
+  {
+    "name": "Explorer",
+    "id": 345,
+    "slug": "explorer"
+  },
+  {
+    "name": "F-150",
+    "id": 346,
+    "slug": "f-150"
+  },
+  {
+    "name": "F-250",
+    "id": 2531,
+    "slug": "f-250"
+  },
+  {
+    "name": "F-350",
+    "id": 347,
+    "slug": "f-350"
+  },
+  {
+    "name": "Fairlane",
+    "id": 10719,
+    "slug": "fairlane"
+  },
+  {
+    "name": "Festiva",
+    "id": 5601,
+    "slug": "festiva"
+  },
+  {
+    "name": "Fiesta",
+    "id": 348,
+    "slug": "fiesta"
+  },
+  {
+    "name": "Fiesta Active",
+    "id": 10829,
+    "slug": "fiesta-active"
+  },
+  {
+    "name": "Fiesta ST",
+    "id": 10230,
+    "slug": "fiesta-st"
+  },
+  {
+    "name": "Five Hundred",
+    "id": 1985,
+    "slug": "five-hundred"
+  },
+  {
+    "name": "Flex",
+    "id": 2176,
+    "slug": "flex"
+  },
+  {
+    "name": "Focus",
+    "id": 349,
+    "slug": "focus"
+  },
+  {
+    "name": "Focus Active",
+    "id": 10582,
+    "slug": "focus-active"
+  },
+  {
+    "name": "Focus RS",
+    "id": 10375,
+    "slug": "focus-rs"
+  },
+  {
+    "name": "Focus ST",
+    "id": 5922,
+    "slug": "focus-st"
+  },
+  {
+    "name": "Freestar",
+    "id": 2271,
+    "slug": "freestar"
+  },
+  {
+    "name": "Freestyle",
+    "id": 1914,
+    "slug": "freestyle"
+  },
+  {
+    "name": "Fusion",
+    "id": 1716,
+    "slug": "fusion"
+  },
+  {
+    "name": "Fusion USA",
+    "id": 5907,
+    "slug": "fusion-usa"
+  },
+  {
+    "name": "Galaxy",
+    "id": 350,
+    "slug": "galaxy"
+  },
+  {
+    "name": "Granada",
+    "id": 351,
+    "slug": "granada"
+  },
+  {
+    "name": "Grand C-Max",
+    "id": 5603,
+    "slug": "grand-c-max"
+  },
+  {
+    "name": "GT",
+    "id": 5602,
+    "slug": "gt"
+  },
+  {
+    "name": "Ka",
+    "id": 354,
+    "slug": "ka"
+  },
+  {
+    "name": "Ka Plus",
+    "id": 10220,
+    "slug": "ka-plus"
+  },
+  {
+    "name": "Kuga",
+    "id": 2209,
+    "slug": "kuga"
+  },
+  {
+    "name": "Laser",
+    "id": 355,
+    "slug": "laser"
+  },
+  {
+    "name": "LTD",
+    "id": 5604,
+    "slug": "ltd"
+  },
+  {
+    "name": "LTD Landau",
+    "id": 10409,
+    "slug": "ltd-landau"
+  },
+  {
+    "name": "Maverick",
+    "id": 356,
+    "slug": "maverick"
+  },
+  {
+    "name": "Mondeo",
+    "id": 358,
+    "slug": "mondeo"
+  },
+  {
+    "name": "Mondeo Sport",
+    "id": 10988,
+    "slug": "mondeo-sport"
+  },
+  {
+    "name": "Mustang",
+    "id": 359,
+    "slug": "mustang"
+  },
+  {
+    "name": "Mustang Mach-E",
+    "id": 10086,
+    "slug": "mustangmach-e"
+  },
+  {
+    "name": "Orion",
+    "id": 360,
+    "slug": "orion"
+  },
+  {
+    "name": "Probe",
+    "id": 361,
+    "slug": "probe"
+  },
+  {
+    "name": "Puma",
+    "id": 362,
+    "slug": "puma"
+  },
+  {
+    "name": "Puma ST",
+    "id": 10675,
+    "slug": "puma-st"
+  },
+  {
+    "name": "Ranger",
+    "id": 363,
+    "slug": "ranger"
+  },
+  {
+    "name": "S-MAX",
+    "id": 1949,
+    "slug": "s-max"
+  },
+  {
+    "name": "Scorpio",
+    "id": 364,
+    "slug": "scorpio"
+  },
+  {
+    "name": "Sierra",
+    "id": 365,
+    "slug": "sierra"
+  },
+  {
+    "name": "Taunus",
+    "id": 366,
+    "slug": "taunus"
+  },
+  {
+    "name": "Taurus",
+    "id": 367,
+    "slug": "taurus"
+  },
+  {
+    "name": "Taurus X",
+    "id": 10121,
+    "slug": "taurus-x"
+  },
+  {
+    "name": "Tempo",
+    "id": 368,
+    "slug": "tempo"
+  },
+  {
+    "name": "Territory EV",
+    "id": 10098,
+    "slug": "territory-ev"
+  },
+  {
+    "name": "Thunderbird",
+    "id": 369,
+    "slug": "thunderbird"
+  },
+  {
+    "name": "Tourneo Connect",
+    "id": 5223,
+    "slug": "tourneo-connect"
+  },
+  {
+    "name": "Tourneo Courier",
+    "id": 5969,
+    "slug": "tourneo-courier"
+  },
+  {
+    "name": "Tourneo Custom",
+    "id": 5352,
+    "slug": "tourneo-custom"
+  },
+  {
+    "name": "Transit Connect",
+    "id": 5224,
+    "slug": "transit-connect"
+  },
+  {
+    "name": "Transit Courier",
+    "id": 10522,
+    "slug": "transit-courier"
+  },
+  {
+    "name": "Transit Custom",
+    "id": 5351,
+    "slug": "transit-custom"
+  },
+  {
+    "name": "Transit Tourneo",
+    "id": 6013,
+    "slug": "transit-tourneo"
+  },
+  {
+    "name": "V8",
+    "id": 5847,
+    "slug": "v8"
+  },
+  {
+    "name": "Windstar",
+    "id": 371,
+    "slug": "windstar"
+  }
+]

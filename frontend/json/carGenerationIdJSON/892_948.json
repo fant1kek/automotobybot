@@ -1,0 +1,62 @@
+[
+  {
+    "name": "III (PGF50)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1770,
+    "yearFrom": 2003,
+    "yearTo": 2010,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "II (HG50)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1771,
+    "yearFrom": 1990,
+    "yearTo": 2002,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I (H150)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1774,
+    "yearFrom": 1965,
+    "yearTo": 1990,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

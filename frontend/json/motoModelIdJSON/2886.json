@@ -1,0 +1,117 @@
+[
+  {
+    "name": "Alpha",
+    "id": 4683,
+    "slug": "alpha"
+  },
+  {
+    "name": "Apache",
+    "id": 4684,
+    "slug": "apache"
+  },
+  {
+    "name": "Cyclone",
+    "id": 4685,
+    "slug": "cyclone"
+  },
+  {
+    "name": "Delta",
+    "id": 4686,
+    "slug": "delta"
+  },
+  {
+    "name": "Flash",
+    "id": 4687,
+    "slug": "flash"
+  },
+  {
+    "name": "FX",
+    "id": 5568,
+    "slug": "fx"
+  },
+  {
+    "name": "Gust",
+    "id": 4688,
+    "slug": "gust"
+  },
+  {
+    "name": "Helper",
+    "id": 4689,
+    "slug": "helper"
+  },
+  {
+    "name": "Jazz",
+    "id": 4690,
+    "slug": "jazz"
+  },
+  {
+    "name": "Ninja",
+    "id": 4691,
+    "slug": "ninja"
+  },
+  {
+    "name": "Pegas",
+    "id": 4692,
+    "slug": "pegas"
+  },
+  {
+    "name": "Phantom",
+    "id": 4693,
+    "slug": "phantom"
+  },
+  {
+    "name": "Raptor",
+    "id": 5604,
+    "slug": "raptor"
+  },
+  {
+    "name": "Scorpion",
+    "id": 4694,
+    "slug": "scorpion"
+  },
+  {
+    "name": "Sky",
+    "id": 4695,
+    "slug": "sky"
+  },
+  {
+    "name": "Snowfox",
+    "id": 4696,
+    "slug": "snowfox"
+  },
+  {
+    "name": "Storm",
+    "id": 4697,
+    "slug": "storm"
+  },
+  {
+    "name": "Thunder",
+    "id": 4698,
+    "slug": "thunder"
+  },
+  {
+    "name": "Tornado",
+    "id": 4699,
+    "slug": "tornado"
+  },
+  {
+    "name": "Volcan",
+    "id": 4700,
+    "slug": "volcan"
+  },
+  {
+    "name": "Wind",
+    "id": 4701,
+    "slug": "wind"
+  },
+  {
+    "name": "ZR",
+    "id": 5244,
+    "slug": "zr"
+  },
+  {
+    "name": "ZX",
+    "id": 4702,
+    "slug": "zx"
+  }
+]

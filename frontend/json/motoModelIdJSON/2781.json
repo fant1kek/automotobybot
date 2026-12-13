@@ -1,0 +1,102 @@
+[
+  {
+    "name": "701 Enduro",
+    "id": 10180,
+    "slug": "701-enduro"
+  },
+  {
+    "name": "CR",
+    "id": 3599,
+    "slug": "cr"
+  },
+  {
+    "name": "FC",
+    "id": 10333,
+    "slug": "fc"
+  },
+  {
+    "name": "FE",
+    "id": 10136,
+    "slug": "fe"
+  },
+  {
+    "name": "Husky",
+    "id": 3600,
+    "slug": "husky"
+  },
+  {
+    "name": "Norden 901",
+    "id": 10178,
+    "slug": "norden-901"
+  },
+  {
+    "name": "Nuda",
+    "id": 5531,
+    "slug": "nuda"
+  },
+  {
+    "name": "SM",
+    "id": 3601,
+    "slug": "sm"
+  },
+  {
+    "name": "SMR",
+    "id": 3602,
+    "slug": "smr"
+  },
+  {
+    "name": "SMS",
+    "id": 3603,
+    "slug": "sms"
+  },
+  {
+    "name": "Svartpilen",
+    "id": 10022,
+    "slug": "svartpilen"
+  },
+  {
+    "name": "TC",
+    "id": 3604,
+    "slug": "tc"
+  },
+  {
+    "name": "TE",
+    "id": 3605,
+    "slug": "te"
+  },
+  {
+    "name": "TR",
+    "id": 10199,
+    "slug": "tr"
+  },
+  {
+    "name": "TX",
+    "id": 5848,
+    "slug": "tx"
+  },
+  {
+    "name": "TXC",
+    "id": 3606,
+    "slug": "txc"
+  },
+  {
+    "name": "Vitpilen",
+    "id": 5834,
+    "slug": "vitpilen"
+  },
+  {
+    "name": "WR",
+    "id": 3607,
+    "slug": "wr"
+  },
+  {
+    "name": "WRE",
+    "id": 3608,
+    "slug": "wre"
+  },
+  {
+    "name": "WRK",
+    "id": 3609,
+    "slug": "wrk"
+  }
+]

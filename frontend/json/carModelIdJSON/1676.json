@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Arnage",
+    "id": 1677,
+    "slug": "arnage"
+  },
+  {
+    "name": "Azure",
+    "id": 1678,
+    "slug": "azure"
+  },
+  {
+    "name": "Bentayga",
+    "id": 5342,
+    "slug": "bentayga"
+  },
+  {
+    "name": "Brooklands",
+    "id": 1679,
+    "slug": "brooklands"
+  },
+  {
+    "name": "Continental",
+    "id": 1680,
+    "slug": "continental"
+  },
+  {
+    "name": "Continental Flying Spur",
+    "id": 5549,
+    "slug": "continental-flying-spur"
+  },
+  {
+    "name": "Continental GT",
+    "id": 1681,
+    "slug": "continental-gt"
+  },
+  {
+    "name": "Flying Spur",
+    "id": 10349,
+    "slug": "flying-spur"
+  },
+  {
+    "name": "Mulsanne",
+    "id": 1682,
+    "slug": "mulsanne"
+  },
+  {
+    "name": "Turbo R",
+    "id": 1683,
+    "slug": "turbo-r"
+  }
+]

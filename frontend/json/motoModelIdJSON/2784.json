@@ -1,0 +1,177 @@
+[
+  {
+    "name": "110u",
+    "id": 3634,
+    "slug": "110u"
+  },
+  {
+    "name": "125u",
+    "id": 3635,
+    "slug": "125u"
+  },
+  {
+    "name": "150u",
+    "id": 3636,
+    "slug": "150u"
+  },
+  {
+    "name": "200u",
+    "id": 3637,
+    "slug": "200u"
+  },
+  {
+    "name": "250s",
+    "id": 3638,
+    "slug": "250s"
+  },
+  {
+    "name": "70u",
+    "id": 3633,
+    "slug": "70u"
+  },
+  {
+    "name": "ATV125",
+    "id": 10125,
+    "slug": "atv125"
+  },
+  {
+    "name": "ATV150",
+    "id": 5824,
+    "slug": "atv150"
+  },
+  {
+    "name": "ATV200",
+    "id": 10235,
+    "slug": "atv200"
+  },
+  {
+    "name": "ATV250",
+    "id": 5823,
+    "slug": "atv250"
+  },
+  {
+    "name": "BWS",
+    "id": 3639,
+    "slug": "bws"
+  },
+  {
+    "name": "Dingo",
+    "id": 3640,
+    "slug": "dingo"
+  },
+  {
+    "name": "Garpia",
+    "id": 3641,
+    "slug": "garpia"
+  },
+  {
+    "name": "GR",
+    "id": 3642,
+    "slug": "gr"
+  },
+  {
+    "name": "Grace",
+    "id": 3643,
+    "slug": "grace"
+  },
+  {
+    "name": "GS",
+    "id": 3644,
+    "slug": "gs"
+  },
+  {
+    "name": "Intruder",
+    "id": 3645,
+    "slug": "intruder"
+  },
+  {
+    "name": "INTRUDER 200",
+    "id": 10387,
+    "slug": "intruder-200"
+  },
+  {
+    "name": "Irokez",
+    "id": 3646,
+    "slug": "irokez"
+  },
+  {
+    "name": "LX",
+    "id": 3647,
+    "slug": "lx"
+  },
+  {
+    "name": "Nirvana",
+    "id": 3648,
+    "slug": "nirvana"
+  },
+  {
+    "name": "RZR",
+    "id": 3649,
+    "slug": "rzr"
+  },
+  {
+    "name": "SF150L",
+    "id": 11061,
+    "slug": "sf150l"
+  },
+  {
+    "name": "SF200L",
+    "id": 11062,
+    "slug": "sf200l"
+  },
+  {
+    "name": "SF200SL Superlong",
+    "id": 11064,
+    "slug": "sf200sl-superlong"
+  },
+  {
+    "name": "TTR",
+    "id": 3650,
+    "slug": "ttr"
+  },
+  {
+    "name": "Tungus 400",
+    "id": 11063,
+    "slug": "tungus-400"
+  },
+  {
+    "name": "Virago",
+    "id": 3651,
+    "slug": "virago"
+  },
+  {
+    "name": "VJ",
+    "id": 3652,
+    "slug": "vj"
+  },
+  {
+    "name": "VR",
+    "id": 3653,
+    "slug": "vr"
+  },
+  {
+    "name": "XR",
+    "id": 3654,
+    "slug": "xr"
+  },
+  {
+    "name": "Z1",
+    "id": 3655,
+    "slug": "z1"
+  },
+  {
+    "name": "Д-2",
+    "id": 3656,
+    "slug": "d-2"
+  },
+  {
+    "name": "К-2",
+    "id": 3657,
+    "slug": "k-2"
+  },
+  {
+    "name": "Мухтар",
+    "id": 3658,
+    "slug": "muhtar"
+  }
+]

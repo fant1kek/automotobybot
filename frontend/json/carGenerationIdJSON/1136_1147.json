@@ -1,0 +1,22 @@
+[
+  {
+    "name": "E12",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2295,
+    "yearFrom": 1993,
+    "yearTo": 1998,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

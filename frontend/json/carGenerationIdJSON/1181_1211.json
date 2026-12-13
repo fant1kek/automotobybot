@@ -1,0 +1,114 @@
+[
+  {
+    "name": "V50",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2473,
+    "yearFrom": 1998,
+    "yearTo": 2003,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "V40",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2472,
+    "yearFrom": 1994,
+    "yearTo": 1998,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "V30",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12732,
+    "yearFrom": 1990,
+    "yearTo": 1994,
+    "carBodyTypes": [
+      {
+        "name": "купе",
+        "id": 1
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "V20",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12731,
+    "yearFrom": 1986,
+    "yearTo": 1990,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "V10",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12730,
+    "yearFrom": 1982,
+    "yearTo": 1986,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 5 дв.",
+        "id": 3
+      },
+      {
+        "name": "седан",
+        "id": 5
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

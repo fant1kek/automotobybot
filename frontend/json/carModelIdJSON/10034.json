@@ -1,0 +1,52 @@
+[
+  {
+    "name": "BJ20",
+    "id": 10462,
+    "slug": "bj20"
+  },
+  {
+    "name": "BJ40",
+    "id": 10461,
+    "slug": "bj40"
+  },
+  {
+    "name": "BJ60",
+    "id": 10867,
+    "slug": "bj60"
+  },
+  {
+    "name": "BJ60 Thunder",
+    "id": 10866,
+    "slug": "bj60-thunder"
+  },
+  {
+    "name": "EU5",
+    "id": 10035,
+    "slug": "ey5"
+  },
+  {
+    "name": "U5 Plus",
+    "id": 10458,
+    "slug": "u5-plus"
+  },
+  {
+    "name": "X35",
+    "id": 10459,
+    "slug": "x35"
+  },
+  {
+    "name": "X55",
+    "id": 10460,
+    "slug": "x55"
+  },
+  {
+    "name": "X7",
+    "id": 10527,
+    "slug": "x7"
+  },
+  {
+    "name": "X75",
+    "id": 10622,
+    "slug": "x75"
+  }
+]

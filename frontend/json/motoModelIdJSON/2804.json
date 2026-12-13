@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Batman",
+    "id": 3853,
+    "slug": "batman"
+  },
+  {
+    "name": "Cruiser",
+    "id": 3854,
+    "slug": "cruiser"
+  },
+  {
+    "name": "Dominanor",
+    "id": 3855,
+    "slug": "dominanor"
+  },
+  {
+    "name": "Puma",
+    "id": 3856,
+    "slug": "puma"
+  },
+  {
+    "name": "Smart",
+    "id": 3857,
+    "slug": "smart"
+  },
+  {
+    "name": "Sprinter",
+    "id": 3858,
+    "slug": "sprinter"
+  },
+  {
+    "name": "Triber",
+    "id": 3859,
+    "slug": "triber"
+  }
+]

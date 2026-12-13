@@ -1,0 +1,25 @@
+[
+  {
+    "name": "V297",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 11701,
+    "yearFrom": 2021,
+    "carBodyTypes": [
+      {
+        "name": "седан",
+        "id": 5
+      },
+      {
+        "name": "лифтбек",
+        "id": 26
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

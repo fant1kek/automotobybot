@@ -1,0 +1,21 @@
+[
+  {
+    "name": "W206",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 13750,
+    "yearFrom": 2021,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

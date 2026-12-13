@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Typ N50",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1571,
+    "yearFrom": 1998,
+    "yearTo": 2004,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "Typ N30, N40",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1572,
+    "yearFrom": 1991,
+    "yearTo": 1998,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "Typ D00",
+    "hasSevenSeats": true,
+    "hasSixSeats": false,
+    "id": 1573,
+    "yearFrom": 1983,
+    "yearTo": 1991,
+    "carBodyTypes": [
+      {
+        "name": "минивэн",
+        "id": 4
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": true,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

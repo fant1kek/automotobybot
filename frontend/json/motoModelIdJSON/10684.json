@@ -1,0 +1,22 @@
+[
+  {
+    "name": "LITE 300",
+    "id": 10686,
+    "slug": "lite-300"
+  },
+  {
+    "name": "LITE MAX 300",
+    "id": 10685,
+    "slug": "lite-max-300"
+  },
+  {
+    "name": "PRO 300",
+    "id": 10688,
+    "slug": "pro-300"
+  },
+  {
+    "name": "PRO MAX 300",
+    "id": 10687,
+    "slug": "pro-max-300"
+  }
+]

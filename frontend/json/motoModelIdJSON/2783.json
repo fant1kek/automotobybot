@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Challenger Dark Horse",
+    "id": 10039,
+    "slug": "challenger-dark-horse"
+  },
+  {
+    "name": "Challenger Limited",
+    "id": 10038,
+    "slug": "challenger-limited"
+  },
+  {
+    "name": "Chief",
+    "id": 3630,
+    "slug": "chief"
+  },
+  {
+    "name": "Chieftain",
+    "id": 5898,
+    "slug": "chieftain"
+  },
+  {
+    "name": "Dakota",
+    "id": 3631,
+    "slug": "dakota"
+  },
+  {
+    "name": "FTR 1200",
+    "id": 10102,
+    "slug": "ftr-1200"
+  },
+  {
+    "name": "Pursuit",
+    "id": 10436,
+    "slug": "pursuit"
+  },
+  {
+    "name": "Roadmaster",
+    "id": 5900,
+    "slug": "roadmaster"
+  },
+  {
+    "name": "Scout",
+    "id": 3632,
+    "slug": "scout"
+  },
+  {
+    "name": "Springfield",
+    "id": 5902,
+    "slug": "springfield"
+  }
+]

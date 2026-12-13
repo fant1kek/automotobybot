@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Alhambra",
+    "id": 1092,
+    "slug": "alhambra"
+  },
+  {
+    "name": "Altea",
+    "id": 1903,
+    "slug": "altea"
+  },
+  {
+    "name": "Altea XL",
+    "id": 10562,
+    "slug": "altea-xl"
+  },
+  {
+    "name": "Arona",
+    "id": 10102,
+    "slug": "arona"
+  },
+  {
+    "name": "Arosa",
+    "id": 1093,
+    "slug": "arosa"
+  },
+  {
+    "name": "Ateca",
+    "id": 5695,
+    "slug": "ateca"
+  },
+  {
+    "name": "Cordoba",
+    "id": 1094,
+    "slug": "cordoba"
+  },
+  {
+    "name": "Exeo",
+    "id": 2384,
+    "slug": "exeo"
+  },
+  {
+    "name": "Fura",
+    "id": 5696,
+    "slug": "fura"
+  },
+  {
+    "name": "Ibiza",
+    "id": 1095,
+    "slug": "ibiza"
+  },
+  {
+    "name": "Ibiza Cupra",
+    "id": 10828,
+    "slug": "ibiza-cupra"
+  },
+  {
+    "name": "Inca",
+    "id": 1096,
+    "slug": "inca"
+  },
+  {
+    "name": "Leon",
+    "id": 1097,
+    "slug": "leon"
+  },
+  {
+    "name": "Leon Cupra",
+    "id": 10253,
+    "slug": "leon-cupra"
+  },
+  {
+    "name": "Malaga",
+    "id": 1098,
+    "slug": "malaga"
+  },
+  {
+    "name": "Marbella",
+    "id": 1099,
+    "slug": "marbella"
+  },
+  {
+    "name": "Mii",
+    "id": 5697,
+    "slug": "mii"
+  },
+  {
+    "name": "Ronda",
+    "id": 1100,
+    "slug": "ronda"
+  },
+  {
+    "name": "Tarraco",
+    "id": 10166,
+    "slug": "tarraco"
+  },
+  {
+    "name": "Terra",
+    "id": 1101,
+    "slug": "terra"
+  },
+  {
+    "name": "Toledo",
+    "id": 1102,
+    "slug": "toledo"
+  }
+]

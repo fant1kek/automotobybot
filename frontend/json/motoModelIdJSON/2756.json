@@ -1,0 +1,22 @@
+[
+  {
+    "name": "CR",
+    "id": 3379,
+    "slug": "cr"
+  },
+  {
+    "name": "Fiber",
+    "id": 3380,
+    "slug": "fiber"
+  },
+  {
+    "name": "Racing",
+    "id": 3381,
+    "slug": "racing"
+  },
+  {
+    "name": "Sensor",
+    "id": 3382,
+    "slug": "sensor"
+  }
+]

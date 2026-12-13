@@ -1,0 +1,57 @@
+[
+  {
+    "name": "250 Лис",
+    "id": 10048,
+    "slug": "250-lis"
+  },
+  {
+    "name": "300-01",
+    "id": 10216,
+    "slug": "300-01"
+  },
+  {
+    "name": "LF",
+    "id": 4749,
+    "slug": "lf"
+  },
+  {
+    "name": "TL",
+    "id": 4750,
+    "slug": "tl"
+  },
+  {
+    "name": "YX",
+    "id": 5580,
+    "slug": "yx"
+  },
+  {
+    "name": "Бархан",
+    "id": 5581,
+    "slug": "barhan"
+  },
+  {
+    "name": "Ковровец",
+    "id": 4751,
+    "slug": "kovrovec"
+  },
+  {
+    "name": "МБГ-2 Вьюга",
+    "id": 5753,
+    "slug": "mbg-2-vyuga"
+  },
+  {
+    "name": "Пилот",
+    "id": 4752,
+    "slug": "pilot"
+  },
+  {
+    "name": "Робинзон",
+    "id": 4753,
+    "slug": "robinzon"
+  },
+  {
+    "name": "Тарпан",
+    "id": 4754,
+    "slug": "tarpan"
+  }
+]

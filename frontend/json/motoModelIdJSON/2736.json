@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Alpha",
+    "id": 3193,
+    "slug": "alpha"
+  },
+  {
+    "name": "ATB",
+    "id": 10248,
+    "slug": "atb"
+  },
+  {
+    "name": "ATV",
+    "id": 3194,
+    "slug": "atv"
+  },
+  {
+    "name": "Barboss",
+    "id": 10245,
+    "slug": "barboss"
+  },
+  {
+    "name": "Biwis",
+    "id": 3195,
+    "slug": "biwis"
+  },
+  {
+    "name": "Classic",
+    "id": 3196,
+    "slug": "classic"
+  },
+  {
+    "name": "Dakar",
+    "id": 3197,
+    "slug": "dakar"
+  },
+  {
+    "name": "Enduro",
+    "id": 3198,
+    "slug": "enduro"
+  },
+  {
+    "name": "Galactica",
+    "id": 3199,
+    "slug": "galactica"
+  },
+  {
+    "name": "Hiker",
+    "id": 3200,
+    "slug": "hiker"
+  },
+  {
+    "name": "Jam",
+    "id": 3201,
+    "slug": "jam"
+  },
+  {
+    "name": "Joy",
+    "id": 3202,
+    "slug": "joy"
+  },
+  {
+    "name": "Jumbo",
+    "id": 3203,
+    "slug": "jumbo"
+  },
+  {
+    "name": "Junior",
+    "id": 3204,
+    "slug": "junior"
+  },
+  {
+    "name": "MBX",
+    "id": 3205,
+    "slug": "mbx"
+  },
+  {
+    "name": "Motard",
+    "id": 3206,
+    "slug": "motard"
+  },
+  {
+    "name": "S1",
+    "id": 3207,
+    "slug": "s1"
+  },
+  {
+    "name": "Snowdog",
+    "id": 10244,
+    "slug": "snowdog"
+  },
+  {
+    "name": "Street",
+    "id": 3208,
+    "slug": "street"
+  },
+  {
+    "name": "Striker",
+    "id": 10243,
+    "slug": "striker"
+  },
+  {
+    "name": "UTV",
+    "id": 3209,
+    "slug": "utv"
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Admiral",
+    "id": 5585,
+    "slug": "admiral"
+  },
+  {
+    "name": "Bestune B70",
+    "id": 10357,
+    "slug": "bestune-b70"
+  },
+  {
+    "name": "Bestune JoyEE 03",
+    "id": 10963,
+    "slug": "bestune-joyee-03"
+  },
+  {
+    "name": "Bestune NAT",
+    "id": 10440,
+    "slug": "bestune-nat"
+  },
+  {
+    "name": "Bestune T77",
+    "id": 10314,
+    "slug": "bestune-t77"
+  },
+  {
+    "name": "Bestune T90",
+    "id": 10422,
+    "slug": "bestune-t90"
+  },
+  {
+    "name": "Bestune Xiaoma",
+    "id": 10889,
+    "slug": "bestune-xiaoma"
+  },
+  {
+    "name": "Besturn B50",
+    "id": 2468,
+    "slug": "besturn-b50"
+  },
+  {
+    "name": "Besturn B70",
+    "id": 2469,
+    "slug": "besturn-b70"
+  },
+  {
+    "name": "Besturn X80",
+    "id": 5586,
+    "slug": "besturn-x80"
+  },
+  {
+    "name": "Jinn",
+    "id": 5587,
+    "slug": "jinn"
+  },
+  {
+    "name": "Oley",
+    "id": 5588,
+    "slug": "oley"
+  },
+  {
+    "name": "V2",
+    "id": 2466,
+    "slug": "v2"
+  },
+  {
+    "name": "V5",
+    "id": 2467,
+    "slug": "v5"
+  },
+  {
+    "name": "Vita",
+    "id": 5589,
+    "slug": "vita"
+  }
+]

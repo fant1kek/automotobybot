@@ -1,0 +1,126 @@
+const crypto = require('crypto');
+const User = require('../DB/userSchema');
+
+function validateTelegramInitData(req, res, next) {
+    const initData = req.headers['x-telegram-init-data'];
+    if (!initData) {
+        return res.status(401).json({ error: 'No initData provided' });
+    }
+
+    const botToken = process.env.TOKEN;
+    if (!botToken) {
+        return res.status(500).json({ error: 'Bot token not configured' });
+    }
+
+    try {
+        const urlParams = new URLSearchParams(initData);
+        const hash = urlParams.get('hash');
+        urlParams.delete('hash');
+
+        const paramsList = [];
+        urlParams.sort();
+        for (const [key, value] of urlParams.entries()) {
+            paramsList.push(`${key}=${value}`);
+        }
+        const dataCheckString = paramsList.join('\n');
+
+        const secretKey = crypto.createHmac('sha256', 'WebAppData').update(botToken).digest();
+        const calculatedHash = crypto.createHmac('sha256', secretKey).update(dataCheckString).digest('hex');
+
+        if (calculatedHash !== hash) {
+            return res.status(403).json({ error: 'Invalid Telegram signature' });
+        }
+
+        const userParam = urlParams.get('user');
+        if (!userParam) {
+            return res.status(400).json({ error: 'No user data found in initData' });
+        }
+
+        const userObj = JSON.parse(userParam);
+        req.telegramUserId = userObj.id;
+        next();
+    } catch (err) {
+        console.error('Validation error:', err);
+        return res.status(400).json({ error: 'Invalid initData format' });
+    }
+}
+
+async function getSubscriptions(req, res) {
+    try {
+        const user = await User.findOne({ userId: req.telegramUserId });
+        if (!user) {
+            return res.json([]);
+        }
+        res.json(user.subscriptions || []);
+    } catch (err) {
+        console.error('Error fetching subscriptions:', err);
+        res.status(500).json({ error: 'Internal server error' });
+    }
+}
+
+async function addSubscription(req, res) {
+    try {
+        const { brandName, brandId, modelName, modelId, generationName, generationId, price, type } = req.body;
+        
+        let user = await User.findOne({ userId: req.telegramUserId });
+        if (!user) {
+            user = new User({ userId: req.telegramUserId, subscriptions: [] });
+        }
+
+        if (user.subscriptions.length >= 5) {
+            return res.status(400).json({ error: 'Maximum limit of 5 subscriptions reached' });
+        }
+
+        const subId = crypto.randomBytes(8).toString('hex');
+        const newSub = {
+            subId,
+            brandName,
+            brandId,
+            modelName,
+            modelId,
+            generationName,
+            generationId,
+            price: price ? Number(price) : undefined,
+            type: type || 'car',
+            updatedAt: new Date()
+        };
+
+        user.subscriptions.push(newSub);
+        await user.save();
+
+        res.status(201).json(newSub);
+    } catch (err) {
+        console.error('Error adding subscription:', err);
+        res.status(500).json({ error: 'Internal server error' });
+    }
+}
+
+async function deleteSubscription(req, res) {
+    try {
+        const { subId } = req.params;
+        const user = await User.findOne({ userId: req.telegramUserId });
+        if (!user) {
+            return res.status(404).json({ error: 'User not found' });
+        }
+
+        const initialLength = user.subscriptions.length;
+        user.subscriptions = user.subscriptions.filter(sub => sub.subId !== subId);
+
+        if (user.subscriptions.length === initialLength) {
+            return res.status(404).json({ error: 'Subscription not found' });
+        }
+
+        await user.save();
+        res.json({ success: true, subId });
+    } catch (err) {
+        console.error('Error deleting subscription:', err);
+        res.status(500).json({ error: 'Internal server error' });
+    }
+}
+
+module.exports = {
+    validateTelegramInitData,
+    getSubscriptions,
+    addSubscription,
+    deleteSubscription
+};

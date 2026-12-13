@@ -1,0 +1,21 @@
+[
+  {
+    "name": "G26",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 12774,
+    "yearFrom": 2021,
+    "carBodyTypes": [
+      {
+        "name": "лифтбек",
+        "id": 26
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

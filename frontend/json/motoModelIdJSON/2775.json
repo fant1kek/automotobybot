@@ -1,0 +1,52 @@
+[
+  {
+    "name": "350",
+    "id": 3530,
+    "slug": "350"
+  },
+  {
+    "name": "450",
+    "id": 3531,
+    "slug": "450"
+  },
+  {
+    "name": "507",
+    "id": 3532,
+    "slug": "507"
+  },
+  {
+    "name": "750",
+    "id": 3533,
+    "slug": "750"
+  },
+  {
+    "name": "950",
+    "id": 3534,
+    "slug": "950"
+  },
+  {
+    "name": "Allroad",
+    "id": 3535,
+    "slug": "allroad"
+  },
+  {
+    "name": "Desert Storm",
+    "id": 3536,
+    "slug": "desert-storm"
+  },
+  {
+    "name": "Dirt Trac",
+    "id": 3537,
+    "slug": "dirt-trac"
+  },
+  {
+    "name": "Outback",
+    "id": 3538,
+    "slug": "outback"
+  },
+  {
+    "name": "Super Motard",
+    "id": 3539,
+    "slug": "super-motard"
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "name": "180",
+    "id": 5843,
+    "slug": "180"
+  },
+  {
+    "name": "200",
+    "id": 2464,
+    "slug": "200"
+  },
+  {
+    "name": "300C",
+    "id": 155,
+    "slug": "300s"
+  },
+  {
+    "name": "300M",
+    "id": 5926,
+    "slug": "300m"
+  },
+  {
+    "name": "Aspen",
+    "id": 2198,
+    "slug": "aspen"
+  },
+  {
+    "name": "Cirrus",
+    "id": 156,
+    "slug": "cirrus"
+  },
+  {
+    "name": "Concorde",
+    "id": 157,
+    "slug": "concorde"
+  },
+  {
+    "name": "Crossfire",
+    "id": 158,
+    "slug": "crossfire"
+  },
+  {
+    "name": "ES",
+    "id": 10986,
+    "slug": "es"
+  },
+  {
+    "name": "Grand Voyager",
+    "id": 160,
+    "slug": "grand-voyager"
+  },
+  {
+    "name": "GTS",
+    "id": 1527,
+    "slug": "gts"
+  },
+  {
+    "name": "Imperial",
+    "id": 161,
+    "slug": "imperial"
+  },
+  {
+    "name": "Intrepid",
+    "id": 162,
+    "slug": "intrepid"
+  },
+  {
+    "name": "Le Baron",
+    "id": 163,
+    "slug": "le-baron"
+  },
+  {
+    "name": "LHS",
+    "id": 164,
+    "slug": "lhs"
+  },
+  {
+    "name": "Neon",
+    "id": 165,
+    "slug": "neon"
+  },
+  {
+    "name": "New Yorker",
+    "id": 166,
+    "slug": "new-yorker"
+  },
+  {
+    "name": "Pacifica",
+    "id": 167,
+    "slug": "pacifica"
+  },
+  {
+    "name": "Prowler",
+    "id": 168,
+    "slug": "prowler"
+  },
+  {
+    "name": "PT Cruiser",
+    "id": 169,
+    "slug": "pt-cruiser"
+  },
+  {
+    "name": "Saratoga",
+    "id": 170,
+    "slug": "saratoga"
+  },
+  {
+    "name": "Sebring",
+    "id": 171,
+    "slug": "sebring"
+  },
+  {
+    "name": "Stratus",
+    "id": 172,
+    "slug": "stratus"
+  },
+  {
+    "name": "TC by Maserati",
+    "id": 10643,
+    "slug": "tc-by-maserati"
+  },
+  {
+    "name": "Town and Country",
+    "id": 173,
+    "slug": "town-and-country"
+  },
+  {
+    "name": "Vision",
+    "id": 175,
+    "slug": "vision"
+  },
+  {
+    "name": "Voyager",
+    "id": 176,
+    "slug": "voyager"
+  }
+]

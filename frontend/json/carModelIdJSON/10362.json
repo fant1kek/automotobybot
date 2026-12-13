@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Dashing",
+    "id": 10386,
+    "slug": "dashing"
+  },
+  {
+    "name": "Shanhai L9",
+    "id": 11060,
+    "slug": "shanhai-l9"
+  },
+  {
+    "name": "T2",
+    "id": 10587,
+    "slug": "t2"
+  },
+  {
+    "name": "Traveller",
+    "id": 10454,
+    "slug": "traveller"
+  },
+  {
+    "name": "X50",
+    "id": 10693,
+    "slug": "x50"
+  },
+  {
+    "name": "X70",
+    "id": 10971,
+    "slug": "x70"
+  },
+  {
+    "name": "X70 PLUS",
+    "id": 10507,
+    "slug": "x70-plus"
+  },
+  {
+    "name": "X90 PLUS",
+    "id": 10363,
+    "slug": "x90-plus"
+  },
+  {
+    "name": "X95",
+    "id": 10790,
+    "slug": "x95"
+  }
+]

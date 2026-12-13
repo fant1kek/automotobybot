@@ -1,0 +1,67 @@
+[
+  {
+    "name": "ATV 250F",
+    "id": 11116,
+    "slug": "atv-250f"
+  },
+  {
+    "name": "ATV 250F LUX",
+    "id": 11117,
+    "slug": "atv-250f-lux"
+  },
+  {
+    "name": "ATV 450 LUX EPS",
+    "id": 11110,
+    "slug": "atv-450-lux-eps"
+  },
+  {
+    "name": "Explorer 320",
+    "id": 11105,
+    "slug": "explorer-320"
+  },
+  {
+    "name": "Forest 200 Lux",
+    "id": 11112,
+    "slug": "forest-200-lux"
+  },
+  {
+    "name": "Hammer 200L",
+    "id": 11113,
+    "slug": "hammer-200l"
+  },
+  {
+    "name": "Hammer 250 PRO",
+    "id": 11115,
+    "slug": "hammer-250-pro"
+  },
+  {
+    "name": "Travelers 200 lux",
+    "id": 11111,
+    "slug": "travelers-200-lux"
+  },
+  {
+    "name": "Warrior 200",
+    "id": 11114,
+    "slug": "warrior-200"
+  },
+  {
+    "name": "YK250 Basic Carb",
+    "id": 11107,
+    "slug": "yk250-basic-carb"
+  },
+  {
+    "name": "YK250 Lux EFI",
+    "id": 11108,
+    "slug": "yk250-lux-efi"
+  },
+  {
+    "name": "YK450AL",
+    "id": 11106,
+    "slug": "yk450al"
+  },
+  {
+    "name": "ZX350",
+    "id": 11109,
+    "slug": "zx350"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Activ",
+    "id": 3800,
+    "slug": "activ"
+  },
+  {
+    "name": "Agility",
+    "id": 3801,
+    "slug": "agility"
+  },
+  {
+    "name": "Bet and Win",
+    "id": 3802,
+    "slug": "bet-and-win"
+  },
+  {
+    "name": "Carry",
+    "id": 3803,
+    "slug": "carry"
+  },
+  {
+    "name": "Dink",
+    "id": 3804,
+    "slug": "dink"
+  },
+  {
+    "name": "DJ",
+    "id": 3805,
+    "slug": "dj"
+  },
+  {
+    "name": "Downtown",
+    "id": 3806,
+    "slug": "downtown"
+  },
+  {
+    "name": "Grand Dink",
+    "id": 3807,
+    "slug": "grand-dink"
+  },
+  {
+    "name": "Grand King",
+    "id": 3808,
+    "slug": "grand-king"
+  },
+  {
+    "name": "Hipster",
+    "id": 3809,
+    "slug": "hipster"
+  },
+  {
+    "name": "K-Pipe",
+    "id": 3810,
+    "slug": "k-pipe"
+  },
+  {
+    "name": "Like",
+    "id": 3811,
+    "slug": "like"
+  },
+  {
+    "name": "Maxxer",
+    "id": 3812,
+    "slug": "maxxer"
+  },
+  {
+    "name": "Mongoose",
+    "id": 3813,
+    "slug": "mongoose"
+  },
+  {
+    "name": "MXU",
+    "id": 3814,
+    "slug": "mxu"
+  },
+  {
+    "name": "Myroad",
+    "id": 3815,
+    "slug": "myroad"
+  },
+  {
+    "name": "Nexxon",
+    "id": 3816,
+    "slug": "nexxon"
+  },
+  {
+    "name": "People",
+    "id": 3817,
+    "slug": "people"
+  },
+  {
+    "name": "Pulsar",
+    "id": 3818,
+    "slug": "pulsar"
+  },
+  {
+    "name": "Quannon",
+    "id": 3819,
+    "slug": "quannon"
+  },
+  {
+    "name": "Sento",
+    "id": 3820,
+    "slug": "sento"
+  },
+  {
+    "name": "Stryker",
+    "id": 3821,
+    "slug": "stryker"
+  },
+  {
+    "name": "Super",
+    "id": 3822,
+    "slug": "super"
+  },
+  {
+    "name": "UXV",
+    "id": 3823,
+    "slug": "uxv"
+  },
+  {
+    "name": "Venox",
+    "id": 3824,
+    "slug": "venox"
+  },
+  {
+    "name": "Visa",
+    "id": 3825,
+    "slug": "visa"
+  },
+  {
+    "name": "Vitality",
+    "id": 3826,
+    "slug": "vitality"
+  },
+  {
+    "name": "Xciting",
+    "id": 3827,
+    "slug": "xciting"
+  },
+  {
+    "name": "Zing",
+    "id": 3828,
+    "slug": "zing"
+  },
+  {
+    "name": "ZX",
+    "id": 3829,
+    "slug": "zx"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "1000W",
+    "id": 10537,
+    "slug": "1000w"
+  },
+  {
+    "name": "1000W CHAMPION",
+    "id": 10539,
+    "slug": "1000w-champion"
+  },
+  {
+    "name": "1500G HURRICANE",
+    "id": 10538,
+    "slug": "1500g-hurricane"
+  },
+  {
+    "name": "2000G ARMOUR",
+    "id": 10544,
+    "slug": "2000g-armour"
+  },
+  {
+    "name": "2000G H2",
+    "id": 10541,
+    "slug": "2000g-h2"
+  },
+  {
+    "name": "2500 GLX",
+    "id": 10542,
+    "slug": "2500-glx"
+  },
+  {
+    "name": "2500 GMX",
+    "id": 10540,
+    "slug": "2500-gmx"
+  },
+  {
+    "name": "400G (58cc)",
+    "id": 10543,
+    "slug": "400g-58cc"
+  },
+  {
+    "name": "SMART",
+    "id": 10545,
+    "slug": "smart"
+  }
+]

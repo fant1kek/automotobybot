@@ -1,0 +1,237 @@
+[
+  {
+    "name": "1250TR-G",
+    "id": 10360,
+    "slug": "1250tr-g"
+  },
+  {
+    "name": "150",
+    "id": 3355,
+    "slug": "150"
+  },
+  {
+    "name": "250",
+    "id": 3356,
+    "slug": "250"
+  },
+  {
+    "name": "250NK",
+    "id": 10311,
+    "slug": "250nk"
+  },
+  {
+    "name": "300CL-X",
+    "id": 10347,
+    "slug": "300cl-x"
+  },
+  {
+    "name": "300SR",
+    "id": 10304,
+    "slug": "300sr"
+  },
+  {
+    "name": "400 NK",
+    "id": 10021,
+    "slug": "400-nk"
+  },
+  {
+    "name": "450CL-C",
+    "id": 10348,
+    "slug": "450cl-c"
+  },
+  {
+    "name": "450MT Sport",
+    "id": 10350,
+    "slug": "450mt-sport"
+  },
+  {
+    "name": "450MT Touring",
+    "id": 10351,
+    "slug": "450mt-touring"
+  },
+  {
+    "name": "450SR",
+    "id": 10349,
+    "slug": "450sr"
+  },
+  {
+    "name": "650",
+    "id": 3357,
+    "slug": "650"
+  },
+  {
+    "name": "650GT",
+    "id": 10310,
+    "slug": "650gt"
+  },
+  {
+    "name": "650NK",
+    "id": 10309,
+    "slug": "650nk"
+  },
+  {
+    "name": "675NK",
+    "id": 10559,
+    "slug": "675nk"
+  },
+  {
+    "name": "675SR-R",
+    "id": 10560,
+    "slug": "675sr-r"
+  },
+  {
+    "name": "700CL-X Adventure",
+    "id": 10354,
+    "slug": "700cl-x-adventure"
+  },
+  {
+    "name": "700CL-X Heritage",
+    "id": 10352,
+    "slug": "700cl-x-heritage"
+  },
+  {
+    "name": "700CL-X Sport",
+    "id": 10353,
+    "slug": "700cl-x-sport"
+  },
+  {
+    "name": "700MT",
+    "id": 10355,
+    "slug": "700mt"
+  },
+  {
+    "name": "750SR-S",
+    "id": 11264,
+    "slug": "750sr-s"
+  },
+  {
+    "name": "800",
+    "id": 10303,
+    "slug": "800"
+  },
+  {
+    "name": "800MT",
+    "id": 10308,
+    "slug": "800mt"
+  },
+  {
+    "name": "800MT Explore",
+    "id": 10359,
+    "slug": "800mt-explore"
+  },
+  {
+    "name": "800MT Sport",
+    "id": 10357,
+    "slug": "800mt-sport"
+  },
+  {
+    "name": "800MT Toring",
+    "id": 10358,
+    "slug": "800mt-toring"
+  },
+  {
+    "name": "800NK Advanced ",
+    "id": 10356,
+    "slug": "800nk-advanced"
+  },
+  {
+    "name": "CForce",
+    "id": 3358,
+    "slug": "cforce"
+  },
+  {
+    "name": "Cruz",
+    "id": 3359,
+    "slug": "cruz"
+  },
+  {
+    "name": "E-Charm",
+    "id": 3360,
+    "slug": "e-charm"
+  },
+  {
+    "name": "Fashion",
+    "id": 3361,
+    "slug": "fashion"
+  },
+  {
+    "name": "Glory",
+    "id": 3362,
+    "slug": "glory"
+  },
+  {
+    "name": "Rancher",
+    "id": 3363,
+    "slug": "rancher"
+  },
+  {
+    "name": "SSV",
+    "id": 3366,
+    "slug": "ssv"
+  },
+  {
+    "name": "Terracross",
+    "id": 3364,
+    "slug": "terracross"
+  },
+  {
+    "name": "Terralander",
+    "id": 3365,
+    "slug": "terralander"
+  },
+  {
+    "name": "Tracker",
+    "id": 3367,
+    "slug": "tracker"
+  },
+  {
+    "name": "U8W",
+    "id": 3368,
+    "slug": "u8w"
+  },
+  {
+    "name": "UTV",
+    "id": 3369,
+    "slug": "utv"
+  },
+  {
+    "name": "V3",
+    "id": 3370,
+    "slug": "v3"
+  },
+  {
+    "name": "V5",
+    "id": 3371,
+    "slug": "v5"
+  },
+  {
+    "name": "X5",
+    "id": 3372,
+    "slug": "x5"
+  },
+  {
+    "name": "X6",
+    "id": 3373,
+    "slug": "x6"
+  },
+  {
+    "name": "X8",
+    "id": 3374,
+    "slug": "x8"
+  },
+  {
+    "name": "Z6",
+    "id": 3375,
+    "slug": "z6"
+  },
+  {
+    "name": "Z8",
+    "id": 3376,
+    "slug": "z8"
+  },
+  {
+    "name": "Zforce",
+    "id": 10170,
+    "slug": "zforce"
+  }
+]

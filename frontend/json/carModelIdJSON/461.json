@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Amigo",
+    "id": 462,
+    "slug": "amigo"
+  },
+  {
+    "name": "Ascender",
+    "id": 5619,
+    "slug": "ascender"
+  },
+  {
+    "name": "Aska",
+    "id": 463,
+    "slug": "aska"
+  },
+  {
+    "name": "Axiom",
+    "id": 464,
+    "slug": "axiom"
+  },
+  {
+    "name": "Bighorn",
+    "id": 465,
+    "slug": "bighorn"
+  },
+  {
+    "name": "D-Max",
+    "id": 5620,
+    "slug": "d-max"
+  },
+  {
+    "name": "Filly",
+    "id": 468,
+    "slug": "filly"
+  },
+  {
+    "name": "Gemini",
+    "id": 470,
+    "slug": "gemini"
+  },
+  {
+    "name": "Hombre",
+    "id": 472,
+    "slug": "hombre"
+  },
+  {
+    "name": "Midi",
+    "id": 474,
+    "slug": "midi"
+  },
+  {
+    "name": "Oasis",
+    "id": 475,
+    "slug": "oasis"
+  },
+  {
+    "name": "Piazza",
+    "id": 473,
+    "slug": "piazza"
+  },
+  {
+    "name": "Rodeo",
+    "id": 476,
+    "slug": "rodeo"
+  },
+  {
+    "name": "Trooper",
+    "id": 477,
+    "slug": "trooper"
+  },
+  {
+    "name": "VehiCross",
+    "id": 478,
+    "slug": "vehicross"
+  },
+  {
+    "name": "Wizard",
+    "id": 479,
+    "slug": "wizard"
+  }
+]

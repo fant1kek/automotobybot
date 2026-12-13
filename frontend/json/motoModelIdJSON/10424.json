@@ -1,0 +1,32 @@
+[
+  {
+    "name": "250X",
+    "id": 11286,
+    "slug": "250x"
+  },
+  {
+    "name": "300X",
+    "id": 11285,
+    "slug": "300x"
+  },
+  {
+    "name": "ATV FX250",
+    "id": 10869,
+    "slug": "atv-fx250"
+  },
+  {
+    "name": "ATV SW570-1",
+    "id": 10870,
+    "slug": "atv-sw570-1"
+  },
+  {
+    "name": "ATV SW600",
+    "id": 10871,
+    "slug": "atv-sw600"
+  },
+  {
+    "name": "TE PR PRO",
+    "id": 10425,
+    "slug": "te-pr-pro"
+  }
+]

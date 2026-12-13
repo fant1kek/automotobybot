@@ -1,0 +1,137 @@
+[
+  {
+    "name": "10/10",
+    "id": 10916,
+    "slug": "10-10"
+  },
+  {
+    "name": "Avalanche",
+    "id": 4426,
+    "slug": "avalanche"
+  },
+  {
+    "name": "City",
+    "id": 5945,
+    "slug": "city"
+  },
+  {
+    "name": "Colt",
+    "id": 4427,
+    "slug": "colt"
+  },
+  {
+    "name": "Corsa",
+    "id": 5944,
+    "slug": "corsa"
+  },
+  {
+    "name": "Enduro CG250",
+    "id": 10040,
+    "slug": "enduro-cg250"
+  },
+  {
+    "name": "GRACE",
+    "id": 11241,
+    "slug": "grace"
+  },
+  {
+    "name": "Hot Rod",
+    "id": 4428,
+    "slug": "hot-rod"
+  },
+  {
+    "name": "Inferno",
+    "id": 10345,
+    "slug": "inferno"
+  },
+  {
+    "name": "MAX",
+    "id": 10247,
+    "slug": "max"
+  },
+  {
+    "name": "Monster plus 125",
+    "id": 11240,
+    "slug": "monster-plus-125"
+  },
+  {
+    "name": "Naked",
+    "id": 5943,
+    "slug": "naked"
+  },
+  {
+    "name": "Phantera",
+    "id": 4429,
+    "slug": "phantera"
+  },
+  {
+    "name": "Phantom",
+    "id": 4430,
+    "slug": "phantom"
+  },
+  {
+    "name": "Rebellian",
+    "id": 4431,
+    "slug": "rebellian"
+  },
+  {
+    "name": "Reptile",
+    "id": 4432,
+    "slug": "reptile"
+  },
+  {
+    "name": "Retro",
+    "id": 5798,
+    "slug": "retro"
+  },
+  {
+    "name": "Riva 2 CX",
+    "id": 5953,
+    "slug": "riva-2-cx"
+  },
+  {
+    "name": "RIVA 2 RX",
+    "id": 5960,
+    "slug": "riva-2-rx"
+  },
+  {
+    "name": "Riva 2 SX",
+    "id": 5799,
+    "slug": "riva-2-sx"
+  },
+  {
+    "name": "Riva II",
+    "id": 10363,
+    "slug": "riva-ii"
+  },
+  {
+    "name": "Smart",
+    "id": 5942,
+    "slug": "smart"
+  },
+  {
+    "name": "Triton",
+    "id": 4433,
+    "slug": "triton"
+  },
+  {
+    "name": "V-Thunder",
+    "id": 4434,
+    "slug": "v-thunder"
+  },
+  {
+    "name": "VMC",
+    "id": 10281,
+    "slug": "vmc"
+  },
+  {
+    "name": "VMC NOVA",
+    "id": 10409,
+    "slug": "vmc-nova"
+  },
+  {
+    "name": "Zip",
+    "id": 4435,
+    "slug": "zip"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Rambolor 125",
+    "id": 11272,
+    "slug": "rambolor-125"
+  },
+  {
+    "name": "Rambolor 250",
+    "id": 10868,
+    "slug": "rambolor-250"
+  },
+  {
+    "name": "Scrambler 250",
+    "id": 10035,
+    "slug": "scrambler-250"
+  },
+  {
+    "name": "Scrambler 3.0",
+    "id": 10787,
+    "slug": "scrambler-3-0"
+  },
+  {
+    "name": "Tekken 250",
+    "id": 10034,
+    "slug": "tekken-250"
+  },
+  {
+    "name": "Tekken 300",
+    "id": 10915,
+    "slug": "tekken-300"
+  }
+]

@@ -1,0 +1,327 @@
+[
+  {
+    "name": "100",
+    "id": 10,
+    "slug": "100"
+  },
+  {
+    "name": "200",
+    "id": 11,
+    "slug": "200"
+  },
+  {
+    "name": "50",
+    "id": 5310,
+    "slug": "50"
+  },
+  {
+    "name": "5000",
+    "id": 12,
+    "slug": "5000"
+  },
+  {
+    "name": "80",
+    "id": 7,
+    "slug": "80"
+  },
+  {
+    "name": "90",
+    "id": 9,
+    "slug": "90"
+  },
+  {
+    "name": "A1",
+    "id": 2182,
+    "slug": "a1"
+  },
+  {
+    "name": "A2",
+    "id": 13,
+    "slug": "a2"
+  },
+  {
+    "name": "A3",
+    "id": 1428,
+    "slug": "a3"
+  },
+  {
+    "name": "A4",
+    "id": 5810,
+    "slug": "a4"
+  },
+  {
+    "name": "A4 Allroad",
+    "id": 5813,
+    "slug": "a4-allroad"
+  },
+  {
+    "name": "A5",
+    "id": 1992,
+    "slug": "a5"
+  },
+  {
+    "name": "A6",
+    "id": 5811,
+    "slug": "a6"
+  },
+  {
+    "name": "A6 Allroad",
+    "id": 5814,
+    "slug": "a6-allroad"
+  },
+  {
+    "name": "A7",
+    "id": 2278,
+    "slug": "a7"
+  },
+  {
+    "name": "A8",
+    "id": 5812,
+    "slug": "a8"
+  },
+  {
+    "name": "Cabriolet",
+    "id": 35,
+    "slug": "cabriolet"
+  },
+  {
+    "name": "Coupe",
+    "id": 1588,
+    "slug": "coupe"
+  },
+  {
+    "name": "e-tron",
+    "id": 6015,
+    "slug": "e-tron"
+  },
+  {
+    "name": "e-tron GT",
+    "id": 10232,
+    "slug": "e-tron-gt"
+  },
+  {
+    "name": "e-tron S",
+    "id": 10311,
+    "slug": "e-tron-s"
+  },
+  {
+    "name": "e-tron S Sportback",
+    "id": 10401,
+    "slug": "e-tron-s-sportback"
+  },
+  {
+    "name": "e-tron Sportback",
+    "id": 10367,
+    "slug": "e-tron-sportback"
+  },
+  {
+    "name": "E5",
+    "id": 10985,
+    "slug": "e5"
+  },
+  {
+    "name": "Q2",
+    "id": 5770,
+    "slug": "q2"
+  },
+  {
+    "name": "Q3",
+    "id": 2316,
+    "slug": "q3"
+  },
+  {
+    "name": "Q3 Sportback",
+    "id": 10242,
+    "slug": "q-sportback"
+  },
+  {
+    "name": "Q4 e-tron",
+    "id": 10129,
+    "slug": "q4-e-tron"
+  },
+  {
+    "name": "Q4 e-tron Sportback",
+    "id": 10490,
+    "slug": "q4-e-tron-sportback"
+  },
+  {
+    "name": "Q5",
+    "id": 2093,
+    "slug": "q5"
+  },
+  {
+    "name": "Q5 e-tron",
+    "id": 10398,
+    "slug": "q5-e-tron"
+  },
+  {
+    "name": "Q5 Sportback",
+    "id": 10180,
+    "slug": "q5-sportback"
+  },
+  {
+    "name": "Q5L",
+    "id": 11018,
+    "slug": "q5l"
+  },
+  {
+    "name": "Q6",
+    "id": 10544,
+    "slug": "q6"
+  },
+  {
+    "name": "Q6 e-tron",
+    "id": 10965,
+    "slug": "q6-e-tron"
+  },
+  {
+    "name": "Q6L e-tron",
+    "id": 10966,
+    "slug": "q6l-e-tron"
+  },
+  {
+    "name": "Q7",
+    "id": 1702,
+    "slug": "q7"
+  },
+  {
+    "name": "Q8",
+    "id": 5955,
+    "slug": "q8"
+  },
+  {
+    "name": "Q8 e-tron",
+    "id": 10679,
+    "slug": "q8-e-tron"
+  },
+  {
+    "name": "Q8 Sportback e-tron",
+    "id": 10680,
+    "slug": "q8-sportback-e-tron"
+  },
+  {
+    "name": "R8",
+    "id": 1933,
+    "slug": "r8"
+  },
+  {
+    "name": "RS e-tron GT",
+    "id": 10233,
+    "slug": "rs-e-tron-gt"
+  },
+  {
+    "name": "RS Q3",
+    "id": 5852,
+    "slug": "rs-q3"
+  },
+  {
+    "name": "RS Q8",
+    "id": 10163,
+    "slug": "rs-q8"
+  },
+  {
+    "name": "RS2",
+    "id": 23,
+    "slug": "rs2"
+  },
+  {
+    "name": "RS3",
+    "id": 5771,
+    "slug": "rs3"
+  },
+  {
+    "name": "RS4",
+    "id": 27,
+    "slug": "rs4"
+  },
+  {
+    "name": "RS5",
+    "id": 5215,
+    "slug": "rs5"
+  },
+  {
+    "name": "RS6",
+    "id": 2601,
+    "slug": "rs6"
+  },
+  {
+    "name": "RS7",
+    "id": 2557,
+    "slug": "rs7"
+  },
+  {
+    "name": "S1",
+    "id": 17,
+    "slug": "s1"
+  },
+  {
+    "name": "S2",
+    "id": 18,
+    "slug": "s2"
+  },
+  {
+    "name": "S3",
+    "id": 19,
+    "slug": "s3"
+  },
+  {
+    "name": "S4",
+    "id": 20,
+    "slug": "s4"
+  },
+  {
+    "name": "S5",
+    "id": 2692,
+    "slug": "s5"
+  },
+  {
+    "name": "S6",
+    "id": 21,
+    "slug": "s6"
+  },
+  {
+    "name": "S7",
+    "id": 2556,
+    "slug": "s7"
+  },
+  {
+    "name": "S8",
+    "id": 22,
+    "slug": "s8"
+  },
+  {
+    "name": "SQ5",
+    "id": 5960,
+    "slug": "sq5"
+  },
+  {
+    "name": "SQ7",
+    "id": 5973,
+    "slug": "sq7"
+  },
+  {
+    "name": "SQ8",
+    "id": 10144,
+    "slug": "sq8"
+  },
+  {
+    "name": "TT",
+    "id": 37,
+    "slug": "tt"
+  },
+  {
+    "name": "TT RS",
+    "id": 10614,
+    "slug": "tt-rs"
+  },
+  {
+    "name": "TTS",
+    "id": 5951,
+    "slug": "tts"
+  },
+  {
+    "name": "V8",
+    "id": 34,
+    "slug": "v8"
+  }
+]

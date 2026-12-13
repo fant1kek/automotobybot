@@ -1,0 +1,42 @@
+[
+  {
+    "name": "QM3",
+    "id": 10191,
+    "slug": "qm3"
+  },
+  {
+    "name": "QM5",
+    "id": 10192,
+    "slug": "qm5"
+  },
+  {
+    "name": "QM6",
+    "id": 10101,
+    "slug": "qm6"
+  },
+  {
+    "name": "SM3",
+    "id": 10193,
+    "slug": "sm3"
+  },
+  {
+    "name": "SM5",
+    "id": 10194,
+    "slug": "sm5"
+  },
+  {
+    "name": "SM6",
+    "id": 10195,
+    "slug": "sm6"
+  },
+  {
+    "name": "SM7",
+    "id": 10196,
+    "slug": "sm7"
+  },
+  {
+    "name": "XM3",
+    "id": 10197,
+    "slug": "xm3"
+  }
+]

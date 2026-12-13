@@ -1,0 +1,47 @@
+[
+  {
+    "name": "2x2 Фермер",
+    "id": 5785,
+    "slug": "2x2-fermer"
+  },
+  {
+    "name": "Брат",
+    "id": 5778,
+    "slug": "brat"
+  },
+  {
+    "name": "БТС Лонг",
+    "id": 5782,
+    "slug": "bts-long"
+  },
+  {
+    "name": "ВТС Фрог",
+    "id": 5786,
+    "slug": "vts-frog"
+  },
+  {
+    "name": "Компакт",
+    "id": 5783,
+    "slug": "kompakt"
+  },
+  {
+    "name": "Малек",
+    "id": 5784,
+    "slug": "malek"
+  },
+  {
+    "name": "Стандарт",
+    "id": 5780,
+    "slug": "standart"
+  },
+  {
+    "name": "Стандарт Про",
+    "id": 5781,
+    "slug": "standart-pro"
+  },
+  {
+    "name": "Хит",
+    "id": 5779,
+    "slug": "hit"
+  }
+]

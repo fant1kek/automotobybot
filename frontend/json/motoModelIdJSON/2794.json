@@ -1,0 +1,207 @@
+[
+  {
+    "name": "Bayou",
+    "id": 3715,
+    "slug": "bayou"
+  },
+  {
+    "name": "Brute Force",
+    "id": 3716,
+    "slug": "brute-force"
+  },
+  {
+    "name": "D-Tracker",
+    "id": 3718,
+    "slug": "d-tracker"
+  },
+  {
+    "name": "EL",
+    "id": 3719,
+    "slug": "el"
+  },
+  {
+    "name": "Eliminator",
+    "id": 5444,
+    "slug": "eliminator"
+  },
+  {
+    "name": "EN",
+    "id": 3720,
+    "slug": "en"
+  },
+  {
+    "name": "ER",
+    "id": 3721,
+    "slug": "er"
+  },
+  {
+    "name": "EX",
+    "id": 5822,
+    "slug": "ex"
+  },
+  {
+    "name": "GPX",
+    "id": 3722,
+    "slug": "gpx"
+  },
+  {
+    "name": "GPZ",
+    "id": 3723,
+    "slug": "gpz"
+  },
+  {
+    "name": "GT",
+    "id": 3724,
+    "slug": "gt"
+  },
+  {
+    "name": "GTR",
+    "id": 3725,
+    "slug": "gtr"
+  },
+  {
+    "name": "J300",
+    "id": 3726,
+    "slug": "j300"
+  },
+  {
+    "name": "KFX",
+    "id": 3727,
+    "slug": "kfx"
+  },
+  {
+    "name": "KH",
+    "id": 5330,
+    "slug": "kh"
+  },
+  {
+    "name": "KLE",
+    "id": 3728,
+    "slug": "kle"
+  },
+  {
+    "name": "KLR",
+    "id": 3729,
+    "slug": "klr"
+  },
+  {
+    "name": "KLV",
+    "id": 5861,
+    "slug": "klv"
+  },
+  {
+    "name": "KLX",
+    "id": 3730,
+    "slug": "klx"
+  },
+  {
+    "name": "KMX",
+    "id": 5553,
+    "slug": "kmx"
+  },
+  {
+    "name": "KVF",
+    "id": 3731,
+    "slug": "kvf"
+  },
+  {
+    "name": "KX",
+    "id": 3732,
+    "slug": "kx"
+  },
+  {
+    "name": "KZ",
+    "id": 5088,
+    "slug": "kz"
+  },
+  {
+    "name": "Mule",
+    "id": 3733,
+    "slug": "mule"
+  },
+  {
+    "name": "Ninja",
+    "id": 3734,
+    "slug": "ninja"
+  },
+  {
+    "name": "Prairie",
+    "id": 3735,
+    "slug": "prairie"
+  },
+  {
+    "name": "Teryx",
+    "id": 3736,
+    "slug": "teryx"
+  },
+  {
+    "name": "Versys",
+    "id": 3737,
+    "slug": "versys"
+  },
+  {
+    "name": "VN",
+    "id": 3738,
+    "slug": "vn"
+  },
+  {
+    "name": "Voyager",
+    "id": 3739,
+    "slug": "voyager"
+  },
+  {
+    "name": "Vulcan",
+    "id": 3740,
+    "slug": "vulcan"
+  },
+  {
+    "name": "W650",
+    "id": 5833,
+    "slug": "w650"
+  },
+  {
+    "name": "W800",
+    "id": 3741,
+    "slug": "w800"
+  },
+  {
+    "name": "Z",
+    "id": 3742,
+    "slug": "z"
+  },
+  {
+    "name": "ZG",
+    "id": 3743,
+    "slug": "zg"
+  },
+  {
+    "name": "ZL",
+    "id": 3744,
+    "slug": "zl"
+  },
+  {
+    "name": "ZR",
+    "id": 3745,
+    "slug": "zr"
+  },
+  {
+    "name": "ZRX",
+    "id": 3746,
+    "slug": "zrx"
+  },
+  {
+    "name": "ZX",
+    "id": 3747,
+    "slug": "zx"
+  },
+  {
+    "name": "ZXR",
+    "id": 3748,
+    "slug": "zxr"
+  },
+  {
+    "name": "ZZR",
+    "id": 3749,
+    "slug": "zzr"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "AT10 LX",
+    "id": 10771,
+    "slug": "at10-lx"
+  },
+  {
+    "name": "AT5",
+    "id": 10962,
+    "slug": "at5"
+  },
+  {
+    "name": "AT6",
+    "id": 10963,
+    "slug": "at6"
+  },
+  {
+    "name": "SX10",
+    "id": 10966,
+    "slug": "sx10"
+  },
+  {
+    "name": "SX20",
+    "id": 10967,
+    "slug": "sx20"
+  },
+  {
+    "name": "UT10",
+    "id": 10965,
+    "slug": "ut10"
+  },
+  {
+    "name": "UT6",
+    "id": 10964,
+    "slug": "ut6"
+  }
+]

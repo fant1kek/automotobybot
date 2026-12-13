@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Alpha",
+    "id": 4098,
+    "slug": "alpha"
+  },
+  {
+    "name": "Arrow",
+    "id": 4099,
+    "slug": "arrow"
+  },
+  {
+    "name": "Crossrunner",
+    "id": 4100,
+    "slug": "crossrunner"
+  },
+  {
+    "name": "Delta",
+    "id": 4101,
+    "slug": "delta"
+  },
+  {
+    "name": "Dragon",
+    "id": 4102,
+    "slug": "dragon"
+  },
+  {
+    "name": "Enduro",
+    "id": 4103,
+    "slug": "enduro"
+  },
+  {
+    "name": "Fighter",
+    "id": 4104,
+    "slug": "fighter"
+  },
+  {
+    "name": "Flame",
+    "id": 4105,
+    "slug": "flame"
+  },
+  {
+    "name": "Flash",
+    "id": 10364,
+    "slug": "flash"
+  },
+  {
+    "name": "Forester",
+    "id": 4106,
+    "slug": "forester"
+  },
+  {
+    "name": "Indigo",
+    "id": 4107,
+    "slug": "indigo"
+  },
+  {
+    "name": "Lupus",
+    "id": 4108,
+    "slug": "lupus"
+  },
+  {
+    "name": "Magnum",
+    "id": 4109,
+    "slug": "magnum"
+  },
+  {
+    "name": "Muravei",
+    "id": 4110,
+    "slug": "muravei"
+  },
+  {
+    "name": "Neo RC50QT-3X",
+    "id": 5907,
+    "slug": "neo-rc50qt-3x"
+  },
+  {
+    "name": "Nitro",
+    "id": 4111,
+    "slug": "nitro"
+  },
+  {
+    "name": "Panther",
+    "id": 4112,
+    "slug": "panther"
+  },
+  {
+    "name": "Phantom",
+    "id": 4113,
+    "slug": "phantom"
+  },
+  {
+    "name": "Ranger",
+    "id": 4114,
+    "slug": "ranger"
+  },
+  {
+    "name": "RC",
+    "id": 5465,
+    "slug": "rc"
+  },
+  {
+    "name": "RC200GY-C2A",
+    "id": 5918,
+    "slug": "rc200gy-c2a"
+  },
+  {
+    "name": "RX",
+    "id": 10403,
+    "slug": "rx"
+  },
+  {
+    "name": "Sagita",
+    "id": 4115,
+    "slug": "sagita"
+  },
+  {
+    "name": "Skyway",
+    "id": 4116,
+    "slug": "skyway"
+  },
+  {
+    "name": "SR-X1 Cross X1",
+    "id": 10192,
+    "slug": "sr-x1-cross-x1"
+  },
+  {
+    "name": "SR-X2 Cross X2",
+    "id": 5788,
+    "slug": "sr-x2-cross-x2"
+  },
+  {
+    "name": "Stells",
+    "id": 4117,
+    "slug": "stells"
+  },
+  {
+    "name": "Storm",
+    "id": 5706,
+    "slug": "storm"
+  },
+  {
+    "name": "Storm RC250",
+    "id": 10050,
+    "slug": "storm-rc250"
+  },
+  {
+    "name": "Tiger",
+    "id": 4118,
+    "slug": "tiger"
+  },
+  {
+    "name": "Tourist RC150",
+    "id": 5792,
+    "slug": "tourist-rc150"
+  },
+  {
+    "name": "Trophy",
+    "id": 4119,
+    "slug": "trophy"
+  },
+  {
+    "name": "TRX",
+    "id": 10706,
+    "slug": "trx"
+  },
+  {
+    "name": "Viper",
+    "id": 5364,
+    "slug": "viper"
+  },
+  {
+    "name": "Z",
+    "id": 10707,
+    "slug": "z"
+  },
+  {
+    "name": "ZWC2-300B",
+    "id": 10791,
+    "slug": "zwc2-300b"
+  }
+]

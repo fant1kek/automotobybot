@@ -1,0 +1,42 @@
+[
+  {
+    "name": "II (W11)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1621,
+    "yearFrom": 1998,
+    "yearTo": 2005,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  },
+  {
+    "name": "I (W10)",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 1622,
+    "yearFrom": 1991,
+    "yearTo": 1998,
+    "carBodyTypes": [
+      {
+        "name": "универсал",
+        "id": 2
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

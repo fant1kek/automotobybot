@@ -1,0 +1,162 @@
+[
+  {
+    "name": "AERO",
+    "id": 11255,
+    "slug": "aero"
+  },
+  {
+    "name": "Alfa",
+    "id": 10598,
+    "slug": "alfa"
+  },
+  {
+    "name": "ARROW",
+    "id": 11260,
+    "slug": "arrow"
+  },
+  {
+    "name": "BWS",
+    "id": 11256,
+    "slug": "bws"
+  },
+  {
+    "name": "CLICK",
+    "id": 11254,
+    "slug": "click"
+  },
+  {
+    "name": "CORSA 300",
+    "id": 11245,
+    "slug": "corsa-300"
+  },
+  {
+    "name": "DUKES 200",
+    "id": 11250,
+    "slug": "dukes-200"
+  },
+  {
+    "name": "DUKES PRO",
+    "id": 11150,
+    "slug": "dukes-pro"
+  },
+  {
+    "name": "ENVY 250",
+    "id": 11246,
+    "slug": "envy-250"
+  },
+  {
+    "name": "ENVY 300",
+    "id": 11244,
+    "slug": "envy-300"
+  },
+  {
+    "name": "ENVY 300 PRO",
+    "id": 11154,
+    "slug": "envy-300-pro"
+  },
+  {
+    "name": "Fahrenheit",
+    "id": 10597,
+    "slug": "fahrenheit"
+  },
+  {
+    "name": "FAHRENHEIT 250 NG",
+    "id": 11253,
+    "slug": "fahrenheit-250-ng"
+  },
+  {
+    "name": "ICON",
+    "id": 11262,
+    "slug": "icon"
+  },
+  {
+    "name": "IDEALIST 400",
+    "id": 11247,
+    "slug": "idealist-400"
+  },
+  {
+    "name": "INDIGO 400",
+    "id": 11249,
+    "slug": "indigo-400"
+  },
+  {
+    "name": "JUMBO",
+    "id": 11263,
+    "slug": "jumbo"
+  },
+  {
+    "name": "KINETIC 300",
+    "id": 10562,
+    "slug": "kinetic-300"
+  },
+  {
+    "name": "KINETIC 300H",
+    "id": 10563,
+    "slug": "kinetic-300h"
+  },
+  {
+    "name": "MAGNETIC 300",
+    "id": 11185,
+    "slug": "magnetic-300"
+  },
+  {
+    "name": "Montana",
+    "id": 10596,
+    "slug": "montana"
+  },
+  {
+    "name": "MONTANA 250",
+    "id": 11252,
+    "slug": "montana-250"
+  },
+  {
+    "name": "MONTANA 250 NG",
+    "id": 11251,
+    "slug": "montana-250-ng"
+  },
+  {
+    "name": "NINJA 400",
+    "id": 11248,
+    "slug": "ninja-400"
+  },
+  {
+    "name": "Pitster SP1",
+    "id": 10595,
+    "slug": "pitster-sp1"
+  },
+  {
+    "name": "Pitster SP2",
+    "id": 10594,
+    "slug": "pitster-sp2"
+  },
+  {
+    "name": "PORTOFINO",
+    "id": 11257,
+    "slug": "portofino"
+  },
+  {
+    "name": "RIFLE",
+    "id": 11258,
+    "slug": "rifle"
+  },
+  {
+    "name": "SPORT FS",
+    "id": 11259,
+    "slug": "sport-fs"
+  },
+  {
+    "name": "SPRINTER 300",
+    "id": 10565,
+    "slug": "sprinter-300"
+  },
+  {
+    "name": "SPRINTER 300H",
+    "id": 10564,
+    "slug": "sprinter-300h"
+  },
+  {
+    "name": "TANK",
+    "id": 11261,
+    "slug": "tank"
+  }
+]

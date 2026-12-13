@@ -1,0 +1,22 @@
+[
+  {
+    "name": "6X",
+    "hasSevenSeats": false,
+    "hasSixSeats": false,
+    "id": 2670,
+    "yearFrom": 1998,
+    "yearTo": 2005,
+    "carBodyTypes": [
+      {
+        "name": "хэтчбек 3 дв.",
+        "id": 24
+      }
+    ],
+    "generationCarSeat": {
+      "hasSixSeats": false,
+      "hasSevenSeats": false,
+      "hasEightSeats": false,
+      "hasNineSeats": false
+    }
+  }
+]

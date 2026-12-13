@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Adiva",
+    "id": 3901,
+    "slug": "adiva"
+  },
+  {
+    "name": "Imola",
+    "id": 3902,
+    "slug": "imola"
+  },
+  {
+    "name": "Misano",
+    "id": 3903,
+    "slug": "misano"
+  },
+  {
+    "name": "Pesaro",
+    "id": 3904,
+    "slug": "pesaro"
+  },
+  {
+    "name": "Rocky",
+    "id": 10206,
+    "slug": "rocky"
+  },
+  {
+    "name": "Spider",
+    "id": 3905,
+    "slug": "spider"
+  },
+  {
+    "name": "Velvet",
+    "id": 3906,
+    "slug": "velvet"
+  },
+  {
+    "name": "YB",
+    "id": 3907,
+    "slug": "yb"
+  },
+  {
+    "name": "Zanzani",
+    "id": 3908,
+    "slug": "zanzani"
+  },
+  {
+    "name": "Zbik",
+    "id": 3909,
+    "slug": "zbik"
+  },
+  {
+    "name": "Zinzani",
+    "id": 3910,
+    "slug": "zinzani"
+  }
+]

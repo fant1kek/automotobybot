@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Estoc",
+    "id": 3334,
+    "slug": "estoc"
+  },
+  {
+    "name": "Gladiator",
+    "id": 3335,
+    "slug": "gladiator"
+  },
+  {
+    "name": "Kingcobra",
+    "id": 3336,
+    "slug": "kingcobra"
+  },
+  {
+    "name": "Quadrift",
+    "id": 3337,
+    "slug": "quadrift"
+  }
+]

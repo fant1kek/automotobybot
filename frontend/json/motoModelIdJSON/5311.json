@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Booster",
+    "id": 5313,
+    "slug": "booster"
+  },
+  {
+    "name": "Flame",
+    "id": 5314,
+    "slug": "flame"
+  },
+  {
+    "name": "Flipper",
+    "id": 5315,
+    "slug": "flipper"
+  },
+  {
+    "name": "MachG",
+    "id": 5316,
+    "slug": "machg"
+  },
+  {
+    "name": "Nitro",
+    "id": 5317,
+    "slug": "nitro"
+  },
+  {
+    "name": "Ovetto",
+    "id": 5318,
+    "slug": "ovetto"
+  },
+  {
+    "name": "Skycruiser",
+    "id": 5319,
+    "slug": "skycruiser"
+  },
+  {
+    "name": "Skyliner",
+    "id": 5320,
+    "slug": "skyliner"
+  },
+  {
+    "name": "Stunt",
+    "id": 5312,
+    "slug": "stunt"
+  },
+  {
+    "name": "X-Limit",
+    "id": 5321,
+    "slug": "x-limit"
+  },
+  {
+    "name": "X-Power",
+    "id": 5322,
+    "slug": "x-power"
+  }
+]

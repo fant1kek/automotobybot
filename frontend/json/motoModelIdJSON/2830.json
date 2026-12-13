@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Grampus",
+    "id": 4092,
+    "slug": "grampus"
+  },
+  {
+    "name": "Leopard",
+    "id": 4093,
+    "slug": "leopard"
+  },
+  {
+    "name": "Liger",
+    "id": 4094,
+    "slug": "liger"
+  },
+  {
+    "name": "QM",
+    "id": 4095,
+    "slug": "qm"
+  },
+  {
+    "name": "Sport",
+    "id": 4096,
+    "slug": "sport"
+  },
+  {
+    "name": "Variant",
+    "id": 4097,
+    "slug": "variant"
+  }
+]

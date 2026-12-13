@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Cybertruck",
+    "id": 10915,
+    "slug": "cybertruck"
+  },
+  {
+    "name": "Model 3",
+    "id": 5799,
+    "slug": "model-3"
+  },
+  {
+    "name": "Model S",
+    "id": 2522,
+    "slug": "model-s"
+  },
+  {
+    "name": "Model X",
+    "id": 5287,
+    "slug": "model-x"
+  },
+  {
+    "name": "Model Y",
+    "id": 6011,
+    "slug": "model-y"
+  },
+  {
+    "name": "Roadster",
+    "id": 2564,
+    "slug": "roadster"
+  }
+]

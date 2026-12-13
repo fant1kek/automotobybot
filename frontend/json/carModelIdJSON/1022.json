@@ -1,0 +1,102 @@
+[
+  {
+    "name": "6000",
+    "id": 1023,
+    "slug": "6000"
+  },
+  {
+    "name": "Aztek",
+    "id": 1024,
+    "slug": "aztek"
+  },
+  {
+    "name": "Bonneville",
+    "id": 1025,
+    "slug": "bonneville"
+  },
+  {
+    "name": "Fiero",
+    "id": 1026,
+    "slug": "fiero"
+  },
+  {
+    "name": "Firebird",
+    "id": 1027,
+    "slug": "firebird"
+  },
+  {
+    "name": "G3",
+    "id": 10065,
+    "slug": "g3"
+  },
+  {
+    "name": "G6",
+    "id": 1587,
+    "slug": "g6"
+  },
+  {
+    "name": "Grand AM",
+    "id": 1028,
+    "slug": "grand-am"
+  },
+  {
+    "name": "Grand Prix",
+    "id": 1029,
+    "slug": "grand-prix"
+  },
+  {
+    "name": "GTO",
+    "id": 1586,
+    "slug": "gto"
+  },
+  {
+    "name": "LeMans",
+    "id": 1030,
+    "slug": "lemans"
+  },
+  {
+    "name": "Montana",
+    "id": 1031,
+    "slug": "montana"
+  },
+  {
+    "name": "Parisienne",
+    "id": 1032,
+    "slug": "parisienne"
+  },
+  {
+    "name": "Phoenix",
+    "id": 1033,
+    "slug": "phoenix"
+  },
+  {
+    "name": "Solstice",
+    "id": 1928,
+    "slug": "solstice"
+  },
+  {
+    "name": "Sunbird",
+    "id": 1034,
+    "slug": "sunbird"
+  },
+  {
+    "name": "Sunfire",
+    "id": 1035,
+    "slug": "sunfire"
+  },
+  {
+    "name": "Torrent",
+    "id": 2179,
+    "slug": "torrent"
+  },
+  {
+    "name": "Trans Sport",
+    "id": 1037,
+    "slug": "trans-sport"
+  },
+  {
+    "name": "Vibe",
+    "id": 1038,
+    "slug": "vibe"
+  }
+]

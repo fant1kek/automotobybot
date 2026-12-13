@@ -1,0 +1,57 @@
+[
+  {
+    "name": "ATV",
+    "id": 10176,
+    "slug": "atv"
+  },
+  {
+    "name": "Dazzle",
+    "id": 10173,
+    "slug": "dazzle"
+  },
+  {
+    "name": "DRAGON 125",
+    "id": 10445,
+    "slug": "dragon-125"
+  },
+  {
+    "name": "NB300",
+    "id": 10927,
+    "slug": "nb300"
+  },
+  {
+    "name": "Sela",
+    "id": 10171,
+    "slug": "sela"
+  },
+  {
+    "name": "Sela MAX",
+    "id": 10172,
+    "slug": "sela-max"
+  },
+  {
+    "name": "Sirius",
+    "id": 10212,
+    "slug": "sirius"
+  },
+  {
+    "name": "Viking",
+    "id": 10213,
+    "slug": "viking"
+  },
+  {
+    "name": "Warrior 200",
+    "id": 10209,
+    "slug": "warrior-200"
+  },
+  {
+    "name": "К5 125",
+    "id": 10928,
+    "slug": "k5-125"
+  },
+  {
+    "name": "Н5 125",
+    "id": 10929,
+    "slug": "h5-125"
+  }
+]

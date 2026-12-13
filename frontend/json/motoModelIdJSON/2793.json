@@ -1,0 +1,267 @@
+[
+  {
+    "name": "A200",
+    "id": 10396,
+    "slug": "a200"
+  },
+  {
+    "name": "AT110",
+    "id": 10554,
+    "slug": "at110"
+  },
+  {
+    "name": "AU125",
+    "id": 10291,
+    "slug": "au125"
+  },
+  {
+    "name": "AU150",
+    "id": 10395,
+    "slug": "au150"
+  },
+  {
+    "name": "AU180",
+    "id": 10313,
+    "slug": "au180"
+  },
+  {
+    "name": "AU200",
+    "id": 10315,
+    "slug": "au200"
+  },
+  {
+    "name": "AU300",
+    "id": 10402,
+    "slug": "au300"
+  },
+  {
+    "name": "AU400",
+    "id": 11213,
+    "slug": "au400"
+  },
+  {
+    "name": "Basic",
+    "id": 5794,
+    "slug": "basic"
+  },
+  {
+    "name": "CFR",
+    "id": 3704,
+    "slug": "cfr"
+  },
+  {
+    "name": "Crazy Cat",
+    "id": 3705,
+    "slug": "crazy-cat"
+  },
+  {
+    "name": "CRF",
+    "id": 3706,
+    "slug": "crf"
+  },
+  {
+    "name": "DBR ",
+    "id": 10219,
+    "slug": "dbr"
+  },
+  {
+    "name": "EA110",
+    "id": 10552,
+    "slug": "ea110"
+  },
+  {
+    "name": "eA50",
+    "id": 10808,
+    "slug": "ea50"
+  },
+  {
+    "name": "ES50",
+    "id": 10551,
+    "slug": "es50"
+  },
+  {
+    "name": "Evolution",
+    "id": 10225,
+    "slug": "evolution"
+  },
+  {
+    "name": "GP1-SM",
+    "id": 5793,
+    "slug": "gp1-sm"
+  },
+  {
+    "name": "K1",
+    "id": 5655,
+    "slug": "k1"
+  },
+  {
+    "name": "K2 250 ENDURO",
+    "id": 5845,
+    "slug": "k2-250-enduro"
+  },
+  {
+    "name": "K2 PRO",
+    "id": 10549,
+    "slug": "k2-pro"
+  },
+  {
+    "name": "K3 300 ROAD",
+    "id": 10895,
+    "slug": "k3-300-road"
+  },
+  {
+    "name": "K3-LM 250 MX",
+    "id": 11178,
+    "slug": "k3-lm-250-mx"
+  },
+  {
+    "name": "K4",
+    "id": 5913,
+    "slug": "k4"
+  },
+  {
+    "name": "K5 300",
+    "id": 10550,
+    "slug": "k5-300"
+  },
+  {
+    "name": "K6 250",
+    "id": 10527,
+    "slug": "k6-250"
+  },
+  {
+    "name": "K6 300",
+    "id": 10528,
+    "slug": "k6-300"
+  },
+  {
+    "name": "K6-A 300 MX ",
+    "id": 10896,
+    "slug": "k6-a-300-mx"
+  },
+  {
+    "name": "K6-L",
+    "id": 5839,
+    "slug": "k6-l"
+  },
+  {
+    "name": "K6-R",
+    "id": 10228,
+    "slug": "k6-r"
+  },
+  {
+    "name": "K7-A 300 ROAD",
+    "id": 10899,
+    "slug": "k7-a-300-road"
+  },
+  {
+    "name": "KT250",
+    "id": 10201,
+    "slug": "kt250"
+  },
+  {
+    "name": "KT250-L",
+    "id": 10529,
+    "slug": "kt250-l"
+  },
+  {
+    "name": "LF",
+    "id": 3707,
+    "slug": "lf"
+  },
+  {
+    "name": "MINI KMB",
+    "id": 11097,
+    "slug": "mini-kmb"
+  },
+  {
+    "name": "S200",
+    "id": 11179,
+    "slug": "s200"
+  },
+  {
+    "name": "T1",
+    "id": 3708,
+    "slug": "t1"
+  },
+  {
+    "name": "T1 300 ENDURO",
+    "id": 10897,
+    "slug": "t1-300-enduro"
+  },
+  {
+    "name": "T1-L 250 ENDURO",
+    "id": 10898,
+    "slug": "t1-l-250-enduro"
+  },
+  {
+    "name": "T2",
+    "id": 5656,
+    "slug": "t2"
+  },
+  {
+    "name": "T2 250 Enduro",
+    "id": 11072,
+    "slug": "t2-250-enduro"
+  },
+  {
+    "name": "T3 300 ENDURO",
+    "id": 10942,
+    "slug": "t3-300-enduro"
+  },
+  {
+    "name": "T4",
+    "id": 5693,
+    "slug": "t4"
+  },
+  {
+    "name": "T4 300 ENDURO",
+    "id": 10894,
+    "slug": "t4-300-enduro"
+  },
+  {
+    "name": "TS70",
+    "id": 10809,
+    "slug": "ts70"
+  },
+  {
+    "name": "TTR",
+    "id": 3709,
+    "slug": "ttr"
+  },
+  {
+    "name": "Vortex Cat",
+    "id": 3710,
+    "slug": "vortex-cat"
+  },
+  {
+    "name": "Wild Cat",
+    "id": 3711,
+    "slug": "wild-cat"
+  },
+  {
+    "name": "YDF",
+    "id": 3712,
+    "slug": "ydf"
+  },
+  {
+    "name": "YEF",
+    "id": 3713,
+    "slug": "yef"
+  },
+  {
+    "name": "YX",
+    "id": 3714,
+    "slug": "yx"
+  },
+  {
+    "name": "А150",
+    "id": 10394,
+    "slug": "a150"
+  },
+  {
+    "name": "А300",
+    "id": 10393,
+    "slug": "a300"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "E-HS3",
+    "id": 10642,
+    "slug": "e-hs3"
+  },
+  {
+    "name": "E-HS9",
+    "id": 10276,
+    "slug": "e-hs9"
+  },
+  {
+    "name": "E-QM5",
+    "id": 10505,
+    "slug": "e-qm5"
+  },
+  {
+    "name": "H5",
+    "id": 10427,
+    "slug": "h5"
+  },
+  {
+    "name": "H9",
+    "id": 10428,
+    "slug": "h9"
+  },
+  {
+    "name": "HQ9",
+    "id": 10400,
+    "slug": "hq9"
+  },
+  {
+    "name": "HS5",
+    "id": 10429,
+    "slug": "hs5"
+  },
+  {
+    "name": "Tiangong 05",
+    "id": 10886,
+    "slug": "tiangong-05"
+  },
+  {
+    "name": "Tiangong 06",
+    "id": 10887,
+    "slug": "tiangong-06"
+  }
+]
