@@ -390,6 +390,7 @@ export default function App() {
   const [yearFrom, setYearFrom] = useState('');
   const [priceFrom, setPriceFrom] = useState('');
   const [priceTo, setPriceTo] = useState('');
+  const [currency, setCurrency] = useState('USD');
   const [capacityFrom, setCapacityFrom] = useState('');
   const [capacityTo, setCapacityTo] = useState('');
   const [bodyType, setBodyType] = useState('');
@@ -563,6 +564,7 @@ export default function App() {
       yearFrom: yearFrom ? Number(yearFrom) : null,
       priceFrom: priceFrom ? Number(priceFrom) : null,
       price: priceTo ? Number(priceTo) : null,
+      currency: currency,
       capacityFrom: capacityFrom ? Number(capacityFrom) : null,
       capacityTo: capacityTo ? Number(capacityTo) : null,
       bodyType: bodyType || null,
@@ -628,6 +630,7 @@ export default function App() {
     setYearFrom(sub.yearFrom ? String(sub.yearFrom) : '');
     setPriceFrom(sub.priceFrom ? String(sub.priceFrom) : '');
     setPriceTo(sub.price ? String(sub.price) : '');
+    setCurrency(sub.currency || 'USD');
     setCapacityFrom(sub.capacityFrom ? String(sub.capacityFrom) : '');
     setCapacityTo(sub.capacityTo ? String(sub.capacityTo) : '');
     setBodyType(sub.bodyType || '');
@@ -783,17 +786,44 @@ export default function App() {
               />
             </div>
 
-            {/* Row 4: Price from ($) + Price to ($) */}
+            {/* Row 4: Currency segment switcher & Price from / Price to */}
+            <div style={{ display: 'flex', background: '#09090B', border: '1px solid #27272A', borderRadius: '8px', padding: '2px', gap: '2px' }}>
+              {['USD', 'BYN', 'EUR', 'RUB'].map((curr) => {
+                const isActive = currency === curr;
+                return (
+                  <button
+                    key={curr}
+                    type="button"
+                    onClick={() => setCurrency(curr)}
+                    style={{
+                      flex: 1,
+                      background: isActive ? '#27272A' : 'transparent',
+                      color: isActive ? '#FAFAFA' : '#A1A1AA',
+                      border: 'none',
+                      borderRadius: '6px',
+                      padding: '8px 0',
+                      fontSize: '13px',
+                      fontWeight: 600,
+                      cursor: 'pointer',
+                      transition: 'all 0.2s ease'
+                    }}
+                  >
+                    {curr}
+                  </button>
+                );
+              })}
+            </div>
+
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
               <input
                 type="number"
-                placeholder="Цена от ($)"
+                placeholder={`Цена от (${currency})`}
                 value={priceFrom}
                 onChange={(e) => setPriceFrom(e.target.value)}
               />
               <input
                 type="number"
-                placeholder="Цена до ($)"
+                placeholder={`Цена до (${currency})`}
                 value={priceTo}
                 onChange={(e) => setPriceTo(e.target.value)}
               />
@@ -1051,10 +1081,15 @@ export default function App() {
           ) : (
             subscriptions.map((sub) => {
               const title = `${sub.brandName || 'Любая марка'} ${sub.modelName || ''} ${sub.generationName ? `(${sub.generationName})` : ''}`.trim();
+              const curr = sub.currency || 'USD';
+              const symMap = { USD: '$', BYN: 'BYN', EUR: '€', RUB: '₽' };
+              const sym = symMap[curr] || '$';
+              const priceStr = sub.price ? `до ${sub.price.toLocaleString('ru-RU')} ${sym}` : null;
+
               const details = [
                 sub.type === 'car' ? 'Авто' : 'Мото',
                 sub.yearFrom ? `от ${sub.yearFrom} г.` : null,
-                sub.price ? `до ${sub.price} $` : null,
+                priceStr,
                 sub.engineType ? `двигатель: ${sub.engineType}` : null,
                 sub.transmission ? `коробка: ${sub.transmission}` : null
               ].filter(Boolean).join(', ');

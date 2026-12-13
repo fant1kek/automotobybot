@@ -10,6 +10,12 @@ const motoSchema = new mongoose.Schema({
     year: Number,
     city: String,
     price: Number,
+    prices: {
+      usd: Number,
+      byn: Number,
+      eur: Number,
+      rub: Number
+    },
     engineType: String,
     engineCapacity: String,
     type: String,

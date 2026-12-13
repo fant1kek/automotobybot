@@ -14,6 +14,7 @@ const carSubscriptionSchema = new mongoose.Schema({
     transmission: String,
     price: Number,
     priceFrom: Number,
+    currency: { type: String, enum: ['USD', 'BYN', 'EUR', 'RUB'], default: 'USD' },
     capacityFrom: Number,
     capacityTo: Number,
     bodyType: String,

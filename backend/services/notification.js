@@ -32,15 +32,19 @@ async function notification(newItem) {
             'subscriptions.brandId': brandId
         });
 
-        const users = allUsers.filter(user => {
-            return (user.subscriptions || []).some(sub => {
+        const usersWithSubs = [];
+        for (const user of allUsers) {
+            const matchedSubs = (user.subscriptions || []).filter(sub => {
                 if (sub.type !== itemType || Number(sub.brandId) !== brandId) return false;
                 if (sub.modelId && Number(sub.modelId) !== 0 && Number(sub.modelId) !== modelId) return false;
                 if (sub.generationId && Number(sub.generationId) !== 0 && Number(sub.generationId) !== generationId) return false;
                 
-                // price: priceFrom and price (to)
-                if (sub.price && Number(sub.price) !== 0 && price > Number(sub.price)) return false;
-                if (sub.priceFrom && Number(sub.priceFrom) !== 0 && price < Number(sub.priceFrom)) return false;
+                const cur = (sub.currency || 'USD').toLowerCase();
+                const adPrice = newItem.prices?.[cur] ?? newItem.price;
+                if (adPrice == null) return false;
+
+                if (sub.price && Number(sub.price) !== 0 && adPrice > Number(sub.price)) return false;
+                if (sub.priceFrom && Number(sub.priceFrom) !== 0 && adPrice < Number(sub.priceFrom)) return false;
 
                 if (sub.yearFrom && Number(sub.yearFrom) !== 0 && advertYear > 0 && advertYear < Number(sub.yearFrom)) return false;
 
@@ -133,9 +137,12 @@ async function notification(newItem) {
 
                 return true;
             });
-        });
+            if (matchedSubs.length > 0) {
+                usersWithSubs.push({ user, matchedSubs });
+            }
+        }
 
-        if (!users.length) return;
+        if (!usersWithSubs.length) return;
 
         const icon = itemType === 'moto' ? '🏍' : '🚗';
         const brand = `${newItem.brandName || ''} ${newItem.modelName || ''} ${newItem.generationName || ''}`.trim().toUpperCase();
@@ -154,17 +161,37 @@ async function notification(newItem) {
             sourceName = 'av.by';
         }
 
-        const message = [
-            `🚀 <b>НАЙДЕНО НОВОЕ ОБЪЯВЛЕНИЕ</b> [${sourceName}]\n`,
-            `${icon} <b><a href="${newItem.url}">${brand}</a></b>`,
-            specs ? `⚙️ ${specs}` : '',
-            newItem.city ? `📍 Город: ${newItem.city}` : '',
-            `💰 Цена: <b>${price.toLocaleString('ru-RU')} $</b>`,
-        ].filter(Boolean).join('\n');
+        const currencySymbols = {
+            usd: '$',
+            byn: 'BYN',
+            eur: '€',
+            rub: '₽'
+        };
 
-        const tasks = users.map(user => {
+        const tasks = usersWithSubs.map(({ user, matchedSubs }) => {
             return limit(async () => {
                 try {
+                    // Send to user for each matched sub or a unique message. Usually unique per user.
+                    // If a user has multiple matched subs with different currencies, we can format for the first or pick default.
+                    const sub = matchedSubs[0];
+                    const cur = (sub.currency || 'USD').toLowerCase();
+                    const adPrice = newItem.prices?.[cur] ?? price;
+                    const sym = currencySymbols[cur] || '$';
+                    const formattedPrice = `${Math.round(adPrice).toLocaleString('ru-RU')} ${sym}`;
+                    
+                    let usdEq = '';
+                    if (cur !== 'usd' && newItem.prices?.usd != null) {
+                        usdEq = ` (${Math.round(newItem.prices.usd).toLocaleString('ru-RU')} $)`;
+                    }
+
+                    const message = [
+                        `🚀 <b>НАЙДЕНО НОВОЕ ОБЪЯВЛЕНИЕ</b> [${sourceName}]\n`,
+                        `${icon} <b><a href="${newItem.url}">${brand}</a></b>`,
+                        specs ? `⚙️ ${specs}` : '',
+                        newItem.city ? `📍 Город: ${newItem.city}` : '',
+                        `💰 Цена: <b>${formattedPrice}</b>${usdEq}`,
+                    ].filter(Boolean).join('\n');
+
                     await bot.telegram.sendMessage(user.userId, message, {
                         parse_mode: 'HTML',
                         disable_web_page_preview: true,
@@ -183,7 +210,7 @@ async function notification(newItem) {
         });
 
         await Promise.allSettled(tasks);
-        console.log(`[РАССЫЛКА] Объявление: ${brand} | Отправлено: ${successCount} | Ошибок: ${errorCount} | Всего: ${users.length}`);
+        console.log(`[РАССЫЛКА] Объявление: ${brand} | Отправлено: ${successCount} | Ошибок: ${errorCount} | Всего: ${usersWithSubs.length}`);
         
     } catch (err) {
         console.error("❌ Критическая ошибка в notification:", err);
