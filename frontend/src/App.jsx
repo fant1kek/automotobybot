@@ -914,10 +914,10 @@ export default function App() {
           </div>
           <div>
             <h1 style={{ fontSize: '16px', fontWeight: 600, color: '#FAFAFA', margin: 0 }}>
-              {activeNavTab === 'saved' ? 'Мои подписки' : (editingSubId ? 'Редактирование' : 'Новая подписка')}
+              {activeNavTab === 'filters' ? 'Мои подписки' : (editingSubId ? 'Редактирование' : 'Новая подписка')}
             </h1>
             <p style={{ fontSize: '12px', color: '#A1A1AA', margin: '2px 0 0' }}>
-              {activeNavTab === 'saved' ? `Активных фильтров: ${subscriptions.length}` : (editingSubId ? 'Измените параметры поиска' : 'Уведомления о свежих авто')}
+              {activeNavTab === 'filters' ? `Активных фильтров: ${subscriptions.length}` : (editingSubId ? 'Измените параметры поиска' : 'Уведомления о свежих авто')}
             </p>
           </div>
         </div>

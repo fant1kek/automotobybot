@@ -43,7 +43,7 @@ html, body {
   overflow-y: auto;
   scrollbar-width: none;
   ms-overflow-style: none;
-  padding-bottom: 16px;
+  padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px));
   box-sizing: border-box;
   overscroll-behavior-y: none;
 }
