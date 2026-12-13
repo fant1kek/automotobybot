@@ -14,7 +14,9 @@ function SearchableSelect({
   placeholder,
   allOptionLabel = 'Все',
   disabled = false,
-  isBrand = false
+  isBrand = false,
+  tab = 'car',
+  popularBrands = []
 }) {
   const [isOpen, setIsOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
@@ -71,12 +73,28 @@ function SearchableSelect({
   let otherList = filteredOptions;
 
   if (isBrand && !query) {
-    const popularSet = new Set(POPULAR_BRANDS.map(b => b.toLowerCase()));
+    const fallbackBrands = ['Audi', 'BMW', 'Mercedes-Benz', 'Volkswagen', 'Toyota', 'Geely'];
+    const backendPopularForType = popularBrands
+      .filter(item => item.type === tab)
+      .map(item => item.brandName);
+
+    const mergedNames = [...backendPopularForType, ...fallbackBrands];
+    // Remove duplicates while preserving order
+    const uniqueNames = [];
+    for (const name of mergedNames) {
+      if (!uniqueNames.some(n => n.toLowerCase() === name.toLowerCase())) {
+        uniqueNames.push(name);
+      }
+    }
+
+    const slicedNames = uniqueNames.slice(0, 6);
+    const popularSet = new Set(slicedNames.map(b => b.toLowerCase()));
+
     popularList = normalizedOptions.filter(o => popularSet.has(o.name.toLowerCase()));
-    // Sort popular list in the order of POPULAR_BRANDS
+    // Sort popular list in the order of slicedNames
     popularList.sort((a, b) => {
-      const idxA = POPULAR_BRANDS.findIndex(pb => pb.toLowerCase() === a.name.toLowerCase());
-      const idxB = POPULAR_BRANDS.findIndex(pb => pb.toLowerCase() === b.name.toLowerCase());
+      const idxA = slicedNames.findIndex(pb => pb.toLowerCase() === a.name.toLowerCase());
+      const idxB = slicedNames.findIndex(pb => pb.toLowerCase() === b.name.toLowerCase());
       return idxA - idxB;
     });
 
@@ -375,6 +393,7 @@ export default function App() {
   const [transmission, setTransmission] = useState('');
 
   const [subscriptions, setSubscriptions] = useState([]);
+  const [popularBrands, setPopularBrands] = useState([]);
   const [loading, setLoading] = useState(false);
   const [editingSubId, setEditingSubId] = useState(null);
 
@@ -464,7 +483,7 @@ export default function App() {
       .catch((err) => console.error('Error fetching generations:', err));
   }, [selectedModel, selectedBrand, tab]);
 
-  // Fetch user subscriptions
+  // Fetch user subscriptions & popular brands
   const fetchSubscriptions = () => {
     const initData = window.Telegram?.WebApp?.initData || '';
     fetch(`${API_BASE_URL}/api/subscriptions`, {
@@ -476,6 +495,13 @@ export default function App() {
       .then((data) => {
         if (Array.isArray(data)) {
           setSubscriptions(data);
+        } else if (data && typeof data === 'object') {
+          if (Array.isArray(data.subscriptions)) {
+            setSubscriptions(data.subscriptions);
+          }
+          if (Array.isArray(data.popularBrands)) {
+            setPopularBrands(data.popularBrands);
+          }
         }
       })
       .catch((err) => console.error('Error fetching subscriptions:', err));
@@ -654,6 +680,8 @@ export default function App() {
                 placeholder="Все марки"
                 allOptionLabel="Все марки"
                 isBrand={true}
+                tab={tab}
+                popularBrands={popularBrands}
               />
             </div>
 

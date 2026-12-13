@@ -48,10 +48,24 @@ function validateTelegramInitData(req, res, next) {
 async function getSubscriptions(req, res) {
     try {
         const user = await User.findOne({ userId: req.telegramUserId });
-        if (!user) {
-            return res.json([]);
-        }
-        res.json(user.subscriptions || []);
+        const popularAgg = await User.aggregate([
+            { $unwind: '$subscriptions' },
+            { $match: { 'subscriptions.brandName': { $nin: [null, ''] } } },
+            {
+                $group: {
+                    _id: { type: '$subscriptions.type', brandName: '$subscriptions.brandName' },
+                    count: { $sum: 1 }
+                }
+            },
+            { $sort: { count: -1 } },
+            { $limit: 12 }
+        ]);
+        const popularBrands = popularAgg.map(item => ({
+            type: item._id.type || 'car',
+            brandName: item._id.brandName,
+            count: item.count
+        }));
+        res.json({ subscriptions: user?.subscriptions || [], popularBrands });
     } catch (err) {
         console.error('Error fetching subscriptions:', err);
         res.status(500).json({ error: 'Internal server error' });
