@@ -380,6 +380,8 @@ function SearchableSelect({
 
 export default function App() {
   const [activeNavTab, setActiveNavTab] = useState('create'); // 'create' or 'filters'
+  const [isNavVisible, setIsNavVisible] = useState(true);
+  const lastScrollY = useRef(0);
   const [isDragging, setIsDragging] = useState(false);
   const [dragProgress, setDragProgress] = useState(0);
   const dragStartRef = useRef(null);
@@ -418,6 +420,32 @@ export default function App() {
   const [popularBrands, setPopularBrands] = useState([]);
   const [loading, setLoading] = useState(false);
   const [editingSubId, setEditingSubId] = useState(null);
+
+  // Автоскрытие нижней панели навигации при прокрутке
+  useEffect(() => {
+    const handleScroll = () => {
+      const currentScrollY = window.scrollY;
+      if (Math.abs(currentScrollY - lastScrollY.current) < 8) return;
+
+      if (currentScrollY <= 15) {
+        setIsNavVisible(true);
+      } else if (currentScrollY > lastScrollY.current && !isDragging) {
+        setIsNavVisible(false);
+      } else if (currentScrollY < lastScrollY.current) {
+        setIsNavVisible(true);
+      }
+
+      lastScrollY.current = currentScrollY;
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, [isDragging]);
+
+  // Сброс видимости навигации при переключении вкладки
+  useEffect(() => {
+    setIsNavVisible(true);
+  }, [activeNavTab, tab]);
 
   // Telegram WebApp init & viewport height sync
   useEffect(() => {
@@ -1203,7 +1231,7 @@ export default function App() {
       {/* Floating Capsule Nav Bar */}
       <nav 
         ref={navRef}
-        className={`bottom-nav ${activeNavTab === 'filters' && !isDragging ? 'tab-saved' : ''}`}
+        className={`bottom-nav ${activeNavTab === 'filters' && !isDragging ? 'tab-saved' : ''} ${!isNavVisible ? 'nav-hidden' : ''}`}
         onPointerDown={(e) => {
           const navEl = navRef.current;
           if (!navEl) return;
