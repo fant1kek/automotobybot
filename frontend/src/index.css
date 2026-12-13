@@ -57,3 +57,27 @@ select:focus, input:focus {
   border-color: #6366F1;
   outline: none;
 }
+
+.bottom-nav {
+  position: fixed;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.nav-indicator {
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 6px;
+  width: calc(50% - 9px);
+  background: #27272A;
+  border-radius: 999px;
+  z-index: 1;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.bottom-nav.tab-saved .nav-indicator {
+  transform: translateX(calc(100% + 6px));
+}

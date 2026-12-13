@@ -522,25 +522,29 @@ export default function App() {
       )}
 
       {/* Floating Capsule Nav Bar */}
-      <nav style={{
-        position: 'fixed',
-        left: '16px',
-        right: '16px',
-        bottom: 'calc(12px + env(safe-area-inset-bottom, 8px))',
-        maxWidth: '488px',
-        margin: '0 auto',
-        zIndex: 50,
-        background: 'rgba(24, 24, 27, 0.92)',
-        backdropFilter: 'blur(12px)',
-        WebkitBackdropFilter: 'blur(12px)',
-        border: '1px solid #27272A',
-        borderRadius: '999px',
-        padding: '6px',
-        display: 'grid',
-        gridTemplateColumns: '1fr 1fr',
-        gap: '6px',
-        boxShadow: '0 8px 24px rgba(0, 0, 0, 0.5)'
-      }}>
+      <nav 
+        className={`bottom-nav ${activeNavTab === 'filters' ? 'tab-saved' : ''}`}
+        style={{
+          position: 'fixed',
+          left: '16px',
+          right: '16px',
+          bottom: 'calc(12px + env(safe-area-inset-bottom, 8px))',
+          maxWidth: '488px',
+          margin: '0 auto',
+          zIndex: 50,
+          background: 'rgba(24, 24, 27, 0.92)',
+          backdropFilter: 'blur(12px)',
+          WebkitBackdropFilter: 'blur(12px)',
+          border: '1px solid #27272A',
+          borderRadius: '999px',
+          padding: '6px',
+          display: 'grid',
+          gridTemplateColumns: '1fr 1fr',
+          gap: '6px',
+          boxShadow: '0 8px 24px rgba(0, 0, 0, 0.5)'
+        }}
+      >
+        <div className="nav-indicator" />
         {/* Button 1: Create */}
         <button
           type="button"
@@ -551,6 +555,8 @@ export default function App() {
             setActiveNavTab('create');
           }}
           style={{
+            position: 'relative',
+            zIndex: 2,
             height: '44px',
             borderRadius: '999px',
             border: 'none',
@@ -560,11 +566,11 @@ export default function App() {
             gap: '8px',
             cursor: 'pointer',
             whiteSpace: 'nowrap',
-            background: activeNavTab === 'create' ? '#27272A' : 'transparent',
+            background: 'transparent',
             color: activeNavTab === 'create' ? '#FAFAFA' : '#A1A1AA',
             fontSize: '13px',
             fontWeight: 500,
-            transition: 'background 0.2s, color 0.2s'
+            transition: 'color 0.2s ease'
           }}
         >
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
@@ -580,6 +586,8 @@ export default function App() {
           type="button"
           onClick={() => setActiveNavTab('filters')}
           style={{
+            position: 'relative',
+            zIndex: 2,
             height: '44px',
             borderRadius: '999px',
             border: 'none',
@@ -589,11 +597,11 @@ export default function App() {
             gap: '8px',
             cursor: 'pointer',
             whiteSpace: 'nowrap',
-            background: activeNavTab === 'filters' ? '#27272A' : 'transparent',
+            background: 'transparent',
             color: activeNavTab === 'filters' ? '#FAFAFA' : '#A1A1AA',
             fontSize: '13px',
             fontWeight: 500,
-            transition: 'background 0.2s, color 0.2s'
+            transition: 'color 0.2s ease'
           }}
         >
           <div style={{ position: 'relative', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
