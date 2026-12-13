@@ -13,21 +13,61 @@ async function notification(newItem) {
         const modelId = Number(newItem.modelId) || 0;
         const price = Number(newItem.price) || 0;
         const generationId = Number(newItem.generationId) || 0;
+        const advertYear = Number(newItem.year) || 0;
+        const advertEngineType = (newItem.engineType || '').toLowerCase().trim();
+        const advertTransmission = (newItem.transmission || '').toLowerCase().trim();
 
-        const users = await User.find({
+        const allUsers = await User.find({
             isBanned: false,
             isBlocked: false,
-            subscriptions: {
-                $elemMatch: {
-                    type: itemType,
-                    brandId: brandId,
-                    $and: [
-                        { $or: [{ modelId: { $in: [null, 0] } }, { modelId: modelId }] },
-                        { $or: [{ price: { $in: [null, 0] } }, { price: { $gte: price } }] },
-                        { $or: [{ generationId: { $in: [null, 0] } }, { generationId: generationId }] }
-                    ]
+            'subscriptions.type': itemType,
+            'subscriptions.brandId': brandId
+        });
+
+        const users = allUsers.filter(user => {
+            return (user.subscriptions || []).some(sub => {
+                if (sub.type !== itemType || Number(sub.brandId) !== brandId) return false;
+                if (sub.modelId && Number(sub.modelId) !== 0 && Number(sub.modelId) !== modelId) return false;
+                if (sub.generationId && Number(sub.generationId) !== 0 && Number(sub.generationId) !== generationId) return false;
+                if (sub.price && Number(sub.price) !== 0 && Number(sub.price) < price) return false;
+                if (sub.yearFrom && Number(sub.yearFrom) !== 0 && advertYear > 0 && advertYear < Number(sub.yearFrom)) return false;
+
+                if (sub.engineType && sub.engineType.trim() !== '') {
+                    const subEng = sub.engineType.toLowerCase().trim();
+                    const engMap = {
+                        'petrol': ['petrol', 'бензин'],
+                        'diesel': ['diesel', 'дизель'],
+                        'electric': ['electric', 'электро'],
+                        'hybrid': ['hybrid', 'гибрид'],
+                        'бензин': ['petrol', 'бензин'],
+                        'дизель': ['diesel', 'дизель'],
+                        'электро': ['electric', 'электро'],
+                        'гибрид': ['hybrid', 'гибрид']
+                    };
+                    const allowedEngines = engMap[subEng] || [subEng];
+                    if (!allowedEngines.includes(advertEngineType)) {
+                        return false;
+                    }
                 }
-            }
+
+                if (sub.transmission && sub.transmission.trim() !== '') {
+                    const subTrans = sub.transmission.toLowerCase().trim();
+                    const transMap = {
+                        'automatic': ['automatic', 'автоматическая', 'автомат'],
+                        'manual': ['manual', 'механическая', 'механика'],
+                        'автоматическая': ['automatic', 'автоматическая', 'автомат'],
+                        'автомат': ['automatic', 'автоматическая', 'автомат'],
+                        'механическая': ['manual', 'механическая', 'механика'],
+                        'механика': ['manual', 'механическая', 'механика']
+                    };
+                    const allowedTrans = transMap[subTrans] || [subTrans];
+                    if (!allowedTrans.includes(advertTransmission)) {
+                        return false;
+                    }
+                }
+
+                return true;
+            });
         });
 
         if (!users.length) return;
@@ -41,8 +81,16 @@ async function notification(newItem) {
             newItem.transmission || ''
         ].filter(Boolean).join(', ');
 
+        const sourceId = String(newItem.id || '');
+        let sourceName = 'av.by';
+        if (sourceId.startsWith('kufar_') || newItem.source === 'kufar') {
+            sourceName = 'Kufar';
+        } else if (sourceId.startsWith('av_') || newItem.source === 'avby') {
+            sourceName = 'av.by';
+        }
+
         const message = [
-            `🚀 <b>НАЙДЕНО НОВОЕ ОБЪЯВЛЕНИЕ</b>\n`,
+            `🚀 <b>НАЙДЕНО НОВОЕ ОБЪЯВЛЕНИЕ</b> [${sourceName}]\n`,
             `${icon} <b><a href="${newItem.url}">${brand}</a></b>`,
             specs ? `⚙️ ${specs}` : '',
             newItem.city ? `📍 Город: ${newItem.city}` : '',
@@ -56,7 +104,7 @@ async function notification(newItem) {
                         parse_mode: 'HTML',
                         disable_web_page_preview: true,
                         reply_markup: {
-                            inline_keyboard: [[{ text: '🌐 Открыть на av.by', url: newItem.url }]]
+                            inline_keyboard: [[{ text: `🌐 Открыть на ${sourceName}`, url: newItem.url }]]
                         }
                     });
                     successCount++;

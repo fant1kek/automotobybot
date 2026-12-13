@@ -1,59 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Подписки на авто и мото</title>
-    <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoMotoBy Bot</title>
     <script src="https://telegram.org/js/telegram-web-app.js"></script>
-</head>
-<body>
-    <div class="container">
-        <h1>Фильтры подписок</h1>
-
-        <div class="transport-toggle">
-            <button type="button" id="btnCar" class="toggle-btn active">Авто</button>
-            <button type="button" id="btnMoto" class="toggle-btn">Мото</button>
-        </div>
-
-        <form id="subscriptionForm">
-            <div class="form-group">
-                <label for="brandSelect">Марка</label>
-                <select id="brandSelect" required>
-                    <option value="">Выберите марку...</option>
-                </select>
-            </div>
-
-            <div class="form-group">
-                <label for="modelSelect">Модель</label>
-                <select id="modelSelect" required disabled>
-                    <option value="">Сначала выберите марку...</option>
-                </select>
-            </div>
-
-            <div class="form-group" id="generationGroup" style="display: none;">
-                <label for="generationSelect">Поколение</label>
-                <select id="generationSelect">
-                    <option value="">Все поколения</option>
-                </select>
-            </div>
-
-            <div class="form-group">
-                <label for="maxPriceInput">Максимальная цена ($)</label>
-                <input type="number" id="maxPriceInput" placeholder="Например, 15000" min="0" step="100">
-            </div>
-
-            <button type="submit" class="submit-btn" id="submitBtn">Добавить подписку</button>
-        </form>
-
-        <section class="subscriptions-section">
-            <h2>Мои подписки</h2>
-            <div id="subscriptionsList" class="subscriptions-list">
-                <p class="empty-text">Загрузка подписок...</p>
-            </div>
-        </section>
-    </div>
-
-    <script src="app.js"></script>
-</body>
+  </head>
+  <body class="bg-[#09090B] text-[#FAFAFA] min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

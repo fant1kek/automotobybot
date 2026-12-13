@@ -60,7 +60,7 @@ async function getSubscriptions(req, res) {
 
 async function addSubscription(req, res) {
     try {
-        const { brandName, brandId, modelName, modelId, generationName, generationId, price, type } = req.body;
+        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, engineType, transmission, price, type } = req.body;
         
         let user = await User.findOne({ userId: req.telegramUserId });
         if (!user) {
@@ -80,6 +80,9 @@ async function addSubscription(req, res) {
             modelId,
             generationName,
             generationId,
+            yearFrom: yearFrom ? Number(yearFrom) : undefined,
+            engineType: engineType || undefined,
+            transmission: transmission || undefined,
             price: price ? Number(price) : undefined,
             type: type || 'car',
             updatedAt: new Date()

@@ -9,6 +9,9 @@ const carSubscriptionSchema = new mongoose.Schema({
     modelId: Number,
     generationName: String,
     generationId: Number,
+    yearFrom: Number,
+    engineType: String,
+    transmission: String,
     price: Number,
     type: { type: String, enum: ['car', 'moto'], default: 'car' },
     updatedAt: { type: Date, default: Date.now }
