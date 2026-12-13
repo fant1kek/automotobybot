@@ -543,12 +543,11 @@ function MultiSelect({
 
 export default function App() {
   const [activeNavTab, setActiveNavTab] = useState('create'); // 'create' or 'filters'
-  const [isNavVisible, setIsNavVisible] = useState(true);
-  const lastScrollY = useRef(0);
   const [isDragging, setIsDragging] = useState(false);
   const [dragProgress, setDragProgress] = useState(0);
   const didDragRef = useRef(false);
   const dragStartRef = useRef(null);
+  const dragStartPosRef = useRef({ x: 0, y: 0 });
   const navRef = useRef(null);
   const hapticTriggeredRef = useRef(false);
   const [tab, setTab] = useState('car'); // 'car' or 'moto'
@@ -585,40 +584,7 @@ export default function App() {
   const [loading, setLoading] = useState(false);
   const [editingSubId, setEditingSubId] = useState(null);
 
-  // Автоскрытие нижней панели навигации при прокрутке
-  useEffect(() => {
-    let lastScrollTop = 0;
-    const handleScroll = (e) => {
-      const target = e.target;
-      // Игнорируем внутреннюю прокрутку выпадающих списков
-      if (target instanceof HTMLElement && target.closest('.select-dropdown, .custom-dropdown')) return;
-
-      const currentScrollTop =
-        target === document || target === document.documentElement
-          ? window.scrollY || document.documentElement.scrollTop
-          : target.scrollTop;
-
-      if (typeof currentScrollTop !== 'number') return;
-      if (Math.abs(currentScrollTop - lastScrollTop) < 6) return;
-
-      if (currentScrollTop <= 15) {
-        setIsNavVisible(true);
-      } else if (currentScrollTop > lastScrollTop) {
-        setIsNavVisible(false);
-      } else {
-        setIsNavVisible(true);
-      }
-      lastScrollTop = currentScrollTop;
-    };
-
-    window.addEventListener('scroll', handleScroll, true);
-    return () => window.removeEventListener('scroll', handleScroll, true);
-  }, []);
-
-  // Сброс видимости навигации при переключении вкладки
-  useEffect(() => {
-    setIsNavVisible(true);
-  }, [activeNavTab, tab]);
+  // Автоскрытие нижней панели навигации при прокрутке удалено
 
   // Telegram WebApp init & viewport height sync
   useEffect(() => {
@@ -1421,16 +1387,20 @@ export default function App() {
       {/* Floating Capsule Nav Bar */}
       <nav 
         ref={navRef}
-        className={`bottom-nav ${activeNavTab === 'filters' && !isDragging ? 'tab-saved' : ''} ${!isNavVisible ? 'nav-hidden' : ''}`}
+        className={`bottom-nav ${activeNavTab === 'filters' && !isDragging ? 'tab-saved' : ''}`}
         onPointerDown={(e) => {
           dragStartRef.current = e.clientX;
+          dragStartPosRef.current = { x: e.clientX, y: e.clientY };
           didDragRef.current = false;
           hapticTriggeredRef.current = false;
         }}
         onPointerMove={(e) => {
           if (dragStartRef.current === null || !navRef.current) return;
-          const dx = e.clientX - dragStartRef.current;
-          if (!didDragRef.current && Math.abs(dx) > 6) {
+          const dx = e.clientX - dragStartPosRef.current.x;
+          const dy = e.clientY - dragStartPosRef.current.y;
+          const distance = Math.hypot(dx, dy);
+
+          if (!didDragRef.current && distance > 6) {
             didDragRef.current = true;
             setIsDragging(true);
             try {
@@ -1492,7 +1462,8 @@ export default function App() {
           display: 'grid',
           gridTemplateColumns: '1fr 1fr',
           gap: '6px',
-          boxShadow: '0 8px 24px rgba(0, 0, 0, 0.5)'
+          boxShadow: '0 8px 24px rgba(0, 0, 0, 0.5)',
+          pointerEvents: 'auto'
         }}
       >
         <div 
@@ -1513,7 +1484,6 @@ export default function App() {
                 resetForm();
               }
               setActiveNavTab('create');
-              setIsNavVisible(true);
             }
           }}
           style={{
@@ -1546,7 +1516,6 @@ export default function App() {
           onClick={() => {
             if (!didDragRef.current) {
               setActiveNavTab('filters');
-              setIsNavVisible(true);
             }
           }}
           style={{
