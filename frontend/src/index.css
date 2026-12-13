@@ -17,8 +17,25 @@ html, body {
   overscroll-behavior: none;
 }
 
-html::-webkit-scrollbar, body::-webkit-scrollbar {
-  display: none;
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 0 8px;
+}
+
+.app-header h1 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #FAFAFA;
+  margin: 0;
+}
+
+.app-header p {
+  font-size: 12px;
+  color: #A1A1AA;
+  margin: 2px 0 0;
 }
 
 .app-container {
