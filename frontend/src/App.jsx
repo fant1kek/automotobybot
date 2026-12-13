@@ -23,6 +23,7 @@ function SearchableSelect({
   placeholder,
   allOptionLabel = 'Все',
   disabled = false,
+  allowClear = true,
   isBrand = false,
   tab = 'car',
   popularBrands = [],
@@ -250,6 +251,7 @@ function SearchableSelect({
             className="searchable-list"
           >
             {/* Reset / All Option */}
+            {allowClear && (
             <div
               onClick={() => {
                 onChange('');
@@ -281,6 +283,7 @@ function SearchableSelect({
                 </svg>
               )}
             </div>
+            )}
 
             {/* Popular Section (Brands only when no query) */}
             {isBrand && !query && popularList.length > 0 && (
@@ -889,7 +892,7 @@ export default function App() {
     : Array.from(new Set(Object.values(BELARUS_LOCATIONS).flat()));
 
   return (
-    <div className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: '16px 16px 120px 16px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
+    <div className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: '16px 16px 36px 16px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
       <h1 className="text-xl font-bold text-center text-[#FAFAFA]">
         {activeNavTab === 'create'
           ? (editingSubId ? 'Редактирование фильтра' : 'AutoMotoBy Фильтры')
@@ -1011,7 +1014,7 @@ export default function App() {
                 value={yearFrom}
                 onChange={(val) => setYearFrom(val)}
                 options={YEAR_OPTIONS.map(y => ({ id: String(y), name: String(y) }))}
-                placeholder="Год от (Любой)"
+                placeholder="Год от"
                 allOptionLabel="Год от (Любой)"
                 searchable={false}
               />
@@ -1019,7 +1022,7 @@ export default function App() {
                 value={yearTo}
                 onChange={(val) => setYearTo(val)}
                 options={YEAR_OPTIONS.map(y => ({ id: String(y), name: String(y) }))}
-                placeholder="Год до (Любой)"
+                placeholder="Год до"
                 allOptionLabel="Год до (Любой)"
                 searchable={false}
               />
@@ -1050,6 +1053,7 @@ export default function App() {
                 ]}
                 placeholder="USD"
                 allOptionLabel="USD"
+                allowClear={false}
                 searchable={false}
               />
             </div>
@@ -1131,7 +1135,7 @@ export default function App() {
                     value={capacityFrom}
                     onChange={(val) => setCapacityFrom(val)}
                     options={CAPACITY_OPTIONS.map(cap => ({ id: String(cap), name: `${cap} л.` }))}
-                    placeholder="Объем от (Любой)"
+                    placeholder="Объем от"
                     allOptionLabel="Объем от (Любой)"
                     searchable={false}
                   />
@@ -1139,7 +1143,7 @@ export default function App() {
                     value={capacityTo}
                     onChange={(val) => setCapacityTo(val)}
                     options={CAPACITY_OPTIONS.map(cap => ({ id: String(cap), name: `${cap} л.` }))}
-                    placeholder="Объем до (Любой)"
+                    placeholder="Объем до"
                     allOptionLabel="Объем до (Любой)"
                     searchable={false}
                   />
@@ -1169,7 +1173,7 @@ export default function App() {
                       { id: 'coupe', name: 'Купе' },
                       { id: 'liftback', name: 'Лифтбек' }
                     ]}
-                    placeholder="Кузов (все)"
+                    placeholder="Кузов"
                     allOptionLabel="Кузов (все)"
                     searchable={false}
                   />
@@ -1181,7 +1185,7 @@ export default function App() {
                       { id: 'rear', name: 'Задний' },
                       { id: 'full', name: 'Полный' }
                     ]}
-                    placeholder="Привод (все)"
+                    placeholder="Привод"
                     allOptionLabel="Привод (все)"
                     searchable={false}
                   />
@@ -1196,15 +1200,16 @@ export default function App() {
                       setCity('');
                     }}
                     options={Object.keys(BELARUS_LOCATIONS)}
-                    placeholder="Область (все)"
+                    placeholder="Область"
                   />
-                  <SearchableSelect
-                    value={city}
-                    onChange={(id) => setCity(id)}
-                    options={cityOptions}
-                    placeholder="Все города"
-                    allOptionLabel="Все города"
-                  />
+                 <SearchableSelect
+                   value={city}
+                   onChange={(id) => setCity(id)}
+                   options={cityOptions}
+                   placeholder="Все города"
+                   allOptionLabel="Все города"
+                   disabled={regions.length === 0}
+                 />
                 </div>
 
                 {/* 9. Condition */}
@@ -1217,7 +1222,7 @@ export default function App() {
                       { id: 'новый', name: 'Новый' },
                       { id: 'аварийный', name: 'Аварийный' }
                     ]}
-                    placeholder="Состояние (любое)"
+                    placeholder="Состояние"
                     allOptionLabel="Состояние (любое)"
                     searchable={false}
                   />
@@ -1432,7 +1437,7 @@ export default function App() {
               );
             })
           )}
-          <div style={{ height: '120px', flexShrink: 0 }} />
+        <div style={{ height: '36px', flexShrink: 0 }} />
         </div>
       )}
 
