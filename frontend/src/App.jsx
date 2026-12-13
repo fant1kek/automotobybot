@@ -721,7 +721,7 @@ export default function App() {
     setCapacityTo('');
     setBodyType('');
     setDriveType('');
-    setRegion('');
+    setRegions([]);
     setCity('');
     setMileageTo('');
     setCondition('');
@@ -830,7 +830,7 @@ export default function App() {
 
     const hasAdvanced = Boolean(
       sub.priceFrom || sub.capacityFrom || sub.capacityTo || sub.bodyType ||
-      sub.driveType || (sub.regions?.length > 0) || sub.region || sub.city || sub.mileageTo ||
+      sub.driveType || (sub.regions?.length > 0) || (sub.region ? sub.region : false) || sub.city || sub.mileageTo ||
       (sub.condition && sub.condition !== '') || (sub.sellerType && sub.sellerType !== 'all')
     );
     setIsAdvancedOpen(hasAdvanced);
