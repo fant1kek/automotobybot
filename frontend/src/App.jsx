@@ -8,6 +8,9 @@ export default function App() {
   const [models, setModels] = useState([]);
   const [generations, setGenerations] = useState([]);
 
+  const [selectedBrand, setSelectedBrand] = useState('');
+  const [selectedModel, setSelectedModel] = useState('');
+  const [selectedGeneration, setSelectedGeneration] = useState('');
   const [selectedBrandName, setSelectedBrandName] = useState('');
   const [selectedModelName, setSelectedModelName] = useState('');
   const [selectedGenerationName, setSelectedGenerationName] = useState('');
