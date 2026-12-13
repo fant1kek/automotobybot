@@ -37,9 +37,31 @@ mongoose.connect(process.env.MONGODB)
 
 (async function () {
     try {
-        await setupBot().launch();
+        const initializedBot = await setupBot();
+        if (process.env.RENDER_EXTERNAL_URL) {
+            const webhookUrl = `${process.env.RENDER_EXTERNAL_URL}/telegraf`;
+            app.use(initializedBot.webhookCallback('/telegraf'));
+            
+            const PORT = process.env.PORT || 3000;
+            app.listen(PORT, '0.0.0.0', async () => {
+                console.log(`Server is running on port ${PORT}`);
+                try {
+                    await initializedBot.telegram.setWebhook(webhookUrl);
+                    console.log(`🔗 Webhook установлен: ${webhookUrl}`);
+                } catch (err) {
+                    console.error('Ошибка установки вебхука:', err);
+                }
+            });
+        } else {
+            const PORT = process.env.PORT || 3000;
+            app.listen(PORT, '0.0.0.0', () => {
+                console.log(`Server is running on port ${PORT}`);
+            });
+            await initializedBot.launch();
+            console.log('🤖 Бот успешно запущен в режиме polling');
+        }
     } catch (error) {
-        console.log(`Ошибка запуска ${error}`)
+        console.log(`Ошибка запуска ${error}`);
     }
 }());
 
@@ -88,8 +110,4 @@ app.get('/api/subscriptions', validateTelegramInitData, getSubscriptions);
 app.post('/api/subscriptions', validateTelegramInitData, addSubscription);
 app.delete('/api/subscriptions/:subId', validateTelegramInitData, deleteSubscription);
 
-const PORT = process.env.PORT || 3000; 
-
-app.listen(PORT, '0.0.0.0', () => {
-    console.log(`Server is running on port ${PORT}`);
-});
+const PORT = process.env.PORT || 3000;
