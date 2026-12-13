@@ -547,6 +547,7 @@ export default function App() {
   const lastScrollY = useRef(0);
   const [isDragging, setIsDragging] = useState(false);
   const [dragProgress, setDragProgress] = useState(0);
+  const didDragRef = useRef(false);
   const dragStartRef = useRef(null);
   const navRef = useRef(null);
   const hapticTriggeredRef = useRef(false);
@@ -1422,32 +1423,22 @@ export default function App() {
         ref={navRef}
         className={`bottom-nav ${activeNavTab === 'filters' && !isDragging ? 'tab-saved' : ''} ${!isNavVisible ? 'nav-hidden' : ''}`}
         onPointerDown={(e) => {
-          const navEl = navRef.current;
-          if (!navEl) return;
-          const rect = navEl.getBoundingClientRect();
-          const pillWidth = rect.width / 2 - 9;
-          const navLeft = rect.left + 6;
-          const navWidth = rect.width - 12;
-          
-          dragStartRef.current = {
-            startX: e.clientX,
-            startProgress: activeNavTab === 'filters' ? 1 : 0,
-            hasMoved: false
-          };
+          dragStartRef.current = e.clientX;
+          didDragRef.current = false;
           hapticTriggeredRef.current = false;
         }}
         onPointerMove={(e) => {
-          if (!dragStartRef.current || !navRef.current) return;
-          const dx = e.clientX - dragStartRef.current.startX;
-          if (!dragStartRef.current.hasMoved && Math.abs(dx) > 5) {
-            dragStartRef.current.hasMoved = true;
+          if (dragStartRef.current === null || !navRef.current) return;
+          const dx = e.clientX - dragStartRef.current;
+          if (!didDragRef.current && Math.abs(dx) > 6) {
+            didDragRef.current = true;
             setIsDragging(true);
             try {
               e.target.setPointerCapture(e.pointerId);
             } catch (err) {}
           }
 
-          if (dragStartRef.current.hasMoved) {
+          if (didDragRef.current) {
             const rect = navRef.current.getBoundingClientRect();
             const pillWidth = rect.width / 2 - 9;
             const navWidth = rect.width - 12 - pillWidth;
@@ -1466,8 +1457,7 @@ export default function App() {
           }
         }}
         onPointerUp={(e) => {
-          if (!dragStartRef.current) return;
-          if (dragStartRef.current.hasMoved) {
+          if (didDragRef.current) {
             const finalProgress = dragProgress;
             const targetTab = finalProgress >= 0.5 ? 'filters' : 'create';
             if (targetTab === 'create' && activeNavTab !== 'create') {
@@ -1482,6 +1472,7 @@ export default function App() {
         onPointerCancel={() => {
           setIsDragging(false);
           dragStartRef.current = null;
+          didDragRef.current = false;
           hapticTriggeredRef.current = false;
         }}
         style={{
@@ -1517,10 +1508,13 @@ export default function App() {
           type="button"
           className="nav-item"
           onClick={() => {
-            if (activeNavTab !== 'create') {
-              resetForm();
+            if (!didDragRef.current) {
+              if (activeNavTab !== 'create') {
+                resetForm();
+              }
+              setActiveNavTab('create');
+              setIsNavVisible(true);
             }
-            setActiveNavTab('create');
           }}
           style={{
             position: 'relative',
@@ -1549,7 +1543,12 @@ export default function App() {
         <button
           type="button"
           className="nav-item"
-          onClick={() => setActiveNavTab('filters')}
+          onClick={() => {
+            if (!didDragRef.current) {
+              setActiveNavTab('filters');
+              setIsNavVisible(true);
+            }
+          }}
           style={{
             position: 'relative',
             zIndex: 2,
