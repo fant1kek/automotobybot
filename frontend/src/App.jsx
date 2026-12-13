@@ -620,8 +620,28 @@ export default function App() {
 
   // Telegram WebApp init & viewport height sync
   useEffect(() => {
+    const handleResume = () => {
+      if (document.visibilityState === 'visible') {
+        setIsNavVisible(true);
+        // Принудительная мягкая перерисовка для старого Android WebView
+        window.dispatchEvent(new Event('resize'));
+        requestAnimationFrame(() => {
+          document.body.style.opacity = '0.999';
+          requestAnimationFrame(() => {
+            document.body.style.opacity = '1';
+          });
+        });
+      }
+    };
+    document.addEventListener('visibilitychange', handleResume);
+    window.addEventListener('pageshow', handleResume);
+
+    const tg = window.Telegram?.WebApp;
+    if (tg && typeof tg.onEvent === 'function') {
+      tg.onEvent('activated', handleResume);
+    }
+
     try {
-      const tg = window.Telegram?.WebApp;
       if (tg) {
         if (typeof tg.ready === 'function') tg.ready();
         if (typeof tg.expand === 'function') tg.expand();
@@ -644,6 +664,11 @@ export default function App() {
         }
 
         return () => {
+          document.removeEventListener('visibilitychange', handleResume);
+          window.removeEventListener('pageshow', handleResume);
+          if (tg && typeof tg.offEvent === 'function') {
+            tg.offEvent('activated', handleResume);
+          }
           try {
             if (typeof tg.offEvent === 'function') {
               tg.offEvent('viewportChanged', updateAppHeight);
@@ -659,6 +684,15 @@ export default function App() {
       console.warn(e);
       document.documentElement.style.setProperty('--app-height', '100dvh');
     }
+
+    return () => {
+      document.removeEventListener('visibilitychange', handleResume);
+      window.removeEventListener('pageshow', handleResume);
+      const tg = window.Telegram?.WebApp;
+      if (tg && typeof tg.offEvent === 'function') {
+        tg.offEvent('activated', handleResume);
+      }
+    };
   }, []);
 
   // Fetch brands on tab change
