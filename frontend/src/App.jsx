@@ -31,7 +31,6 @@ export default function App() {
     fetch(`/api/av?path=${encodeURIComponent(path)}`)
       .then((res) => res.json())
       .then((data) => {
-        // Find brand filter options
         const brandFilter = data.parameters?.find((p) => p.name === 'brand');
         if (brandFilter && brandFilter.options) {
           setBrands(brandFilter.options);
@@ -163,134 +162,166 @@ export default function App() {
   };
 
   return (
-    <div className="max-w-md mx-auto p-4 min-h-screen flex flex-col gap-4">
+    <div style={{ maxWidth: '520px', margin: '0 auto', padding: '16px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
       <h1 className="text-xl font-bold text-center text-[#FAFAFA]">AutoMotoBy Фильтры</h1>
 
-      {/* Tabs */}
-      <div className="flex bg-[#18181B] p-1 rounded-[10px] border border-[#27272A]">
-        <button
-          type="button"
-          onClick={() => setTab('car')}
-          className={`flex-1 py-2 text-sm font-medium rounded-[8px] transition-colors ${
-            tab === 'car' ? 'bg-[#6366F1] text-[#FAFAFA]' : 'text-[#A1A1AA] hover:text-[#FAFAFA]'
-          }`}
-        >
-          Авто
-        </button>
-        <button
-          type="button"
-          onClick={() => setTab('moto')}
-          className={`flex-1 py-2 text-sm font-medium rounded-[8px] transition-colors ${
-            tab === 'moto' ? 'bg-[#6366F1] text-[#FAFAFA]' : 'text-[#A1A1AA] hover:text-[#FAFAFA]'
-          }`}
-        >
-          Мото
-        </button>
-      </div>
-
-      {/* Form */}
-      <form onSubmit={handleSubmit} className="flex flex-col gap-3 bg-[#18181B] p-4 rounded-[10px] border border-[#27272A]">
-        {/* Row 1: Brand -> Model -> Generation */}
-        <div className="flex flex-col gap-2">
-          <select
-            value={selectedBrand}
-            onChange={(e) => setSelectedBrand(e.target.value)}
-            className="bg-[#09090B] border border-[#27272A] rounded-[10px] p-2.5 text-[#FAFAFA] text-sm focus:outline-none focus:border-[#6366F1]"
+      {/* Card for Form */}
+      <div style={{ background: '#18181B', border: '1px solid #27272A', borderRadius: '12px', padding: '16px' }}>
+        {/* Tabs */}
+        <div style={{ background: '#09090B', padding: '4px', borderRadius: '8px', display: 'flex', gap: '4px', marginBottom: '16px' }}>
+          <button
+            type="button"
+            onClick={() => setTab('car')}
+            style={{
+              flex: 1,
+              padding: '8px',
+              borderRadius: '8px',
+              border: 'none',
+              cursor: 'pointer',
+              fontWeight: 500,
+              fontSize: '14px',
+              background: tab === 'car' ? '#6366F1' : '#27272A',
+              color: '#FAFAFA',
+              transition: 'background 0.2s'
+            }}
           >
-            <option value="">Все марки</option>
-            {brands.map((b) => (
-              <option key={b.id} value={b.id}>
-                {b.name}
-              </option>
-            ))}
-          </select>
-
-          <select
-            value={selectedModel}
-            onChange={(e) => setSelectedModel(e.target.value)}
-            disabled={!selectedBrand}
-            className="bg-[#09090B] border border-[#27272A] rounded-[10px] p-2.5 text-[#FAFAFA] text-sm focus:outline-none focus:border-[#6366F1] disabled:opacity-50"
+            Авто
+          </button>
+          <button
+            type="button"
+            onClick={() => setTab('moto')}
+            style={{
+              flex: 1,
+              padding: '8px',
+              borderRadius: '8px',
+              border: 'none',
+              cursor: 'pointer',
+              fontWeight: 500,
+              fontSize: '14px',
+              background: tab === 'moto' ? '#6366F1' : '#27272A',
+              color: '#FAFAFA',
+              transition: 'background 0.2s'
+            }}
           >
-            <option value="">Все модели</option>
-            {models.map((m) => (
-              <option key={m.id} value={m.id}>
-                {m.name}
-              </option>
-            ))}
-          </select>
+            Мото
+          </button>
+        </div>
 
-          {tab === 'car' && (
+        {/* Form */}
+        <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+          {/* Row 1: Brand */}
+          <div>
             <select
-              value={selectedGeneration}
-              onChange={(e) => setSelectedGeneration(e.target.value)}
-              disabled={!selectedModel || generations.length === 0}
-              className="bg-[#09090B] border border-[#27272A] rounded-[10px] p-2.5 text-[#FAFAFA] text-sm focus:outline-none focus:border-[#6366F1] disabled:opacity-50"
+              value={selectedBrand}
+              onChange={(e) => setSelectedBrand(e.target.value)}
             >
-              <option value="">Любое поколение</option>
-              {generations.map((g) => (
-                <option key={g.id} value={g.id}>
-                  {g.name}
+              <option value="">Все марки</option>
+              {brands.map((b) => (
+                <option key={b.id} value={b.id}>
+                  {b.name}
                 </option>
               ))}
             </select>
-          )}
-        </div>
-
-        {/* Row 2: Year from & Price to */}
-        <div className="flex gap-2">
-          <input
-            type="number"
-            placeholder="Год от"
-            value={yearFrom}
-            onChange={(e) => setYearFrom(e.target.value)}
-            className="flex-1 bg-[#09090B] border border-[#27272A] rounded-[10px] p-2.5 text-[#FAFAFA] text-sm focus:outline-none focus:border-[#6366F1]"
-          />
-          <input
-            type="number"
-            placeholder="Цена до ($)"
-            value={priceTo}
-            onChange={(e) => setPriceTo(e.target.value)}
-            className="flex-1 bg-[#09090B] border border-[#27272A] rounded-[10px] p-2.5 text-[#FAFAFA] text-sm focus:outline-none focus:border-[#6366F1]"
-          />
-        </div>
-
-        {/* Row 3: Engine & Transmission (Car only) */}
-        {tab === 'car' && (
-          <div className="flex gap-2">
-            <select
-              value={engine}
-              onChange={(e) => setEngine(e.target.value)}
-              className="flex-1 bg-[#09090B] border border-[#27272A] rounded-[10px] p-2.5 text-[#FAFAFA] text-sm focus:outline-none focus:border-[#6366F1]"
-            >
-              <option value="">Двигатель (любой)</option>
-              <option value="gasoline">Бензин</option>
-              <option value="diesel">Дизель</option>
-              <option value="electro">Электро</option>
-              <option value="hybrid">Гибрид</option>
-            </select>
-            <select
-              value={transmission}
-              onChange={(e) => setTransmission(e.target.value)}
-              className="flex-1 bg-[#09090B] border border-[#27272A] rounded-[10px] p-2.5 text-[#FAFAFA] text-sm focus:outline-none focus:border-[#6366F1]"
-            >
-              <option value="">Коробка (любая)</option>
-              <option value="automatic">Автомат</option>
-              <option value="manual">Механика</option>
-            </select>
           </div>
-        )}
 
-        <button
-          type="submit"
-          disabled={loading}
-          className="mt-2 bg-[#FFFFFF] text-[#09090B] font-semibold py-2.5 rounded-[10px] text-sm hover:opacity-95 transition-opacity disabled:opacity-50"
-        >
-          {loading ? 'Сохранение...' : 'Сохранить подписку'}
-        </button>
-      </form>
+          {/* Row 2: Model & Generation */}
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
+            <select
+              value={selectedModel}
+              onChange={(e) => setSelectedModel(e.target.value)}
+              disabled={!selectedBrand}
+              style={{ opacity: !selectedBrand ? 0.5 : 1 }}
+            >
+              <option value="">Все модели</option>
+              {models.map((m) => (
+                <option key={m.id} value={m.id}>
+                  {m.name}
+                </option>
+              ))}
+            </select>
+
+            {tab === 'car' ? (
+              <select
+                value={selectedGeneration}
+                onChange={(e) => setSelectedGeneration(e.target.value)}
+                disabled={!selectedModel || generations.length === 0}
+                style={{ opacity: (!selectedModel || generations.length === 0) ? 0.5 : 1 }}
+              >
+                <option value="">Любое поколение</option>
+                {generations.map((g) => (
+                  <option key={g.id} value={g.id}>
+                    {g.name}
+                  </option>
+                ))}
+              </select>
+            ) : (
+              <div />
+            )}
+          </div>
+
+          {/* Row 3: Year from & Price to */}
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
+            <input
+              type="number"
+              placeholder="Год от"
+              value={yearFrom}
+              onChange={(e) => setYearFrom(e.target.value)}
+            />
+            <input
+              type="number"
+              placeholder="Цена до ($)"
+              value={priceTo}
+              onChange={(e) => setPriceTo(e.target.value)}
+            />
+          </div>
+
+          {/* Row 4: Engine & Transmission (Car only, or full width if moto) */}
+          {tab === 'car' ? (
+            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
+              <select
+                value={engine}
+                onChange={(e) => setEngine(e.target.value)}
+              >
+                <option value="">Двигатель (любой)</option>
+                <option value="gasoline">Бензин</option>
+                <option value="diesel">Дизель</option>
+                <option value="electro">Электро</option>
+                <option value="hybrid">Гибрид</option>
+              </select>
+              <select
+                value={transmission}
+                onChange={(e) => setTransmission(e.target.value)}
+              >
+                <option value="">Коробка (любая)</option>
+                <option value="automatic">Автомат</option>
+                <option value="manual">Механика</option>
+              </select>
+            </div>
+          ) : null}
+
+          <button
+            type="submit"
+            disabled={loading}
+            style={{
+              width: '100%',
+              background: '#FFFFFF',
+              color: '#09090B',
+              fontWeight: 600,
+              border: 'none',
+              borderRadius: '8px',
+              padding: '12px',
+              cursor: 'pointer',
+              marginTop: '4px',
+              opacity: loading ? 0.7 : 1
+            }}
+          >
+            {loading ? 'Сохранение...' : 'Сохранить подписку'}
+          </button>
+        </form>
+      </div>
 
       {/* Subscriptions List */}
-      <div className="flex flex-col gap-2">
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
         <h2 className="text-md font-semibold text-[#FAFAFA]">Активные подписки</h2>
         {subscriptions.length === 0 ? (
           <p className="text-sm text-[#A1A1AA]">Нет активных подписок</p>
@@ -298,22 +329,38 @@ export default function App() {
           subscriptions.map((sub) => (
             <div
               key={sub._id || sub.id}
-              className="bg-[#18181B] border border-[#27272A] rounded-[10px] p-3 flex justify-between items-center"
+              style={{
+                background: '#18181B',
+                border: '1px solid #27272A',
+                borderRadius: '10px',
+                padding: '12px 14px',
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'center'
+              }}
             >
-              <div className="flex flex-col text-xs text-[#A1A1AA] gap-1">
-                <span className="text-sm text-[#FAFAFA] font-medium uppercase">
-                  {sub.type === 'car' ? '🚗 Авто' : '🏍 Мото'} (Марка: {sub.brand || 'любая'})
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+                <span style={{ color: '#FAFAFA', fontWeight: 500, fontSize: '14px' }}>
+                  {sub.type === 'car' ? '🚗 Авто' : '🏍 Мото'} {sub.brand ? `• Марка ID: ${sub.brand}` : ''}
                 </span>
-                <span>
+                <span style={{ color: '#A1A1AA', fontSize: '12px' }}>
                   {sub.yearFrom ? `От ${sub.yearFrom}г.` : ''} {sub.priceTo ? `До $${sub.priceTo}` : ''}
                 </span>
               </div>
               <button
                 type="button"
                 onClick={() => handleDelete(sub._id || sub.id)}
-                className="text-red-400 hover:text-red-300 text-xs px-2 py-1 rounded border border-red-900/50"
+                style={{
+                  background: 'transparent',
+                  border: 'none',
+                  color: '#A1A1AA',
+                  cursor: 'pointer',
+                  padding: '4px 8px',
+                  borderRadius: '6px'
+                }}
+                title="Удалить подписку"
               >
-                Удалить
+                ✕
               </button>
             </div>
           ))
@@ -322,3 +369,4 @@ export default function App() {
     </div>
   );
 }
+

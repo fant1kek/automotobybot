@@ -8,8 +8,17 @@ const { validateTelegramInitData, getSubscriptions, addSubscription, deleteSubsc
 
 const app = express();
 
+const getCorsOrigin = () => {
+    const url = process.env.WEBAPP_URL;
+    if (!url) return '*';
+    if (!url.startsWith('https://') && !url.startsWith('http://')) {
+        return `https://${url}`;
+    }
+    return url;
+};
+
 app.use(cors({
-    origin: process.env.WEBAPP_URL || '*',
+    origin: getCorsOrigin(),
     allowedHeaders: ['Content-Type', 'X-Telegram-Init-Data']
 }));
 app.use(express.json());
