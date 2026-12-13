@@ -121,9 +121,46 @@ async function deleteSubscription(req, res) {
     }
 }
 
+async function updateSubscription(req, res) {
+    try {
+        const { subId } = req.params;
+        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, engineType, transmission, price, type } = req.body;
+
+        const user = await User.findOne({ userId: req.telegramUserId });
+        if (!user) {
+            return res.status(404).json({ error: 'User not found' });
+        }
+
+        const sub = user.subscriptions.find(s => s.subId === subId);
+        if (!sub) {
+            return res.status(404).json({ error: 'Subscription not found' });
+        }
+
+        if (brandId !== undefined) sub.brandId = brandId;
+        if (brandName !== undefined) sub.brandName = brandName;
+        if (modelId !== undefined) sub.modelId = modelId;
+        if (modelName !== undefined) sub.modelName = modelName;
+        if (generationId !== undefined) sub.generationId = generationId;
+        if (generationName !== undefined) sub.generationName = generationName;
+        if (yearFrom !== undefined) sub.yearFrom = yearFrom ? Number(yearFrom) : undefined;
+        if (engineType !== undefined) sub.engineType = engineType || undefined;
+        if (transmission !== undefined) sub.transmission = transmission || undefined;
+        if (price !== undefined) sub.price = price ? Number(price) : undefined;
+        if (type !== undefined) sub.type = type;
+        sub.updatedAt = new Date();
+
+        await user.save();
+        res.json(sub);
+    } catch (err) {
+        console.error('Error updating subscription:', err);
+        res.status(500).json({ error: 'Internal server error' });
+    }
+}
+
 module.exports = {
     validateTelegramInitData,
     getSubscriptions,
     addSubscription,
-    deleteSubscription
+    deleteSubscription,
+    updateSubscription
 };

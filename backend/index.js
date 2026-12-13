@@ -4,7 +4,7 @@ const express = require('express');
 const cors = require('cors');
 const { setupBot } = require('./bot');
 const { DBTrigger } = require('./DB/DBTrigger');
-const { validateTelegramInitData, getSubscriptions, addSubscription, deleteSubscription } = require('./controllers/webappController');
+const { validateTelegramInitData, getSubscriptions, addSubscription, deleteSubscription, updateSubscription } = require('./controllers/webappController');
 
 const app = express();
 
@@ -108,6 +108,7 @@ app.get('/', (req, res) => {
 
 app.get('/api/subscriptions', validateTelegramInitData, getSubscriptions);
 app.post('/api/subscriptions', validateTelegramInitData, addSubscription);
+app.put('/api/subscriptions/:subId', validateTelegramInitData, updateSubscription);
 app.delete('/api/subscriptions/:subId', validateTelegramInitData, deleteSubscription);
 
 const PORT = process.env.PORT || 3000;
