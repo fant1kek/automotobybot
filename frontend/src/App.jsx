@@ -1696,7 +1696,7 @@ export default function App() {
                 fontSize: '9px',
                 fontWeight: 600,
                 padding: '1px 4px',
-                borderRadius: '999px',
+            borderRadius: '10px',
                 lineHeight: '10px',
                 minWidth: '14px',
                 textAlign: 'center'
