@@ -590,6 +590,7 @@ export default function App() {
   const [editingSubId, setEditingSubId] = useState(null);
 
   const [isNavVisible, setIsNavVisible] = useState(true);
+  const [safeTopPx, setSafeTopPx] = useState(0);
 
   useEffect(() => {
     let lastScrollTop = 0;
@@ -660,28 +661,38 @@ export default function App() {
         }
 
         const updateSafeAreas = () => {
+          const isTouchMobile =
+            (['ios', 'android', 'android_x'].includes(tg.platform) || navigator.maxTouchPoints > 0) &&
+            window.innerWidth < 768;
+
           const safeTop = tg.safeAreaInset?.top || 0;
           const contentTop = tg.contentSafeAreaInset?.top || 0;
           const total = safeTop + contentTop;
 
           if (total > 0) {
-            document.documentElement.style.setProperty('--app-safe-top', `${total}px`);
-          } else if (tg.isFullscreen) {
-            // Фолбэк для iOS/Android в момент перехода в Full-Screen до прихода событий safeAreaChanged:
-            // env(safe-area-inset-top) + 46px под кнопки Telegram ("Закрыть" / "...")
-            document.documentElement.style.setProperty('--app-safe-top', 'calc(env(safe-area-inset-top, 44px) + 46px)');
+            setSafeTopPx(total);
+          } else if (isTouchMobile && tg.isFullscreen) {
+            // Гарантированный запас под Dynamic Island / чёлку (48px) + кнопки Telegram (46px)
+            setSafeTopPx(94);
           } else {
-            document.documentElement.style.setProperty('--app-safe-top', '0px');
+            setSafeTopPx(0);
           }
         };
 
         updateSafeAreas();
-        const isMobile = ['ios', 'android', 'android_x'].includes(tg.platform);
-        if (isMobile) {
+        const isTouchMobile =
+          (['ios', 'android', 'android_x'].includes(tg.platform) || navigator.maxTouchPoints > 0) &&
+          window.innerWidth < 768;
+
+        if (isTouchMobile) {
           tg.requestFullscreen?.();
+        } else {
+          tg.exitFullscreen?.();
         }
+
         updateSafeAreas();
-        setTimeout(updateSafeAreas, 150);
+        setTimeout(updateSafeAreas, 100);
+        setTimeout(updateSafeAreas, 350);
 
         tg.onEvent?.('safeAreaChanged', updateSafeAreas);
         tg.onEvent?.('contentSafeAreaChanged', updateSafeAreas);
@@ -971,7 +982,7 @@ export default function App() {
     : Array.from(new Set(Object.values(BELARUS_LOCATIONS).flat()));
 
   return (
-    <div ref={scrollContainerRef} className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: '0 16px 16px 16px', display: 'flex', flexDirection: 'column', gap: '16px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%' }}>
+    <div ref={scrollContainerRef} className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: `${safeTopPx}px 16px 16px 16px`, display: 'flex', flexDirection: 'column', gap: '16px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%' }}>
       <header className={`app-header ${!isNavVisible ? 'header-hidden' : ''}`}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
           <div style={{
