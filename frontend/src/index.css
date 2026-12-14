@@ -73,15 +73,10 @@ html, body {
   overscroll-behavior-y: none;
 }
 
-.bottom-spacer {
-  height: 6px;
-  width: 100%;
-  flex-shrink: 0;
-}
-@media (hover: hover) and (pointer: fine) {
-  .bottom-spacer {
-    display: none !important;
-  }
+.card, .form-card {
+  position: relative;
+  z-index: 1;
+  background-color: #18181B;
 }
 
 .app-container::-webkit-scrollbar {

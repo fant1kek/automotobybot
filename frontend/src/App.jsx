@@ -552,6 +552,7 @@ export default function App() {
   const dragStartRef = useRef(null);
   const dragStartPosRef = useRef({ x: 0, y: 0 });
   const navRef = useRef(null);
+  const scrollContainerRef = useRef(null);
   const hapticTriggeredRef = useRef(false);
   const [tab, setTab] = useState('car'); // 'car' or 'moto'
   const [brands, setBrands] = useState([]);
@@ -620,25 +621,25 @@ export default function App() {
 
   // Telegram WebApp init & viewport height sync
   useEffect(() => {
-    const handleResume = () => {
-      if (document.visibilityState === 'visible') {
-        setIsNavVisible(true);
-        // Принудительная мягкая перерисовка для старого Android WebView
-        window.dispatchEvent(new Event('resize'));
+    const forceAndroidRepaint = () => {
+      if (document.visibilityState === 'hidden') return;
+      setIsNavVisible(true);
+      const el = scrollContainerRef.current;
+      if (el) {
+        const current = el.scrollTop;
+        el.scrollTop = current + 1;
         requestAnimationFrame(() => {
-          document.body.style.opacity = '0.999';
-          requestAnimationFrame(() => {
-            document.body.style.opacity = '1';
-          });
+          el.scrollTop = current;
         });
       }
     };
-    document.addEventListener('visibilitychange', handleResume);
-    window.addEventListener('pageshow', handleResume);
+    window.addEventListener('focus', forceAndroidRepaint);
+    document.addEventListener('visibilitychange', forceAndroidRepaint);
+    window.addEventListener('pageshow', forceAndroidRepaint);
 
     const tg = window.Telegram?.WebApp;
     if (tg && typeof tg.onEvent === 'function') {
-      tg.onEvent('activated', handleResume);
+      tg.onEvent('activated', forceAndroidRepaint);
     }
 
     try {
@@ -664,10 +665,11 @@ export default function App() {
         }
 
         return () => {
-          document.removeEventListener('visibilitychange', handleResume);
-          window.removeEventListener('pageshow', handleResume);
+          window.removeEventListener('focus', forceAndroidRepaint);
+          document.removeEventListener('visibilitychange', forceAndroidRepaint);
+          window.removeEventListener('pageshow', forceAndroidRepaint);
           if (tg && typeof tg.offEvent === 'function') {
-            tg.offEvent('activated', handleResume);
+            tg.offEvent('activated', forceAndroidRepaint);
           }
           try {
             if (typeof tg.offEvent === 'function') {
@@ -686,11 +688,12 @@ export default function App() {
     }
 
     return () => {
-      document.removeEventListener('visibilitychange', handleResume);
-      window.removeEventListener('pageshow', handleResume);
+      window.removeEventListener('focus', forceAndroidRepaint);
+      document.removeEventListener('visibilitychange', forceAndroidRepaint);
+      window.removeEventListener('pageshow', forceAndroidRepaint);
       const tg = window.Telegram?.WebApp;
       if (tg && typeof tg.offEvent === 'function') {
-        tg.offEvent('activated', handleResume);
+        tg.offEvent('activated', forceAndroidRepaint);
       }
     };
   }, []);
@@ -926,7 +929,7 @@ export default function App() {
     : Array.from(new Set(Object.values(BELARUS_LOCATIONS).flat()));
 
   return (
-    <div className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: '0 16px 16px 16px', display: 'flex', flexDirection: 'column', gap: '16px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%' }}>
+    <div ref={scrollContainerRef} className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: '0 16px 16px 16px', display: 'flex', flexDirection: 'column', gap: '16px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%' }}>
       <header className={`app-header ${!isNavVisible ? 'header-hidden' : ''}`}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
           <div style={{
@@ -960,7 +963,7 @@ export default function App() {
 
       {activeNavTab === 'create' ? (
         <>
-          <div style={{ background: '#18181B', border: '1px solid #27272A', borderRadius: '12px', padding: '16px' }}>
+          <div className="form-card" style={{ background: '#18181B', border: '1px solid #27272A', borderRadius: '12px', padding: '16px' }}>
           {/* Tabs */}
           <div style={{ background: '#09090B', padding: '4px', borderRadius: '8px', display: 'flex', gap: '4px', marginBottom: '16px' }}>
             <button
@@ -1388,7 +1391,6 @@ export default function App() {
               </div>
             </form>
           </div>
-          <div className="bottom-spacer" />
         </>
       ) : (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
@@ -1496,7 +1498,6 @@ export default function App() {
               );
             })
           )}
-        <div className="bottom-spacer" />
         </div>
       )}
 
