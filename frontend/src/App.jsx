@@ -650,6 +650,8 @@ export default function App() {
       if (tg) {
         if (typeof tg.ready === 'function') tg.ready();
         if (typeof tg.expand === 'function') tg.expand();
+        tg.setHeaderColor?.('#09090B');
+        tg.setBackgroundColor?.('#09090B');
         if (typeof tg.disableVerticalSwipes === 'function') {
           tg.disableVerticalSwipes();
         }
