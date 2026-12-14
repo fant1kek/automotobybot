@@ -27,7 +27,7 @@ html, body {
 
 .app-header {
   position: sticky;
-  top: 10px;
+  top: 6px;
   z-index: 40;
   display: flex;
   align-items: center;

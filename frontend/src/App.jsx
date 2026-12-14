@@ -662,9 +662,27 @@ export default function App() {
         const updateSafeAreas = () => {
           const safeTop = tg.safeAreaInset?.top || 0;
           const contentTop = tg.contentSafeAreaInset?.top || 0;
-          document.documentElement.style.setProperty('--app-safe-top', `${safeTop + contentTop}px`);
+          const total = safeTop + contentTop;
+
+          if (total > 0) {
+            document.documentElement.style.setProperty('--app-safe-top', `${total}px`);
+          } else if (tg.isFullscreen) {
+            // Фолбэк для iOS/Android в момент перехода в Full-Screen до прихода событий safeAreaChanged:
+            // env(safe-area-inset-top) + 46px под кнопки Telegram ("Закрыть" / "...")
+            document.documentElement.style.setProperty('--app-safe-top', 'calc(env(safe-area-inset-top, 44px) + 46px)');
+          } else {
+            document.documentElement.style.setProperty('--app-safe-top', '0px');
+          }
         };
+
         updateSafeAreas();
+        const isMobile = ['ios', 'android', 'android_x'].includes(tg.platform);
+        if (isMobile) {
+          tg.requestFullscreen?.();
+        }
+        updateSafeAreas();
+        setTimeout(updateSafeAreas, 150);
+
         tg.onEvent?.('safeAreaChanged', updateSafeAreas);
         tg.onEvent?.('contentSafeAreaChanged', updateSafeAreas);
         tg.onEvent?.('fullscreenChanged', updateSafeAreas);
