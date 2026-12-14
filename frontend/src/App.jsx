@@ -624,18 +624,22 @@ export default function App() {
     const forceAndroidRepaint = () => {
       if (document.visibilityState === 'hidden') return;
       setIsNavVisible(true);
-      const el = scrollContainerRef.current;
+      const el = scrollContainerRef.current || document.getElementById('root');
       if (el) {
-        const current = el.scrollTop;
-        el.scrollTop = current + 1;
+        el.style.width = '99.9%';
+        void el.offsetHeight; // принудительный reflow браузера
         requestAnimationFrame(() => {
-          el.scrollTop = current;
+          el.style.width = '';
         });
       }
     };
     window.addEventListener('focus', forceAndroidRepaint);
-    document.addEventListener('visibilitychange', forceAndroidRepaint);
+    document.addEventListener('visibilitychange', () => {
+      forceAndroidRepaint();
+      setTimeout(forceAndroidRepaint, 120);
+    });
     window.addEventListener('pageshow', forceAndroidRepaint);
+    window.addEventListener('touchstart', forceAndroidRepaint, { passive: true });
 
     const tg = window.Telegram?.WebApp;
     if (tg && typeof tg.onEvent === 'function') {
@@ -668,6 +672,7 @@ export default function App() {
           window.removeEventListener('focus', forceAndroidRepaint);
           document.removeEventListener('visibilitychange', forceAndroidRepaint);
           window.removeEventListener('pageshow', forceAndroidRepaint);
+          window.removeEventListener('touchstart', forceAndroidRepaint);
           if (tg && typeof tg.offEvent === 'function') {
             tg.offEvent('activated', forceAndroidRepaint);
           }
@@ -691,6 +696,7 @@ export default function App() {
       window.removeEventListener('focus', forceAndroidRepaint);
       document.removeEventListener('visibilitychange', forceAndroidRepaint);
       window.removeEventListener('pageshow', forceAndroidRepaint);
+      window.removeEventListener('touchstart', forceAndroidRepaint);
       const tg = window.Telegram?.WebApp;
       if (tg && typeof tg.offEvent === 'function') {
         tg.offEvent('activated', forceAndroidRepaint);
