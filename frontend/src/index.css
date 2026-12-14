@@ -68,6 +68,7 @@ html, body {
   width: 100%;
   scrollbar-width: none;
   ms-overflow-style: none;
+  padding-top: var(--app-safe-top, calc(var(--tg-safe-area-inset-top, 0px) + var(--tg-content-safe-area-inset-top, 0px)));
   padding-bottom: 12px;
   box-sizing: border-box;
   overscroll-behavior-y: none;

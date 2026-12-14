@@ -655,6 +655,19 @@ export default function App() {
         if (typeof tg.disableVerticalSwipes === 'function') {
           tg.disableVerticalSwipes();
         }
+        if (typeof tg.requestFullscreen === 'function') {
+          tg.requestFullscreen();
+        }
+
+        const updateSafeAreas = () => {
+          const safeTop = tg.safeAreaInset?.top || 0;
+          const contentTop = tg.contentSafeAreaInset?.top || 0;
+          document.documentElement.style.setProperty('--app-safe-top', `${safeTop + contentTop}px`);
+        };
+        updateSafeAreas();
+        tg.onEvent?.('safeAreaChanged', updateSafeAreas);
+        tg.onEvent?.('contentSafeAreaChanged', updateSafeAreas);
+        tg.onEvent?.('fullscreenChanged', updateSafeAreas);
 
         const updateAppHeight = () => {
           try {
@@ -677,6 +690,9 @@ export default function App() {
           window.removeEventListener('touchstart', forceAndroidRepaint);
           if (tg && typeof tg.offEvent === 'function') {
             tg.offEvent('activated', forceAndroidRepaint);
+            tg.offEvent('safeAreaChanged', updateSafeAreas);
+            tg.offEvent('contentSafeAreaChanged', updateSafeAreas);
+            tg.offEvent('fullscreenChanged', updateSafeAreas);
           }
           try {
             if (typeof tg.offEvent === 'function') {
