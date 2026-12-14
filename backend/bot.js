@@ -58,14 +58,7 @@ const setupBot = async () => {
             ? process.env.WEBAPP_URL
             : `https://${process.env.WEBAPP_URL || 'automotoby.pages.dev'}`;
 
-        await bot.telegram.setChatMenuButton({
-            chatId: undefined,
-            menuButton: {
-                type: 'web_app',
-                text: 'Фильтры',
-                web_app: { url: webAppUrl }
-            }
-        });
+        await bot.api.setChatMenuButton({ menu_button: { type: 'web_app', text: 'Фильтры', web_app: { url: process.env.WEBAPP_URL || 'https://automotoby.online' } } });
 
         await bot.telegram.setMyCommands([
             { command: 'start', description: 'Запустить бота и открыть фильтры' }
