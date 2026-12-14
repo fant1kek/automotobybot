@@ -45,11 +45,25 @@ mongoose.connect(process.env.MONGODB)
             const PORT = process.env.PORT || 3000;
             app.listen(PORT, '0.0.0.0', async () => {
                 console.log(`Server is running on port ${PORT}`);
+                const setWebhookWithRetry = async (url, retries = 3, delay = 5000) => {
+                    for (let attempt = 1; attempt <= retries; attempt++) {
+                        try {
+                            await initializedBot.telegram.setWebhook(url);
+                            console.log(`🔗 Webhook установлен: ${url}`);
+                            return;
+                        } catch (err) {
+                            console.error(`Ошибка установки вебхука (попытка ${attempt}/${retries}):`, err.message || err);
+                            if (attempt === retries) {
+                                throw err;
+                            }
+                            await new Promise(resolve => setTimeout(resolve, delay));
+                        }
+                    }
+                };
                 try {
-                    await initializedBot.telegram.setWebhook(webhookUrl);
-                    console.log(`🔗 Webhook установлен: ${webhookUrl}`);
+                    await setWebhookWithRetry(webhookUrl);
                 } catch (err) {
-                    console.error('Ошибка установки вебхука:', err);
+                    console.error('Не удалось установить вебхук после нескольких попыток:', err);
                 }
             });
         } else {
