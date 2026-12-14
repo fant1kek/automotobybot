@@ -657,11 +657,23 @@ export default function App() {
           tg.disableVerticalSwipes();
         }
 
+        const isMobileApp = ['ios', 'android', 'android_x'].includes(tg.platform);
+        if (isMobileApp) {
+          tg.requestFullscreen?.();
+        }
+
         const updateSafeAreas = () => {
           const safeTop = tg.safeAreaInset?.top || 0;
           const contentTop = tg.contentSafeAreaInset?.top || 0;
           const total = safeTop + contentTop;
-          setSafeTopPx(total);
+
+          if (total > 0) {
+            setSafeTopPx(total);
+          } else if (isMobileApp && tg.isFullscreen) {
+            setSafeTopPx(94);
+          } else {
+            setSafeTopPx(0);
+          }
         };
 
         updateSafeAreas();
