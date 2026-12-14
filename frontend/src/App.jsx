@@ -656,39 +656,13 @@ export default function App() {
         if (typeof tg.disableVerticalSwipes === 'function') {
           tg.disableVerticalSwipes();
         }
-        if (typeof tg.requestFullscreen === 'function') {
-          tg.requestFullscreen();
-        }
 
         const updateSafeAreas = () => {
-          const isTouchMobile =
-            (['ios', 'android', 'android_x'].includes(tg.platform) || navigator.maxTouchPoints > 0) &&
-            window.innerWidth < 768;
-
           const safeTop = tg.safeAreaInset?.top || 0;
           const contentTop = tg.contentSafeAreaInset?.top || 0;
           const total = safeTop + contentTop;
-
-          if (total > 0) {
-            setSafeTopPx(total);
-          } else if (isTouchMobile && tg.isFullscreen) {
-            // Гарантированный запас под Dynamic Island / чёлку (48px) + кнопки Telegram (46px)
-            setSafeTopPx(94);
-          } else {
-            setSafeTopPx(0);
-          }
+          setSafeTopPx(total);
         };
-
-        updateSafeAreas();
-        const isTouchMobile =
-          (['ios', 'android', 'android_x'].includes(tg.platform) || navigator.maxTouchPoints > 0) &&
-          window.innerWidth < 768;
-
-        if (isTouchMobile) {
-          tg.requestFullscreen?.();
-        } else {
-          tg.exitFullscreen?.();
-        }
 
         updateSafeAreas();
         setTimeout(updateSafeAreas, 100);
