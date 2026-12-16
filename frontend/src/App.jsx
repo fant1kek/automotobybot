@@ -1095,16 +1095,16 @@ export default function App() {
   const seasonTheme = useMemo(() => getSeasonTheme(), []);
 
   const bottomPadding = isIOS
-    ? `calc(140px + max(env(safe-area-inset-bottom, 0px), ${safeBottomPx}px))`
+    ? `calc(6px + max(env(safe-area-inset-bottom, 0px), ${safeBottomPx}px))`
     : '16px';
 
   return (
     <div ref={scrollContainerRef} className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: `${safeTopPx}px 16px 16px 16px`, paddingBottom: bottomPadding, display: 'flex', flexDirection: 'column', gap: '16px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%' }}>
-      {!isNavVisible && (
+      {isNavVisible && (
         <div
           className="top-safe-curtain"
           style={{
-            height: safeTopPx > 0 ? `${safeTopPx}px` : 'env(safe-area-inset-top, 0px)'
+            height: safeTopPx > 0 ? `${safeTopPx + 6}px` : 'calc(env(safe-area-inset-top, 0px) + 6px)'
           }}
           aria-hidden="true"
         />
@@ -1116,47 +1116,120 @@ export default function App() {
               aria-hidden="true"
               viewBox="0 0 320 14"
               preserveAspectRatio="none"
-              style={{ position: 'absolute', top: '-4px', left: '8px', right: '8px', width: 'calc(100% - 16px)', height: '12px', pointerEvents: 'none', zIndex: 2 }}
+              style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '10px', pointerEvents: 'none', zIndex: 2 }}
             >
               <path
-                d="M0,10 Q28,2 58,8 T120,7 T185,9 T250,6 T320,10 L320,14 L0,14 Z"
+                d="M0,7 Q28,1 58,6 T120,5 T185,7 T250,4 T320,7 L320,0 L0,0 Z"
                 fill="rgba(224, 242, 254, 0.22)"
               />
               <path
-                d="M0,10 Q28,2 58,8 T120,7 T185,9 T250,6 T320,10"
+                d="M0,7 Q28,1 58,6 T120,5 T185,7 T250,4 T320,7"
                 fill="none"
-                stroke="rgba(186, 230, 253, 0.55)"
+                stroke="rgba(186, 230, 253, 0.5)"
                 strokeWidth="1.2"
               />
             </svg>
-            <svg
-              aria-hidden="true"
-              width="28"
-              height="14"
-              viewBox="0 0 28 14"
-              style={{ position: 'absolute', top: '-11px', right: '18px', pointerEvents: 'none', zIndex: 3 }}
-            >
-              <path d="M6 1 L7 4 L10 5 L7 6 L6 9 L5 6 L2 5 L5 4 Z" fill="rgba(224, 242, 254, 0.75)" />
-              <circle cx="21" cy="6" r="1.3" fill="rgba(186, 230, 253, 0.65)" />
-            </svg>
+            <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 1 }}>
+              {[
+                { left: '6%', size: 3, dur: '4.2s', delay: '0s' },
+                { left: '14%', size: 2.5, dur: '5.1s', delay: '-1.3s' },
+                { left: '23%', size: 3.5, dur: '4.6s', delay: '-2.7s' },
+                { left: '32%', size: 2, dur: '5.6s', delay: '-0.8s' },
+                { left: '41%', size: 3, dur: '4.4s', delay: '-3.1s' },
+                { left: '50%', size: 2.5, dur: '5.3s', delay: '-1.9s' },
+                { left: '59%', size: 3.5, dur: '4.8s', delay: '-0.4s' },
+                { left: '68%', size: 2, dur: '5.8s', delay: '-2.2s' },
+                { left: '77%', size: 3, dur: '4.5s', delay: '-3.6s' },
+                { left: '85%', size: 2.5, dur: '5.0s', delay: '-1.1s' },
+                { left: '93%', size: 3, dur: '4.7s', delay: '-2.5s' },
+              ].map((f, i) => (
+                <span
+                  key={i}
+                  style={{
+                    position: 'absolute',
+                    top: '-4px',
+                    left: f.left,
+                    width: `${f.size}px`,
+                    height: `${f.size}px`,
+                    borderRadius: '50%',
+                    backgroundColor: 'rgba(224, 242, 254, 0.85)',
+                    animation: `particleFall ${f.dur} linear ${f.delay} infinite`,
+                  }}
+                />
+              ))}
+            </div>
           </>
         )}
-        {seasonTheme === 'autumn' && (
+        {seasonTheme === 'spring' && (
+          <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 1 }}>
+            {[
+              { left: '8%', dur: '5.2s', delay: '0s' },
+              { left: '19%', dur: '6.1s', delay: '-1.6s' },
+              { left: '30%', dur: '5.5s', delay: '-3.2s' },
+              { left: '42%', dur: '6.4s', delay: '-0.9s' },
+              { left: '54%', dur: '5.0s', delay: '-2.4s' },
+              { left: '66%', dur: '5.8s', delay: '-4.1s' },
+              { left: '77%', dur: '6.2s', delay: '-1.2s' },
+              { left: '88%', dur: '5.4s', delay: '-2.9s' },
+              { left: '95%', dur: '5.9s', delay: '-0.5s' },
+            ].map((p, i) => (
+              <span
+                key={i}
+                style={{
+                  position: 'absolute',
+                  top: '-5px',
+                  left: p.left,
+                  width: '6px',
+                  height: '4px',
+                  borderRadius: '60% 40% 60% 40%',
+                  backgroundColor: 'rgba(244, 114, 182, 0.72)',
+                  animation: `petalDrift ${p.dur} linear ${p.delay} infinite`,
+                }}
+              />
+            ))}
+          </div>
+        )}
+        {seasonTheme === 'summer' && (
           <svg
             aria-hidden="true"
-            width="20"
-            height="20"
-            viewBox="0 0 24 24"
-            style={{ position: 'absolute', top: '8px', right: '10px', pointerEvents: 'none', opacity: 0.78 }}
+            viewBox="0 0 320 12"
+            preserveAspectRatio="none"
+            style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', height: '10px', pointerEvents: 'none', zIndex: 1, opacity: 0.75 }}
           >
             <path
-              d="M12 2L14 7L19 5.5L16.5 10L21 12L16.5 14.5L17.5 18.5L13 16.5L12 22L11 16.5L6.5 18.5L7.5 14.5L3 12L7.5 10L5 5.5L10 7L12 2Z"
-              fill="#F59E0B"
-              stroke="#B45309"
-              strokeWidth="1"
-              strokeLinejoin="round"
+              d="M0,12 L4,4 L7,12 L11,6 L14,12 L19,3 L22,12 L27,5 L30,12 L36,4 L39,12 L45,6 L48,12 L54,3 L57,12 L63,5 L66,12 L72,4 L75,12 L81,6 L84,12 L90,3 L93,12 L99,5 L102,12 L108,4 L111,12 L117,6 L120,12 L126,3 L129,12 L135,5 L138,12 L144,4 L147,12 L153,6 L156,12 L162,3 L165,12 L171,5 L174,12 L180,4 L183,12 L189,6 L192,12 L198,3 L201,12 L207,5 L210,12 L216,4 L219,12 L225,6 L228,12 L234,3 L237,12 L243,5 L246,12 L252,4 L255,12 L261,6 L264,12 L270,3 L273,12 L279,5 L282,12 L288,4 L291,12 L297,6 L300,12 L306,3 L309,12 L315,5 L320,12 Z"
+              fill="rgba(34, 197, 94, 0.35)"
             />
           </svg>
+        )}
+        {seasonTheme === 'autumn' && (
+          <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 1 }}>
+            {[
+              { left: '7%', dur: '5.4s', delay: '-0.3s', color: 'rgba(245, 158, 11, 0.78)' },
+              { left: '18%', dur: '6.2s', delay: '-2.1s', color: 'rgba(234, 88, 12, 0.72)' },
+              { left: '29%', dur: '5.7s', delay: '-3.8s', color: 'rgba(245, 158, 11, 0.75)' },
+              { left: '41%', dur: '6.5s', delay: '-1.0s', color: 'rgba(217, 119, 6, 0.78)' },
+              { left: '53%', dur: '5.2s', delay: '-2.7s', color: 'rgba(234, 88, 12, 0.72)' },
+              { left: '64%', dur: '6.0s', delay: '-4.2s', color: 'rgba(245, 158, 11, 0.75)' },
+              { left: '76%', dur: '5.8s', delay: '-1.5s', color: 'rgba(217, 119, 6, 0.78)' },
+              { left: '87%', dur: '6.3s', delay: '-3.0s', color: 'rgba(234, 88, 12, 0.72)' },
+              { left: '94%', dur: '5.5s', delay: '-0.8s', color: 'rgba(245, 158, 11, 0.75)' },
+            ].map((l, i) => (
+              <span
+                key={i}
+                style={{
+                  position: 'absolute',
+                  top: '-5px',
+                  left: l.left,
+                  width: '6px',
+                  height: '5px',
+                  borderRadius: '2px 6px 2px 6px',
+                  backgroundColor: l.color,
+                  animation: `petalDrift ${l.dur} linear ${l.delay} infinite`,
+                }}
+              />
+            ))}
+          </div>
         )}
         {seasonTheme === 'halloween' && (
           <>
