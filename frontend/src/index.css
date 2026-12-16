@@ -32,27 +32,24 @@ html, body {
   right: 0;
   z-index: 50;
   pointer-events: none;
-  background: linear-gradient(
-    to bottom,
-    #09090B 0%,
-    rgba(9, 9, 11, 0.92) 55%,
-    rgba(9, 9, 11, 0) 100%
-  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  background: rgba(9, 9, 11, 0.78);
 }
 
 .app-header {
   position: sticky;
   top: 6px;
   z-index: 40;
+  overflow: hidden;
   display: flex;
   align-items: center;
   gap: 12px;
   padding: 8px 14px;
   margin: 10px 0 12px;
   background: rgba(24, 24, 27, 0.96);
-  border: 1px solid rgba(39, 39, 42, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 16px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
   transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
 }
 
@@ -127,8 +124,7 @@ select:focus, input:focus {
 
 .bottom-nav {
   position: fixed;
-  bottom: 12px;
-  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  bottom: calc(6px + env(safe-area-inset-bottom, 0px));
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 6px;
@@ -225,35 +221,53 @@ select:focus, input:focus {
   animation: shimmer 1.5s infinite linear;
 }
 
-.app-header.season-winter {
-  overflow: visible;
-  border-top-color: rgba(186, 230, 253, 0.35);
+@keyframes particleFall {
+  0% {
+    transform: translateY(-10px) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  50% {
+    transform: translateY(28px) translateX(8px) rotate(180deg);
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(68px) translateX(-6px) rotate(360deg);
+    opacity: 0;
+  }
 }
 
-.app-header.season-spring {
-  border-color: rgba(52, 211, 153, 0.28);
-  box-shadow: inset 0 1px 0 rgba(110, 231, 183, 0.35), 0 0 20px -10px rgba(16, 185, 129, 0.35);
+@keyframes petalDrift {
+  0% {
+    transform: translateY(-10px) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  50% {
+    transform: translateY(28px) translateX(-10px) rotate(-140deg);
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(68px) translateX(8px) rotate(-280deg);
+    opacity: 0;
+  }
 }
 
-.app-header.season-summer {
-  border-top-color: rgba(251, 191, 36, 0.45);
-  box-shadow: inset 0 1px 0 rgba(253, 224, 71, 0.4), 0 -4px 18px -8px rgba(245, 158, 11, 0.35);
-}
-
-.season-summer-btn {
-  box-shadow: 0 -3px 16px -4px rgba(251, 191, 36, 0.45), inset 0 1px 0 rgba(254, 240, 138, 0.7);
-}
-
+.app-header.season-winter,
+.app-header.season-spring,
+.app-header.season-summer,
+.app-header.season-autumn,
 .app-header.season-halloween {
-  border-color: rgba(249, 115, 22, 0.38);
-  box-shadow: inset 0 1px 0 rgba(251, 146, 60, 0.3), 0 0 20px -10px rgba(234, 88, 12, 0.35);
-}
-
-.app-header.season-autumn {
-  border-top-color: rgba(245, 158, 11, 0.45);
-  box-shadow: inset 0 1px 0 rgba(251, 191, 36, 0.38), 0 -4px 18px -8px rgba(217, 119, 6, 0.32);
-}
-
-.season-autumn-btn {
-  box-shadow: 0 -3px 16px -4px rgba(245, 158, 11, 0.42), inset 0 1px 0 rgba(253, 230, 138, 0.65);
+  position: relative;
+  overflow: hidden;
 }

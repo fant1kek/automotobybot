@@ -1095,97 +1095,100 @@ export default function App() {
   const seasonTheme = useMemo(() => getSeasonTheme(), []);
 
   const bottomPadding = isIOS
-    ? `calc(6px + max(env(safe-area-inset-bottom, 0px), ${safeBottomPx}px))`
+    ? `calc(112px + max(env(safe-area-inset-bottom, 0px), ${safeBottomPx}px))`
     : '16px';
 
   return (
     <div ref={scrollContainerRef} className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: `${safeTopPx}px 16px 16px 16px`, paddingBottom: bottomPadding, display: 'flex', flexDirection: 'column', gap: '16px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%' }}>
-      {isNavVisible && (
-        <div
-          className="top-safe-curtain"
-          style={{
-            height: safeTopPx > 0 ? `${safeTopPx + 6}px` : 'calc(env(safe-area-inset-top, 0px) + 6px)'
-          }}
-          aria-hidden="true"
-        />
-      )}
-      <header className={`app-header ${!isNavVisible ? 'header-hidden' : ''} ${seasonTheme ? `season-${seasonTheme}` : ''}`} style={{ position: 'sticky' }}>
+      <div
+        className="top-safe-curtain"
+        style={{
+          height: safeTopPx > 0 ? `${safeTopPx}px` : 'env(safe-area-inset-top, 0px)'
+        }}
+        aria-hidden="true"
+      />
+      <header
+        className={`app-header ${!isNavVisible ? 'header-hidden' : ''} ${seasonTheme ? `season-${seasonTheme}` : ''}`}
+        style={{
+          position: 'sticky',
+          top: safeTopPx > 0 ? `${safeTopPx}px` : 'env(safe-area-inset-top, 0px)'
+        }}
+      >
         {seasonTheme === 'winter' && (
-          <>
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 320 14"
-              preserveAspectRatio="none"
-              style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '10px', pointerEvents: 'none', zIndex: 2 }}
-            >
-              <path
-                d="M0,7 Q28,1 58,6 T120,5 T185,7 T250,4 T320,7 L320,0 L0,0 Z"
-                fill="rgba(224, 242, 254, 0.22)"
-              />
-              <path
-                d="M0,7 Q28,1 58,6 T120,5 T185,7 T250,4 T320,7"
-                fill="none"
-                stroke="rgba(186, 230, 253, 0.5)"
-                strokeWidth="1.2"
-              />
-            </svg>
-            <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 1 }}>
-              {[
-                { left: '6%', size: 3, dur: '4.2s', delay: '0s' },
-                { left: '14%', size: 2.5, dur: '5.1s', delay: '-1.3s' },
-                { left: '23%', size: 3.5, dur: '4.6s', delay: '-2.7s' },
-                { left: '32%', size: 2, dur: '5.6s', delay: '-0.8s' },
-                { left: '41%', size: 3, dur: '4.4s', delay: '-3.1s' },
-                { left: '50%', size: 2.5, dur: '5.3s', delay: '-1.9s' },
-                { left: '59%', size: 3.5, dur: '4.8s', delay: '-0.4s' },
-                { left: '68%', size: 2, dur: '5.8s', delay: '-2.2s' },
-                { left: '77%', size: 3, dur: '4.5s', delay: '-3.6s' },
-                { left: '85%', size: 2.5, dur: '5.0s', delay: '-1.1s' },
-                { left: '93%', size: 3, dur: '4.7s', delay: '-2.5s' },
-              ].map((f, i) => (
-                <span
-                  key={i}
-                  style={{
-                    position: 'absolute',
-                    top: '-4px',
-                    left: f.left,
-                    width: `${f.size}px`,
-                    height: `${f.size}px`,
-                    borderRadius: '50%',
-                    backgroundColor: 'rgba(224, 242, 254, 0.85)',
-                    animation: `particleFall ${f.dur} linear ${f.delay} infinite`,
-                  }}
+          <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 1 }}>
+            {[
+              { left: '4%', size: 7, dur: '4.4s', delay: '0s' },
+              { left: '11%', size: 6, dur: '5.2s', delay: '-1.4s' },
+              { left: '18%', size: 8, dur: '4.7s', delay: '-2.8s' },
+              { left: '25%', size: 6.5, dur: '5.6s', delay: '-0.7s' },
+              { left: '32%', size: 9, dur: '4.3s', delay: '-3.3s' },
+              { left: '39%', size: 7, dur: '5.1s', delay: '-1.9s' },
+              { left: '46%', size: 8, dur: '4.8s', delay: '-0.4s' },
+              { left: '53%', size: 6, dur: '5.7s', delay: '-2.2s' },
+              { left: '60%', size: 8.5, dur: '4.5s', delay: '-3.7s' },
+              { left: '67%', size: 7, dur: '5.0s', delay: '-1.1s' },
+              { left: '74%', size: 9, dur: '4.6s', delay: '-2.5s' },
+              { left: '81%', size: 6.5, dur: '5.4s', delay: '-0.9s' },
+              { left: '88%', size: 8, dur: '4.9s', delay: '-3.0s' },
+              { left: '95%', size: 7, dur: '5.3s', delay: '-1.7s' },
+            ].map((f, i) => (
+              <svg
+                key={i}
+                width={f.size}
+                height={f.size}
+                viewBox="0 0 12 12"
+                style={{
+                  position: 'absolute',
+                  top: '-10px',
+                  left: f.left,
+                  opacity: 0.85,
+                  animation: `particleFall ${f.dur} linear ${f.delay} infinite`,
+                }}
+              >
+                <path
+                  d="M6 0.5V11.5M1.2 3.2L10.8 8.8M10.8 3.2L1.2 8.8"
+                  stroke="#E0F2FE"
+                  strokeWidth="1.4"
+                  strokeLinecap="round"
                 />
-              ))}
-            </div>
-          </>
+              </svg>
+            ))}
+          </div>
         )}
         {seasonTheme === 'spring' && (
           <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 1 }}>
             {[
-              { left: '8%', dur: '5.2s', delay: '0s' },
-              { left: '19%', dur: '6.1s', delay: '-1.6s' },
-              { left: '30%', dur: '5.5s', delay: '-3.2s' },
-              { left: '42%', dur: '6.4s', delay: '-0.9s' },
-              { left: '54%', dur: '5.0s', delay: '-2.4s' },
-              { left: '66%', dur: '5.8s', delay: '-4.1s' },
-              { left: '77%', dur: '6.2s', delay: '-1.2s' },
-              { left: '88%', dur: '5.4s', delay: '-2.9s' },
-              { left: '95%', dur: '5.9s', delay: '-0.5s' },
+              { left: '5%', size: 8, dur: '5.0s', delay: '0s' },
+              { left: '13%', size: 9, dur: '5.9s', delay: '-1.5s' },
+              { left: '21%', size: 7, dur: '5.4s', delay: '-3.1s' },
+              { left: '29%', size: 10, dur: '6.2s', delay: '-0.8s' },
+              { left: '38%', size: 8, dur: '4.9s', delay: '-2.3s' },
+              { left: '46%', size: 9, dur: '5.7s', delay: '-4.0s' },
+              { left: '55%', size: 7.5, dur: '6.1s', delay: '-1.1s' },
+              { left: '63%', size: 9.5, dur: '5.3s', delay: '-2.8s' },
+              { left: '72%', size: 8, dur: '5.8s', delay: '-0.4s' },
+              { left: '80%', size: 10, dur: '5.2s', delay: '-3.5s' },
+              { left: '88%', size: 7.5, dur: '6.0s', delay: '-1.8s' },
+              { left: '95%', size: 8.5, dur: '5.5s', delay: '-2.6s' },
             ].map((p, i) => (
-              <span
+              <svg
                 key={i}
+                width={p.size}
+                height={p.size}
+                viewBox="0 0 12 12"
                 style={{
                   position: 'absolute',
-                  top: '-5px',
+                  top: '-10px',
                   left: p.left,
-                  width: '6px',
-                  height: '4px',
-                  borderRadius: '60% 40% 60% 40%',
-                  backgroundColor: 'rgba(244, 114, 182, 0.72)',
+                  opacity: 0.85,
                   animation: `petalDrift ${p.dur} linear ${p.delay} infinite`,
                 }}
-              />
+              >
+                <path
+                  d="M6 1C8.8 1 11 3.4 10.5 6.4C10 9.2 7.5 11 6 11C4.5 11 2 9.2 1.5 6.4C1 3.4 3.2 1 6 1Z"
+                  fill="#F472B6"
+                />
+              </svg>
             ))}
           </div>
         )}
@@ -1205,29 +1208,37 @@ export default function App() {
         {seasonTheme === 'autumn' && (
           <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 1 }}>
             {[
-              { left: '7%', dur: '5.4s', delay: '-0.3s', color: 'rgba(245, 158, 11, 0.78)' },
-              { left: '18%', dur: '6.2s', delay: '-2.1s', color: 'rgba(234, 88, 12, 0.72)' },
-              { left: '29%', dur: '5.7s', delay: '-3.8s', color: 'rgba(245, 158, 11, 0.75)' },
-              { left: '41%', dur: '6.5s', delay: '-1.0s', color: 'rgba(217, 119, 6, 0.78)' },
-              { left: '53%', dur: '5.2s', delay: '-2.7s', color: 'rgba(234, 88, 12, 0.72)' },
-              { left: '64%', dur: '6.0s', delay: '-4.2s', color: 'rgba(245, 158, 11, 0.75)' },
-              { left: '76%', dur: '5.8s', delay: '-1.5s', color: 'rgba(217, 119, 6, 0.78)' },
-              { left: '87%', dur: '6.3s', delay: '-3.0s', color: 'rgba(234, 88, 12, 0.72)' },
-              { left: '94%', dur: '5.5s', delay: '-0.8s', color: 'rgba(245, 158, 11, 0.75)' },
+              { left: '5%', size: 9, dur: '5.2s', delay: '-0.3s', color: '#F59E0B' },
+              { left: '13%', size: 10, dur: '6.0s', delay: '-2.0s', color: '#EA580C' },
+              { left: '21%', size: 8, dur: '5.5s', delay: '-3.7s', color: '#F59E0B' },
+              { left: '30%', size: 11, dur: '6.3s', delay: '-1.0s', color: '#EA580C' },
+              { left: '38%', size: 9, dur: '5.1s', delay: '-2.6s', color: '#F59E0B' },
+              { left: '47%', size: 10, dur: '5.9s', delay: '-4.1s', color: '#EA580C' },
+              { left: '55%', size: 8.5, dur: '5.6s', delay: '-1.4s', color: '#F59E0B' },
+              { left: '64%', size: 10.5, dur: '6.2s', delay: '-2.9s', color: '#EA580C' },
+              { left: '72%', size: 9, dur: '5.4s', delay: '-0.7s', color: '#F59E0B' },
+              { left: '80%', size: 11, dur: '5.8s', delay: '-3.3s', color: '#EA580C' },
+              { left: '88%', size: 8.5, dur: '6.1s', delay: '-1.8s', color: '#F59E0B' },
+              { left: '95%', size: 9.5, dur: '5.3s', delay: '-2.4s', color: '#EA580C' },
             ].map((l, i) => (
-              <span
+              <svg
                 key={i}
+                width={l.size}
+                height={l.size}
+                viewBox="0 0 12 12"
                 style={{
                   position: 'absolute',
-                  top: '-5px',
+                  top: '-11px',
                   left: l.left,
-                  width: '6px',
-                  height: '5px',
-                  borderRadius: '2px 6px 2px 6px',
-                  backgroundColor: l.color,
+                  opacity: 0.85,
                   animation: `petalDrift ${l.dur} linear ${l.delay} infinite`,
                 }}
-              />
+              >
+                <path
+                  d="M6 1C8.5 2.5 10.5 5 9.5 8C8.5 10.2 6 11 6 11C6 11 3.5 10.2 2.5 8C1.5 5 3.5 2.5 6 1Z"
+                  fill={l.color}
+                />
+              </svg>
             ))}
           </div>
         )}
@@ -1751,19 +1762,6 @@ export default function App() {
                     overflow: 'visible'
                   }}
                 >
-                  {seasonTheme === 'winter' && (
-                    <svg
-                      aria-hidden="true"
-                      viewBox="0 0 240 10"
-                      preserveAspectRatio="none"
-                      style={{ position: 'absolute', top: '-4px', left: '6px', width: 'calc(100% - 12px)', height: '9px', pointerEvents: 'none' }}
-                    >
-                      <path
-                        d="M0,7 Q30,1 65,6 T135,5 T200,7 T240,6 L240,10 L0,10 Z"
-                        fill="rgba(224, 242, 254, 0.85)"
-                      />
-                    </svg>
-                  )}
                   {loading ? 'Сохранение...' : (editingSubId ? 'Сохранить изменения' : 'Сохранить фильтр')}
                 </button>
                 {editingSubId && (
