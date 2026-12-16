@@ -38,18 +38,19 @@ html, body {
 }
 
 .app-header {
-  position: relative;
+  position: sticky;
+  top: 6px;
   z-index: 40;
-  overflow: visible;
+  overflow: hidden;
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 12px 14px;
-  margin: 0 0 12px 0;
-  min-height: auto;
-  background: #141417;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 8px 14px;
+  margin: 10px 0 12px;
+  background: rgba(24, 24, 27, 0.96);
+  border: 1px solid rgba(39, 39, 42, 0.9);
   border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
   transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
 }
 
@@ -279,6 +280,5 @@ select:focus, input:focus {
 .app-header.season-summer,
 .app-header.season-autumn,
 .app-header.season-halloween {
-  position: relative;
   overflow: hidden;
 }

@@ -1107,9 +1107,6 @@ export default function App() {
       />
       <header
         className={`app-header ${!isNavVisible ? 'header-hidden' : ''} ${seasonTheme ? `season-${seasonTheme}` : ''}`}
-        style={{
-          marginBottom: '12px'
-        }}
       >
         {seasonTheme === 'winter' && (
           <>
