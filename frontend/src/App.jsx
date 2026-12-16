@@ -16,6 +16,39 @@ const POPULAR_BRANDS = [
   'Ford', 'Opel', 'Renault', 'Mazda', 'Nissan', 'Skoda', 'Volvo'
 ];
 
+function useDropdownPosition(isOpen, containerRef, hasSearch = false) {
+  const [position, setPosition] = useState({ openUp: false, maxHeight: 260 });
+
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const updatePosition = () => {
+      if (!containerRef.current) return;
+      const rect = containerRef.current.getBoundingClientRect();
+      const viewportHeight = window.visualViewport?.height || window.innerHeight;
+      const topMargin = 16;
+      const bottomMargin = 20;
+      const spaceBelow = viewportHeight - rect.bottom - bottomMargin;
+      const spaceAbove = rect.top - topMargin;
+      const openUp = spaceBelow < 200 && spaceAbove > spaceBelow;
+      const availableSpace = openUp ? spaceAbove : spaceBelow;
+      const chromeHeight = hasSearch ? 62 : 20;
+      const maxHeight = Math.max(120, Math.min(260, Math.floor(availableSpace - chromeHeight)));
+      setPosition({ openUp, maxHeight });
+    };
+
+    updatePosition();
+    window.addEventListener('resize', updatePosition);
+    window.visualViewport?.addEventListener('resize', updatePosition);
+    return () => {
+      window.removeEventListener('resize', updatePosition);
+      window.visualViewport?.removeEventListener('resize', updatePosition);
+    };
+  }, [isOpen, containerRef, hasSearch]);
+
+  return position;
+}
+
 function SearchableSelect({
   value,
   onChange,
@@ -33,6 +66,7 @@ function SearchableSelect({
   const [searchQuery, setSearchQuery] = useState('');
   const containerRef = useRef(null);
   const inputRef = useRef(null);
+  const { openUp, maxHeight } = useDropdownPosition(isOpen, containerRef, searchable);
 
   // Normalize options to [{ id, name }]
   const normalizedOptions = options.map(opt => {
@@ -152,9 +186,10 @@ function SearchableSelect({
       {/* Dropdown Panel */}
       {isOpen && (
         <div
+          className="dropdown-panel"
           style={{
             position: 'absolute',
-            top: 'calc(100% + 4px)',
+            ...(openUp ? { bottom: 'calc(100% + 4px)', top: 'auto' } : { top: 'calc(100% + 4px)', bottom: 'auto' }),
             left: 0,
             right: 0,
             background: '#18181B',
@@ -240,7 +275,7 @@ function SearchableSelect({
           {/* Options List */}
           <div
             style={{
-              maxHeight: '260px',
+              maxHeight: `${maxHeight}px`,
               overflowY: 'auto',
               scrollbarWidth: 'none',
               msOverflowStyle: 'none',
@@ -395,6 +430,7 @@ function MultiSelect({
 }) {
   const [isOpen, setIsOpen] = useState(false);
   const containerRef = useRef(null);
+  const { openUp, maxHeight } = useDropdownPosition(isOpen, containerRef, false);
 
   useEffect(() => {
     const handleClickOutside = (e) => {
@@ -460,9 +496,10 @@ function MultiSelect({
 
       {isOpen && (
         <div
+          className="dropdown-panel"
           style={{
             position: 'absolute',
-            top: 'calc(100% + 4px)',
+            ...(openUp ? { bottom: 'calc(100% + 4px)', top: 'auto' } : { top: 'calc(100% + 4px)', bottom: 'auto' }),
             left: 0,
             right: 0,
             background: '#18181B',
@@ -478,7 +515,7 @@ function MultiSelect({
         >
           <div
             style={{
-              maxHeight: '260px',
+              maxHeight: `${maxHeight}px`,
               overflowY: 'auto',
               scrollbarWidth: 'none',
               msOverflowStyle: 'none',
@@ -591,12 +628,19 @@ export default function App() {
 
   const [isNavVisible, setIsNavVisible] = useState(true);
   const [safeTopPx, setSafeTopPx] = useState(0);
+  const [safeBottomPx, setSafeBottomPx] = useState(0);
+  const [isIOS] = useState(() => {
+    const tgPlatform = window.Telegram?.WebApp?.platform;
+    if (tgPlatform) return tgPlatform === 'ios';
+    return /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  });
 
   useEffect(() => {
     let lastScrollTop = 0;
     const handleScroll = (e) => {
       const target = e.target;
-      if (target instanceof HTMLElement && target.closest('.select-dropdown, .custom-dropdown')) return;
+      if (target instanceof HTMLElement && target.closest('.select-dropdown, .custom-dropdown, .dropdown-panel, .searchable-list')) return;
 
       const currentScrollTop =
         target === document || target === document.documentElement
@@ -622,9 +666,9 @@ export default function App() {
 
   // Telegram WebApp init & viewport height sync
   useEffect(() => {
+    let visibilityTimer = null;
     const forceAndroidRepaint = () => {
       if (document.visibilityState === 'hidden') return;
-      setIsNavVisible(true);
       const el = scrollContainerRef.current || document.getElementById('root');
       if (el) {
         el.style.width = '99.9%';
@@ -634,13 +678,14 @@ export default function App() {
         });
       }
     };
-    window.addEventListener('focus', forceAndroidRepaint);
-    document.addEventListener('visibilitychange', () => {
+    const handleVisibilityChange = () => {
       forceAndroidRepaint();
-      setTimeout(forceAndroidRepaint, 120);
-    });
+      clearTimeout(visibilityTimer);
+      visibilityTimer = setTimeout(forceAndroidRepaint, 120);
+    };
+    window.addEventListener('focus', forceAndroidRepaint);
+    document.addEventListener('visibilitychange', handleVisibilityChange);
     window.addEventListener('pageshow', forceAndroidRepaint);
-    window.addEventListener('touchstart', forceAndroidRepaint, { passive: true });
 
     const tg = window.Telegram?.WebApp;
     if (tg && typeof tg.onEvent === 'function') {
@@ -674,6 +719,10 @@ export default function App() {
           } else {
             setSafeTopPx(0);
           }
+
+          const safeBottom = tg.safeAreaInset?.bottom || 0;
+          const contentBottom = tg.contentSafeAreaInset?.bottom || 0;
+          setSafeBottomPx(safeBottom + contentBottom);
         };
 
         updateSafeAreas();
@@ -699,10 +748,10 @@ export default function App() {
         }
 
         return () => {
+          clearTimeout(visibilityTimer);
           window.removeEventListener('focus', forceAndroidRepaint);
-          document.removeEventListener('visibilitychange', forceAndroidRepaint);
+          document.removeEventListener('visibilitychange', handleVisibilityChange);
           window.removeEventListener('pageshow', forceAndroidRepaint);
-          window.removeEventListener('touchstart', forceAndroidRepaint);
           if (tg && typeof tg.offEvent === 'function') {
             tg.offEvent('activated', forceAndroidRepaint);
             tg.offEvent('safeAreaChanged', updateSafeAreas);
@@ -726,10 +775,10 @@ export default function App() {
     }
 
     return () => {
+      clearTimeout(visibilityTimer);
       window.removeEventListener('focus', forceAndroidRepaint);
-      document.removeEventListener('visibilitychange', forceAndroidRepaint);
+      document.removeEventListener('visibilitychange', handleVisibilityChange);
       window.removeEventListener('pageshow', forceAndroidRepaint);
-      window.removeEventListener('touchstart', forceAndroidRepaint);
       const tg = window.Telegram?.WebApp;
       if (tg && typeof tg.offEvent === 'function') {
         tg.offEvent('activated', forceAndroidRepaint);
@@ -967,8 +1016,12 @@ export default function App() {
     ? Array.from(new Set(regions.flatMap(r => BELARUS_LOCATIONS[r] || [])))
     : Array.from(new Set(Object.values(BELARUS_LOCATIONS).flat()));
 
+  const bottomPadding = isIOS
+    ? `calc(88px + max(env(safe-area-inset-bottom, 0px), ${safeBottomPx}px))`
+    : '16px';
+
   return (
-    <div ref={scrollContainerRef} className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: `${safeTopPx}px 16px 16px 16px`, display: 'flex', flexDirection: 'column', gap: '16px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%' }}>
+    <div ref={scrollContainerRef} className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: `${safeTopPx}px 16px 16px 16px`, paddingBottom: bottomPadding, display: 'flex', flexDirection: 'column', gap: '16px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%' }}>
       <header className={`app-header ${!isNavVisible ? 'header-hidden' : ''}`}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
           <div style={{
@@ -991,7 +1044,7 @@ export default function App() {
           </div>
           <div>
             <h1 style={{ fontSize: '16px', fontWeight: 600, color: '#FAFAFA', margin: 0 }}>
-              {activeNavTab === 'filters' ? 'Мои подписки' : (editingSubId ? 'Редактирование' : 'Новая подписка')}
+              {activeNavTab === 'filters' ? 'Мои уведомления' : (editingSubId ? 'Редактирование' : 'Новое отслеживание')}
             </h1>
             <p style={{ fontSize: '12px', color: '#A1A1AA', margin: '2px 0 0' }}>
               {activeNavTab === 'filters' ? `Активных фильтров: ${subscriptions.length}` : (editingSubId ? 'Измените параметры поиска' : 'Уведомления о свежих авто')}
@@ -1405,7 +1458,7 @@ export default function App() {
                     opacity: loading ? 0.7 : 1
                   }}
                 >
-                  {loading ? 'Сохранение...' : (editingSubId ? 'Сохранить изменения' : 'Сохранить подписку')}
+                  {loading ? 'Сохранение...' : (editingSubId ? 'Сохранить изменения' : 'Сохранить отслеживание')}
                 </button>
                 {editingSubId && (
                   <button
@@ -1436,7 +1489,7 @@ export default function App() {
           {subscriptionsLoading ? (
             <p className="text-sm text-[#A1A1AA] text-center" style={{ marginTop: '32px' }}>Загрузка...</p>
           ) : subscriptions.length === 0 ? (
-            <p className="text-sm text-[#A1A1AA] text-center" style={{ marginTop: '32px' }}>Нет активных подписок</p>
+            <p className="text-sm text-[#A1A1AA] text-center" style={{ marginTop: '32px' }}>Нет активных отслеживаний</p>
           ) : (
             subscriptions.map((sub) => {
               const title = `${sub.brandName || 'Любая марка'} ${sub.modelName || ''} ${sub.generationName ? `(${sub.generationName})` : ''}`.trim();
@@ -1602,7 +1655,9 @@ export default function App() {
           position: 'fixed',
           left: '16px',
           right: '16px',
-          bottom: 'calc(12px + env(safe-area-inset-bottom, 8px))',
+          bottom: isIOS
+            ? `calc(12px + max(env(safe-area-inset-bottom, 0px), ${safeBottomPx}px))`
+            : 'calc(12px + env(safe-area-inset-bottom, 8px))',
           maxWidth: '488px',
           margin: '0 auto',
           zIndex: 50,
