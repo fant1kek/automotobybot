@@ -38,14 +38,13 @@ html, body {
 }
 
 .app-header {
-  position: sticky;
-  top: 0;
+  position: relative;
   z-index: 40;
-  overflow: hidden;
+  overflow: visible;
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 8px 14px;
+  padding: 12px 14px;
   margin: 0 0 12px 0;
   min-height: auto;
   background: #141417;
@@ -87,13 +86,13 @@ html, body {
 
 @media (max-width: 768px) {
   .app-container {
-    padding-bottom: calc(116px + env(safe-area-inset-bottom, 16px)) !important;
+    padding-bottom: calc(6px + env(safe-area-inset-bottom, 0px)) !important;
   }
 }
 
 @media (min-width: 769px) {
   .app-container {
-    padding-bottom: 84px !important;
+    padding-bottom: 6px !important;
   }
 }
 
