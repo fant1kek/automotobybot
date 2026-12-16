@@ -46,7 +46,8 @@ html, body {
   align-items: center;
   gap: 12px;
   padding: 8px 14px;
-  margin: 0 0 12px;
+  margin: 0 0 12px 0;
+  min-height: auto;
   background: #141417;
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 16px;
@@ -80,9 +81,20 @@ html, body {
   width: 100%;
   scrollbar-width: none;
   ms-overflow-style: none;
-  padding-bottom: 12px;
   box-sizing: border-box;
   overscroll-behavior-y: none;
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    padding-bottom: calc(116px + env(safe-area-inset-bottom, 16px)) !important;
+  }
+}
+
+@media (min-width: 769px) {
+  .app-container {
+    padding-bottom: 84px !important;
+  }
 }
 
 .card, .form-card {
