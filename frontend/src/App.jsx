@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useLayoutEffect, useMemo, useRef } from 'react';
 import { BELARUS_LOCATIONS } from './data/belarusLocations';
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || '';
@@ -35,10 +35,28 @@ const POPULAR_BRANDS = [
   'Ford', 'Opel', 'Renault', 'Mazda', 'Nissan', 'Skoda', 'Volvo'
 ];
 
+function getSeasonTheme() {
+  if (typeof window !== 'undefined') {
+    const param = new URLSearchParams(window.location.search).get('season');
+    if (param === 'winter' || param === 'spring' || param === 'summer' || param === 'autumn' || param === 'halloween') {
+      return param;
+    }
+  }
+  const now = new Date();
+  const month = now.getMonth();
+  const day = now.getDate();
+  if (month === 11 || (month === 0 && day <= 15)) return 'winter';
+  if (month >= 2 && month <= 4) return 'spring';
+  if (month >= 5 && month <= 7) return 'summer';
+  if ((month === 9 && day >= 25) || (month === 10 && day <= 2)) return 'halloween';
+  if (month >= 8 && month <= 10) return 'autumn';
+  return null;
+}
+
 function useDropdownPosition(isOpen, containerRef, hasSearch = false) {
   const [position, setPosition] = useState({ openUp: false, maxHeight: 260 });
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!isOpen) return;
 
     const updatePosition = () => {
@@ -1074,20 +1092,97 @@ export default function App() {
     ? Array.from(new Set(regions.flatMap(r => BELARUS_LOCATIONS[r] || [])))
     : Array.from(new Set(Object.values(BELARUS_LOCATIONS).flat()));
 
+  const seasonTheme = useMemo(() => getSeasonTheme(), []);
+
   const bottomPadding = isIOS
-    ? `calc(88px + max(env(safe-area-inset-bottom, 0px), ${safeBottomPx}px))`
+    ? `calc(140px + max(env(safe-area-inset-bottom, 0px), ${safeBottomPx}px))`
     : '16px';
 
   return (
     <div ref={scrollContainerRef} className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: `${safeTopPx}px 16px 16px 16px`, paddingBottom: bottomPadding, display: 'flex', flexDirection: 'column', gap: '16px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%' }}>
-      <div
-        className="top-safe-curtain"
-        style={{
-          height: safeTopPx > 0 ? `${safeTopPx}px` : 'env(safe-area-inset-top, 0px)'
-        }}
-        aria-hidden="true"
-      />
-      <header className={`app-header ${!isNavVisible ? 'header-hidden' : ''}`}>
+      {!isNavVisible && (
+        <div
+          className="top-safe-curtain"
+          style={{
+            height: safeTopPx > 0 ? `${safeTopPx}px` : 'env(safe-area-inset-top, 0px)'
+          }}
+          aria-hidden="true"
+        />
+      )}
+      <header className={`app-header ${!isNavVisible ? 'header-hidden' : ''} ${seasonTheme ? `season-${seasonTheme}` : ''}`} style={{ position: 'sticky' }}>
+        {seasonTheme === 'winter' && (
+          <>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 320 14"
+              preserveAspectRatio="none"
+              style={{ position: 'absolute', top: '-4px', left: '8px', right: '8px', width: 'calc(100% - 16px)', height: '12px', pointerEvents: 'none', zIndex: 2 }}
+            >
+              <path
+                d="M0,10 Q28,2 58,8 T120,7 T185,9 T250,6 T320,10 L320,14 L0,14 Z"
+                fill="rgba(224, 242, 254, 0.22)"
+              />
+              <path
+                d="M0,10 Q28,2 58,8 T120,7 T185,9 T250,6 T320,10"
+                fill="none"
+                stroke="rgba(186, 230, 253, 0.55)"
+                strokeWidth="1.2"
+              />
+            </svg>
+            <svg
+              aria-hidden="true"
+              width="28"
+              height="14"
+              viewBox="0 0 28 14"
+              style={{ position: 'absolute', top: '-11px', right: '18px', pointerEvents: 'none', zIndex: 3 }}
+            >
+              <path d="M6 1 L7 4 L10 5 L7 6 L6 9 L5 6 L2 5 L5 4 Z" fill="rgba(224, 242, 254, 0.75)" />
+              <circle cx="21" cy="6" r="1.3" fill="rgba(186, 230, 253, 0.65)" />
+            </svg>
+          </>
+        )}
+        {seasonTheme === 'autumn' && (
+          <svg
+            aria-hidden="true"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            style={{ position: 'absolute', top: '8px', right: '10px', pointerEvents: 'none', opacity: 0.78 }}
+          >
+            <path
+              d="M12 2L14 7L19 5.5L16.5 10L21 12L16.5 14.5L17.5 18.5L13 16.5L12 22L11 16.5L6.5 18.5L7.5 14.5L3 12L7.5 10L5 5.5L10 7L12 2Z"
+              fill="#F59E0B"
+              stroke="#B45309"
+              strokeWidth="1"
+              strokeLinejoin="round"
+            />
+          </svg>
+        )}
+        {seasonTheme === 'halloween' && (
+          <>
+            <svg
+              aria-hidden="true"
+              width="36"
+              height="36"
+              viewBox="0 0 36 36"
+              style={{ position: 'absolute', top: 0, right: 0, pointerEvents: 'none', opacity: 0.32 }}
+            >
+              <path d="M36 0 L18 18 M36 0 L36 24 M36 0 L12 0 M26 0 Q26 10 36 10 M20 0 Q20 16 36 16" stroke="#FB923C" strokeWidth="1" fill="none" />
+            </svg>
+            <svg
+              aria-hidden="true"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              style={{ position: 'absolute', bottom: '8px', right: '12px', pointerEvents: 'none', opacity: 0.85 }}
+            >
+              <path d="M12 3c.5 1.5 1 2 2 2" stroke="#4ADE80" strokeWidth="1.8" strokeLinecap="round" fill="none" />
+              <ellipse cx="12" cy="13" rx="8" ry="6.5" fill="#EA580C" />
+              <ellipse cx="12" cy="13" rx="4" ry="6.5" fill="#F97316" />
+              <path d="M9 11l1.5 1.5M15 11l-1.5 1.5M9.5 15.5c1.5 1 3.5 1 5 0" stroke="#18181B" strokeWidth="1.3" strokeLinecap="round" fill="none" />
+            </svg>
+          </>
+        )}
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
           <div style={{
             width: '34px',
@@ -1100,12 +1195,24 @@ export default function App() {
             alignItems: 'center',
             justifyContent: 'center',
             color: '#6366F1',
-            flexShrink: 0
+            flexShrink: 0,
+            position: 'relative'
           }}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
               <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
             </svg>
+            {seasonTheme === 'spring' && (
+              <svg
+                aria-hidden="true"
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                style={{ position: 'absolute', top: '-4px', right: '-4px', pointerEvents: 'none' }}
+              >
+                <path d="M12 20V11M12 11C12 7 16 4 20 4C20 8 17 11 12 11ZM12 14C12 10.5 8.5 8 5 8C5 11.5 8 14 12 14Z" fill="#34D399" stroke="#065F46" strokeWidth="1" strokeLinejoin="round" />
+              </svg>
+            )}
           </div>
           <div>
             <h1 style={{ fontSize: '16px', fontWeight: 600, color: '#FAFAFA', margin: 0 }}>
@@ -1549,6 +1656,13 @@ export default function App() {
                 <button
                   type="submit"
                   disabled={loading}
+                  className={
+                    seasonTheme === 'summer'
+                      ? 'season-summer-btn'
+                      : seasonTheme === 'autumn'
+                        ? 'season-autumn-btn'
+                        : ''
+                  }
                   style={{
                     flex: 1,
                     background: '#FFFFFF',
@@ -1559,9 +1673,24 @@ export default function App() {
                     padding: '12px',
                     fontSize: '14px',
                     cursor: 'pointer',
-                    opacity: loading ? 0.7 : 1
+                    opacity: loading ? 0.7 : 1,
+                    position: 'relative',
+                    overflow: 'visible'
                   }}
                 >
+                  {seasonTheme === 'winter' && (
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 240 10"
+                      preserveAspectRatio="none"
+                      style={{ position: 'absolute', top: '-4px', left: '6px', width: 'calc(100% - 12px)', height: '9px', pointerEvents: 'none' }}
+                    >
+                      <path
+                        d="M0,7 Q30,1 65,6 T135,5 T200,7 T240,6 L240,10 L0,10 Z"
+                        fill="rgba(224, 242, 254, 0.85)"
+                      />
+                    </svg>
+                  )}
                   {loading ? 'Сохранение...' : (editingSubId ? 'Сохранить изменения' : 'Сохранить фильтр')}
                 </button>
                 {editingSubId && (
@@ -1601,7 +1730,21 @@ export default function App() {
       ) : (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
           {subscriptionsLoading ? (
-            <p className="text-sm text-[#A1A1AA] text-center" style={{ marginTop: '32px' }}>Загрузка...</p>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', marginTop: '4px' }} aria-label="Загрузка фильтров">
+              {[0, 1, 2].map((idx) => (
+                <div key={idx} className="skeleton-card">
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <div className="skeleton-line" style={{ width: '52%', height: '16px' }} />
+                    <div className="skeleton-line" style={{ width: '20%', height: '14px' }} />
+                  </div>
+                  <div className="skeleton-line" style={{ width: '78%', height: '12px' }} />
+                  <div style={{ display: 'flex', gap: '8px', marginTop: '2px' }}>
+                    <div className="skeleton-line" style={{ width: '64px', height: '22px', borderRadius: '999px' }} />
+                    <div className="skeleton-line" style={{ width: '82px', height: '22px', borderRadius: '999px' }} />
+                  </div>
+                </div>
+              ))}
+            </div>
           ) : subscriptions.length === 0 ? (
             <p className="text-sm text-[#A1A1AA] text-center" style={{ marginTop: '32px' }}>Нет активных фильтров</p>
           ) : (
