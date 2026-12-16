@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useLayoutEffect, useMemo, useRef } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { BELARUS_LOCATIONS } from './data/belarusLocations';
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || '';
@@ -11,80 +11,10 @@ const CAPACITY_OPTIONS = [
   ...Array.from({ length: 81 }, (_, i) => (1.0 + i * 0.1).toFixed(1))
 ];
 
-const MOTO_CAPACITY_OPTIONS = [
-  '50', '125', '250', '300', '400', '500', '600', '650',
-  '750', '800', '900', '1000', '1100', '1200', '1400', '1600', '1800', '2000'
-];
-
-const ENGINE_LABELS = {
-  gasoline: 'бензин',
-  petrol: 'бензин',
-  diesel: 'дизель',
-  electro: 'электро',
-  electric: 'электро',
-  hybrid: 'гибрид'
-};
-
-const TRANSMISSION_LABELS = {
-  automatic: 'автомат',
-  manual: 'механика'
-};
-
 const POPULAR_BRANDS = [
   'Audi', 'BMW', 'Mercedes-Benz', 'Volkswagen', 'Toyota',
   'Ford', 'Opel', 'Renault', 'Mazda', 'Nissan', 'Skoda', 'Volvo'
 ];
-
-function getSeasonTheme() {
-  if (typeof window !== 'undefined') {
-    const param = new URLSearchParams(window.location.search).get('season');
-    if (param === 'winter' || param === 'spring' || param === 'summer' || param === 'autumn' || param === 'halloween') {
-      return param;
-    }
-  }
-  const now = new Date();
-  const month = now.getMonth();
-  const day = now.getDate();
-  if (month === 11 || (month === 0 && day <= 15)) return 'winter';
-  if (month >= 2 && month <= 4) return 'spring';
-  if (month >= 5 && month <= 7) return 'summer';
-  if ((month === 9 && day >= 25) || (month === 10 && day <= 2)) return 'halloween';
-  if (month >= 8 && month <= 10) return 'autumn';
-  return null;
-}
-
-function useDropdownPosition(isOpen, containerRef, hasSearch = false) {
-  const [position, setPosition] = useState({ openUp: false, maxHeight: 260 });
-
-  useLayoutEffect(() => {
-    if (!isOpen) return;
-
-    const updatePosition = () => {
-      if (!containerRef.current) return;
-      const rect = containerRef.current.getBoundingClientRect();
-      const viewportHeight = window.visualViewport?.height || window.innerHeight;
-      const topMargin = 16;
-      const bottomMargin = 20;
-      const spaceBelow = viewportHeight - rect.bottom - bottomMargin;
-      const spaceAbove = rect.top - topMargin;
-      const openUp = spaceBelow < 200 && spaceAbove > spaceBelow;
-      const availableSpace = openUp ? spaceAbove : spaceBelow;
-      const chromeHeight = hasSearch ? 62 : 20;
-      const maxHeight = Math.max(120, Math.min(260, Math.floor(availableSpace - chromeHeight)));
-      setPosition({ openUp, maxHeight });
-    };
-
-    updatePosition();
-    window.addEventListener('resize', updatePosition);
-    window.visualViewport?.addEventListener('resize', updatePosition);
-    return () => {
-      window.removeEventListener('resize', updatePosition);
-      window.visualViewport?.removeEventListener('resize', updatePosition);
-    };
-  }, [isOpen, containerRef, hasSearch]);
-
-  return position;
-}
 
 function SearchableSelect({
   value,
@@ -103,7 +33,6 @@ function SearchableSelect({
   const [searchQuery, setSearchQuery] = useState('');
   const containerRef = useRef(null);
   const inputRef = useRef(null);
-  const { openUp, maxHeight } = useDropdownPosition(isOpen, containerRef, searchable);
 
   // Normalize options to [{ id, name }]
   const normalizedOptions = options.map(opt => {
@@ -223,10 +152,9 @@ function SearchableSelect({
       {/* Dropdown Panel */}
       {isOpen && (
         <div
-          className="dropdown-panel"
           style={{
             position: 'absolute',
-            ...(openUp ? { bottom: 'calc(100% + 4px)', top: 'auto' } : { top: 'calc(100% + 4px)', bottom: 'auto' }),
+            top: 'calc(100% + 4px)',
             left: 0,
             right: 0,
             background: '#18181B',
@@ -312,7 +240,7 @@ function SearchableSelect({
           {/* Options List */}
           <div
             style={{
-              maxHeight: `${maxHeight}px`,
+              maxHeight: '260px',
               overflowY: 'auto',
               scrollbarWidth: 'none',
               msOverflowStyle: 'none',
@@ -467,7 +395,6 @@ function MultiSelect({
 }) {
   const [isOpen, setIsOpen] = useState(false);
   const containerRef = useRef(null);
-  const { openUp, maxHeight } = useDropdownPosition(isOpen, containerRef, false);
 
   useEffect(() => {
     const handleClickOutside = (e) => {
@@ -533,10 +460,9 @@ function MultiSelect({
 
       {isOpen && (
         <div
-          className="dropdown-panel"
           style={{
             position: 'absolute',
-            ...(openUp ? { bottom: 'calc(100% + 4px)', top: 'auto' } : { top: 'calc(100% + 4px)', bottom: 'auto' }),
+            top: 'calc(100% + 4px)',
             left: 0,
             right: 0,
             background: '#18181B',
@@ -552,7 +478,7 @@ function MultiSelect({
         >
           <div
             style={{
-              maxHeight: `${maxHeight}px`,
+              maxHeight: '260px',
               overflowY: 'auto',
               scrollbarWidth: 'none',
               msOverflowStyle: 'none',
@@ -665,19 +591,12 @@ export default function App() {
 
   const [isNavVisible, setIsNavVisible] = useState(true);
   const [safeTopPx, setSafeTopPx] = useState(0);
-  const [safeBottomPx, setSafeBottomPx] = useState(0);
-  const [isIOS] = useState(() => {
-    const tgPlatform = window.Telegram?.WebApp?.platform;
-    if (tgPlatform) return tgPlatform === 'ios';
-    return /iPad|iPhone|iPod/.test(navigator.userAgent) ||
-      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  });
 
   useEffect(() => {
     let lastScrollTop = 0;
     const handleScroll = (e) => {
       const target = e.target;
-      if (target instanceof HTMLElement && target.closest('.select-dropdown, .custom-dropdown, .dropdown-panel, .searchable-list')) return;
+      if (target instanceof HTMLElement && target.closest('.select-dropdown, .custom-dropdown')) return;
 
       const currentScrollTop =
         target === document || target === document.documentElement
@@ -703,9 +622,9 @@ export default function App() {
 
   // Telegram WebApp init & viewport height sync
   useEffect(() => {
-    let visibilityTimer = null;
     const forceAndroidRepaint = () => {
       if (document.visibilityState === 'hidden') return;
+      setIsNavVisible(true);
       const el = scrollContainerRef.current || document.getElementById('root');
       if (el) {
         el.style.width = '99.9%';
@@ -715,14 +634,13 @@ export default function App() {
         });
       }
     };
-    const handleVisibilityChange = () => {
-      forceAndroidRepaint();
-      clearTimeout(visibilityTimer);
-      visibilityTimer = setTimeout(forceAndroidRepaint, 120);
-    };
     window.addEventListener('focus', forceAndroidRepaint);
-    document.addEventListener('visibilitychange', handleVisibilityChange);
+    document.addEventListener('visibilitychange', () => {
+      forceAndroidRepaint();
+      setTimeout(forceAndroidRepaint, 120);
+    });
     window.addEventListener('pageshow', forceAndroidRepaint);
+    window.addEventListener('touchstart', forceAndroidRepaint, { passive: true });
 
     const tg = window.Telegram?.WebApp;
     if (tg && typeof tg.onEvent === 'function') {
@@ -756,10 +674,6 @@ export default function App() {
           } else {
             setSafeTopPx(0);
           }
-
-          const safeBottom = tg.safeAreaInset?.bottom || 0;
-          const contentBottom = tg.contentSafeAreaInset?.bottom || 0;
-          setSafeBottomPx(safeBottom + contentBottom);
         };
 
         updateSafeAreas();
@@ -785,10 +699,10 @@ export default function App() {
         }
 
         return () => {
-          clearTimeout(visibilityTimer);
           window.removeEventListener('focus', forceAndroidRepaint);
-          document.removeEventListener('visibilitychange', handleVisibilityChange);
+          document.removeEventListener('visibilitychange', forceAndroidRepaint);
           window.removeEventListener('pageshow', forceAndroidRepaint);
+          window.removeEventListener('touchstart', forceAndroidRepaint);
           if (tg && typeof tg.offEvent === 'function') {
             tg.offEvent('activated', forceAndroidRepaint);
             tg.offEvent('safeAreaChanged', updateSafeAreas);
@@ -812,10 +726,10 @@ export default function App() {
     }
 
     return () => {
-      clearTimeout(visibilityTimer);
       window.removeEventListener('focus', forceAndroidRepaint);
-      document.removeEventListener('visibilitychange', handleVisibilityChange);
+      document.removeEventListener('visibilitychange', forceAndroidRepaint);
       window.removeEventListener('pageshow', forceAndroidRepaint);
+      window.removeEventListener('touchstart', forceAndroidRepaint);
       const tg = window.Telegram?.WebApp;
       if (tg && typeof tg.offEvent === 'function') {
         tg.offEvent('activated', forceAndroidRepaint);
@@ -915,10 +829,8 @@ export default function App() {
     fetchSubscriptions();
   }, []);
 
-  const resetForm = (keepEditing = false) => {
-    if (!keepEditing) {
-      setEditingSubId(null);
-    }
+  const resetForm = () => {
+    setEditingSubId(null);
     setSelectedBrand('');
     setSelectedModel('');
     setSelectedGeneration('');
@@ -929,7 +841,6 @@ export default function App() {
     setYearTo('');
     setPriceFrom('');
     setPriceTo('');
-    setCurrency('USD');
     setCapacityFrom('');
     setCapacityTo('');
     setBodyType('');
@@ -949,15 +860,14 @@ export default function App() {
     setLoading(true);
 
     const initData = window.Telegram?.WebApp?.initData || '';
-    const isCar = tab === 'car';
     const payload = {
       type: tab,
       brandId: selectedBrand,
       brandName: selectedBrandName,
       modelId: selectedModel,
       modelName: selectedModelName,
-      generationId: isCar ? selectedGeneration : '',
-      generationName: isCar ? selectedGenerationName : '',
+      generationId: selectedGeneration,
+      generationName: selectedGenerationName,
       yearFrom: yearFrom ? Number(yearFrom) : null,
       yearTo: yearTo ? Number(yearTo) : null,
       priceFrom: priceFrom ? Number(priceFrom) : null,
@@ -965,15 +875,15 @@ export default function App() {
       currency: currency,
       capacityFrom: capacityFrom ? Number(capacityFrom) : null,
       capacityTo: capacityTo ? Number(capacityTo) : null,
-      bodyType: isCar ? (bodyType || null) : null,
-      driveType: isCar ? (driveType || null) : null,
+      bodyType: bodyType || null,
+      driveType: driveType || null,
       regions: regions,
       city: city || null,
       mileageTo: mileageTo ? Number(mileageTo) : null,
       condition: condition || null,
       sellerType: sellerType || 'all',
-      engineType: isCar ? (engine || null) : null,
-      transmission: isCar ? (transmission || null) : null
+      engineType: engine || null,
+      transmission: transmission || null
     };
 
     const url = editingSubId
@@ -1016,39 +926,6 @@ export default function App() {
       .catch((err) => console.error('Error deleting subscription:', err));
   };
 
-  const handleToggleActive = (sub) => {
-    const nextActive = sub.isActive === false;
-    const targetId = sub.subId;
-    setSubscriptions((prev) =>
-      prev.map((item) => (item.subId === targetId ? { ...item, isActive: nextActive } : item))
-    );
-
-    const initData = window.Telegram?.WebApp?.initData || '';
-    fetch(`${API_BASE_URL}/api/subscriptions/${targetId}`, {
-      method: 'PUT',
-      headers: {
-        'Content-Type': 'application/json',
-        'X-Telegram-Init-Data': initData
-      },
-      body: JSON.stringify({ isActive: nextActive })
-    })
-      .then((res) => {
-        if (!res.ok) throw new Error('Failed to toggle filter');
-        return res.json();
-      })
-      .then((updated) => {
-        setSubscriptions((prev) =>
-          prev.map((item) => (item.subId === targetId ? updated : item))
-        );
-      })
-      .catch((err) => {
-        console.error('Error toggling filter:', err);
-        setSubscriptions((prev) =>
-          prev.map((item) => (item.subId === targetId ? { ...item, isActive: !nextActive } : item))
-        );
-      });
-  };
-
   const handleEdit = (sub) => {
     setEditingSubId(sub.subId);
     if (sub.type) setTab(sub.type);
@@ -1075,227 +952,24 @@ export default function App() {
     setEngine(sub.engineType || '');
     setTransmission(sub.transmission || '');
 
-    const isCar = sub.type !== 'moto';
     const hasAdvanced = Boolean(
-      sub.priceFrom || sub.capacityFrom || sub.capacityTo ||
-      (isCar && (sub.bodyType || sub.driveType)) ||
-      (sub.regions?.length > 0) || (sub.region ? sub.region : false) || sub.city || sub.mileageTo ||
+      sub.priceFrom || sub.capacityFrom || sub.capacityTo || sub.bodyType ||
+      sub.driveType || (sub.regions?.length > 0) || (sub.region ? sub.region : false) || sub.city || sub.mileageTo ||
       (sub.condition && sub.condition !== '') || (sub.sellerType && sub.sellerType !== 'all')
     );
     setIsAdvancedOpen(hasAdvanced);
     setActiveNavTab('create');
   };
 
-  const activeCount = subscriptions.filter((sub) => sub.isActive !== false).length;
+  const activeCount = subscriptions.length;
 
   const cityOptions = regions.length > 0
     ? Array.from(new Set(regions.flatMap(r => BELARUS_LOCATIONS[r] || [])))
     : Array.from(new Set(Object.values(BELARUS_LOCATIONS).flat()));
 
-  const seasonTheme = useMemo(() => getSeasonTheme(), []);
-
-  const bottomPadding = '6px';
-
   return (
-    <div ref={scrollContainerRef} className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: `${safeTopPx}px 16px 16px 16px`, paddingBottom: bottomPadding, display: 'flex', flexDirection: 'column', gap: '16px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%' }}>
-      <div
-        className="top-safe-curtain"
-        style={{
-          height: `${safeTopPx}px`
-        }}
-        aria-hidden="true"
-      />
-      <header
-        className={`app-header ${!isNavVisible ? 'header-hidden' : ''} ${seasonTheme ? `season-${seasonTheme}` : ''}`}
-        style={{
-          marginBottom: '12px'
-        }}
-      >
-        {seasonTheme === 'winter' && (
-          <>
-            <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 1 }}>
-              {[
-                { left: '4%', size: 7, dur: '4.4s', delay: '0s' },
-                { left: '11%', size: 6, dur: '5.2s', delay: '-1.4s' },
-                { left: '18%', size: 8, dur: '4.7s', delay: '-2.8s' },
-                { left: '25%', size: 6.5, dur: '5.6s', delay: '-0.7s' },
-                { left: '32%', size: 9, dur: '4.3s', delay: '-3.3s' },
-                { left: '39%', size: 7, dur: '5.1s', delay: '-1.9s' },
-                { left: '46%', size: 8, dur: '4.8s', delay: '-0.4s' },
-                { left: '53%', size: 6, dur: '5.7s', delay: '-2.2s' },
-                { left: '60%', size: 8.5, dur: '4.5s', delay: '-3.7s' },
-                { left: '67%', size: 7, dur: '5.0s', delay: '-1.1s' },
-                { left: '74%', size: 9, dur: '4.6s', delay: '-2.5s' },
-                { left: '81%', size: 6.5, dur: '5.4s', delay: '-0.9s' },
-                { left: '88%', size: 8, dur: '4.9s', delay: '-3.0s' },
-                { left: '95%', size: 7, dur: '5.3s', delay: '-1.7s' },
-              ].map((f, i) => (
-                <svg
-                  key={i}
-                  width={f.size}
-                  height={f.size}
-                  viewBox="0 0 12 12"
-                  style={{
-                    position: 'absolute',
-                    top: '-10px',
-                    left: f.left,
-                    opacity: 0.85,
-                    animation: `particleFall ${f.dur} linear ${f.delay} infinite`,
-                  }}
-                >
-                  <path
-                    d="M6 0.5V11.5M1.2 3.2L10.8 8.8M10.8 3.2L1.2 8.8"
-                    stroke="#E0F2FE"
-                    strokeWidth="1.4"
-                    strokeLinecap="round"
-                  />
-                </svg>
-              ))}
-            </div>
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 44 44"
-              width="36"
-              height="36"
-              style={{
-                position: 'absolute',
-                right: '12px',
-                bottom: '2px',
-                pointerEvents: 'none',
-                zIndex: 2,
-                opacity: 0.95,
-                filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.3))'
-              }}
-            >
-              {/* Snowman body */}
-              <circle cx="22" cy="31" r="9" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="1" />
-              <circle cx="22" cy="20" r="7" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="1" />
-              <circle cx="22" cy="11" r="5.5" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="1" />
-              
-              {/* Buttons */}
-              <circle cx="22" cy="18.5" r="0.8" fill="#334155" />
-              <circle cx="22" cy="21" r="0.8" fill="#334155" />
-              <circle cx="22" cy="29.5" r="1" fill="#334155" />
-              <circle cx="22" cy="32.5" r="1" fill="#334155" />
-
-              {/* Eyes and smile */}
-              <circle cx="20.2" cy="10" r="0.7" fill="#1E293B" />
-              <circle cx="23.8" cy="10" r="0.7" fill="#1E293B" />
-              <path d="M20.5 12.5 Q22 13.5 23.5 12.5" stroke="#1E293B" strokeWidth="0.8" strokeLinecap="round" fill="none" />
-              
-              {/* Carrot nose */}
-              <path d="M22 11.2 L25 11.8 L22 12.2 Z" fill="#F97316" />
-
-              {/* Scarf */}
-              <path d="M17.5 15.2 Q22 17 26.5 15.2 L26 16.8 Q22 18.5 18 16.8 Z" fill="#EF4444" />
-              <path d="M23.5 16.8 L25 22.5 L23.5 23 L22 17.5 Z" fill="#EF4444" />
-
-              {/* Bucket / Hat */}
-              <path d="M19 5 L25 5 L24.2 2 L19.8 2 Z" fill="#3B82F6" />
-              <rect x="18" y="5.2" width="8" height="1.2" rx="0.6" fill="#1D4ED8" />
-            </svg>
-          </>
-        )}
-        {seasonTheme === 'spring' && (
-          <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 1 }}>
-            {[
-              { left: '5%', size: 8, dur: '5.0s', delay: '0s' },
-              { left: '13%', size: 9, dur: '5.9s', delay: '-1.5s' },
-              { left: '21%', size: 7, dur: '5.4s', delay: '-3.1s' },
-              { left: '29%', size: 10, dur: '6.2s', delay: '-0.8s' },
-              { left: '38%', size: 8, dur: '4.9s', delay: '-2.3s' },
-              { left: '46%', size: 9, dur: '5.7s', delay: '-4.0s' },
-              { left: '55%', size: 7.5, dur: '6.1s', delay: '-1.1s' },
-              { left: '63%', size: 9.5, dur: '5.3s', delay: '-2.8s' },
-              { left: '72%', size: 8, dur: '5.8s', delay: '-0.4s' },
-              { left: '80%', size: 10, dur: '5.2s', delay: '-3.5s' },
-              { left: '88%', size: 7.5, dur: '6.0s', delay: '-1.8s' },
-              { left: '95%', size: 8.5, dur: '5.5s', delay: '-2.6s' },
-            ].map((p, i) => (
-              <svg
-                key={i}
-                width={p.size}
-                height={p.size}
-                viewBox="0 0 12 12"
-                style={{
-                  position: 'absolute',
-                  top: '-10px',
-                  left: p.left,
-                  opacity: 0.85,
-                  animation: `petalDrift ${p.dur} linear ${p.delay} infinite`,
-                }}
-              >
-                <path
-                  d="M6 1C8.8 1 11 3.4 10.5 6.4C10 9.2 7.5 11 6 11C4.5 11 2 9.2 1.5 6.4C1 3.4 3.2 1 6 1Z"
-                  fill="#F472B6"
-                />
-              </svg>
-            ))}
-          </div>
-        )}
-        {seasonTheme === 'summer' && null}
-        {seasonTheme === 'autumn' && (
-          <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 1 }}>
-            {[
-              { left: '5%', size: 9, dur: '5.2s', delay: '-0.3s', color: '#F59E0B' },
-              { left: '13%', size: 10, dur: '6.0s', delay: '-2.0s', color: '#EA580C' },
-              { left: '21%', size: 8, dur: '5.5s', delay: '-3.7s', color: '#F59E0B' },
-              { left: '30%', size: 11, dur: '6.3s', delay: '-1.0s', color: '#EA580C' },
-              { left: '38%', size: 9, dur: '5.1s', delay: '-2.6s', color: '#F59E0B' },
-              { left: '47%', size: 10, dur: '5.9s', delay: '-4.1s', color: '#EA580C' },
-              { left: '55%', size: 8.5, dur: '5.6s', delay: '-1.4s', color: '#F59E0B' },
-              { left: '64%', size: 10.5, dur: '6.2s', delay: '-2.9s', color: '#EA580C' },
-              { left: '72%', size: 9, dur: '5.4s', delay: '-0.7s', color: '#F59E0B' },
-              { left: '80%', size: 11, dur: '5.8s', delay: '-3.3s', color: '#EA580C' },
-              { left: '88%', size: 8.5, dur: '6.1s', delay: '-1.8s', color: '#F59E0B' },
-              { left: '95%', size: 9.5, dur: '5.3s', delay: '-2.4s', color: '#EA580C' },
-            ].map((l, i) => (
-              <svg
-                key={i}
-                width={l.size}
-                height={l.size}
-                viewBox="0 0 12 12"
-                style={{
-                  position: 'absolute',
-                  top: '-11px',
-                  left: l.left,
-                  opacity: 0.85,
-                  animation: `petalDrift ${l.dur} linear ${l.delay} infinite`,
-                }}
-              >
-                <path
-                  d="M6 1C8.5 2.5 10.5 5 9.5 8C8.5 10.2 6 11 6 11C6 11 3.5 10.2 2.5 8C1.5 5 3.5 2.5 6 1Z"
-                  fill={l.color}
-                />
-              </svg>
-            ))}
-          </div>
-        )}
-        {seasonTheme === 'halloween' && (
-          <>
-            <svg
-              aria-hidden="true"
-              width="36"
-              height="36"
-              viewBox="0 0 36 36"
-              style={{ position: 'absolute', top: 0, right: 0, pointerEvents: 'none', opacity: 0.32 }}
-            >
-              <path d="M36 0 L18 18 M36 0 L36 24 M36 0 L12 0 M26 0 Q26 10 36 10 M20 0 Q20 16 36 16" stroke="#FB923C" strokeWidth="1" fill="none" />
-            </svg>
-            <svg
-              aria-hidden="true"
-              width="16"
-              height="16"
-              viewBox="0 0 24 24"
-              style={{ position: 'absolute', bottom: '8px', right: '12px', pointerEvents: 'none', opacity: 0.85 }}
-            >
-              <path d="M12 3c.5 1.5 1 2 2 2" stroke="#4ADE80" strokeWidth="1.8" strokeLinecap="round" fill="none" />
-              <ellipse cx="12" cy="13" rx="8" ry="6.5" fill="#EA580C" />
-              <ellipse cx="12" cy="13" rx="4" ry="6.5" fill="#F97316" />
-              <path d="M9 11l1.5 1.5M15 11l-1.5 1.5M9.5 15.5c1.5 1 3.5 1 5 0" stroke="#18181B" strokeWidth="1.3" strokeLinecap="round" fill="none" />
-            </svg>
-          </>
-        )}
+    <div ref={scrollContainerRef} className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: `${safeTopPx}px 16px 16px 16px`, display: 'flex', flexDirection: 'column', gap: '16px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%' }}>
+      <header className={`app-header ${!isNavVisible ? 'header-hidden' : ''}`}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
           <div style={{
             width: '34px',
@@ -1308,33 +982,19 @@ export default function App() {
             alignItems: 'center',
             justifyContent: 'center',
             color: '#6366F1',
-            flexShrink: 0,
-            position: 'relative'
+            flexShrink: 0
           }}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
               <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
             </svg>
-            {seasonTheme === 'spring' && (
-              <svg
-                aria-hidden="true"
-                width="13"
-                height="13"
-                viewBox="0 0 24 24"
-                style={{ position: 'absolute', top: '-4px', right: '-4px', pointerEvents: 'none' }}
-              >
-                <path d="M12 20V11M12 11C12 7 16 4 20 4C20 8 17 11 12 11ZM12 14C12 10.5 8.5 8 5 8C5 11.5 8 14 12 14Z" fill="#34D399" stroke="#065F46" strokeWidth="1" strokeLinejoin="round" />
-              </svg>
-            )}
           </div>
           <div>
             <h1 style={{ fontSize: '16px', fontWeight: 600, color: '#FAFAFA', margin: 0 }}>
-              {activeNavTab === 'filters' ? 'Мои фильтры' : (editingSubId ? 'Редактирование фильтра' : 'Новый фильтр')}
+              {activeNavTab === 'filters' ? 'Мои подписки' : (editingSubId ? 'Редактирование' : 'Новая подписка')}
             </h1>
             <p style={{ fontSize: '12px', color: '#A1A1AA', margin: '2px 0 0' }}>
-              {activeNavTab === 'filters'
-                ? `Активных фильтров: ${activeCount}`
-                : (tab === 'moto' ? 'Уведомления о свежих мото' : 'Уведомления о свежих авто')}
+              {activeNavTab === 'filters' ? `Активных фильтров: ${subscriptions.length}` : (editingSubId ? 'Измените параметры поиска' : 'Уведомления о свежих авто')}
             </p>
           </div>
         </div>
@@ -1343,34 +1003,6 @@ export default function App() {
       {activeNavTab === 'create' ? (
         <>
           <div className="form-card" style={{ background: '#18181B', border: '1px solid #27272A', borderRadius: '12px', padding: '16px' }}>
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '12px' }}>
-            <span style={{ fontSize: '12px', fontWeight: 500, color: editingSubId ? '#818CF8' : '#A1A1AA' }}>
-              {editingSubId ? 'Редактирование параметров' : 'Параметры фильтра'}
-            </span>
-            <button
-              type="button"
-              onClick={() => resetForm(true)}
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '5px',
-                background: 'rgba(39, 39, 42, 0.6)',
-                border: '1px solid #27272A',
-                borderRadius: '8px',
-                padding: '5px 10px',
-                fontSize: '12px',
-                fontWeight: 500,
-                color: '#A1A1AA',
-                cursor: 'pointer'
-              }}
-            >
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
-                <path d="M3 3v5h5" />
-              </svg>
-              Сбросить
-            </button>
-          </div>
           {/* Tabs */}
           <div style={{ background: '#09090B', padding: '4px', borderRadius: '8px', display: 'flex', gap: '4px', marginBottom: '16px' }}>
             <button
@@ -1603,10 +1235,7 @@ export default function App() {
                   <SearchableSelect
                     value={capacityFrom}
                     onChange={(val) => setCapacityFrom(val)}
-                    options={(tab === 'moto' ? MOTO_CAPACITY_OPTIONS : CAPACITY_OPTIONS).map(cap => ({
-                      id: String(cap),
-                      name: tab === 'moto' ? `${cap} см³` : `${cap} л.`
-                    }))}
+                    options={CAPACITY_OPTIONS.map(cap => ({ id: String(cap), name: `${cap} л.` }))}
                     placeholder="Объем от"
                     allOptionLabel="Объем от (Любой)"
                     searchable={false}
@@ -1614,10 +1243,7 @@ export default function App() {
                   <SearchableSelect
                     value={capacityTo}
                     onChange={(val) => setCapacityTo(val)}
-                    options={(tab === 'moto' ? MOTO_CAPACITY_OPTIONS : CAPACITY_OPTIONS).map(cap => ({
-                      id: String(cap),
-                      name: tab === 'moto' ? `${cap} см³` : `${cap} л.`
-                    }))}
+                    options={CAPACITY_OPTIONS.map(cap => ({ id: String(cap), name: `${cap} л.` }))}
                     placeholder="Объем до"
                     allOptionLabel="Объем до (Любой)"
                     searchable={false}
@@ -1634,39 +1260,37 @@ export default function App() {
                   />
                 </div>
 
-                {/* 7. Body Type + Drive Type (Car only) */}
-                {tab === 'car' && (
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
-                    <SearchableSelect
-                      value={bodyType}
-                      onChange={(val) => setBodyType(val)}
-                      options={[
-                        { id: 'sedan', name: 'Седан' },
-                        { id: 'estate', name: 'Универсал' },
-                        { id: 'suv', name: 'Внедорожник' },
-                        { id: 'minivan', name: 'Минивэн' },
-                        { id: 'hatchback', name: 'Хэтчбек' },
-                        { id: 'coupe', name: 'Купе' },
-                        { id: 'liftback', name: 'Лифтбек' }
-                      ]}
-                      placeholder="Кузов"
-                      allOptionLabel="Кузов (все)"
-                      searchable={false}
-                    />
-                    <SearchableSelect
-                      value={driveType}
-                      onChange={(val) => setDriveType(val)}
-                      options={[
-                        { id: 'front', name: 'Передний' },
-                        { id: 'rear', name: 'Задний' },
-                        { id: 'full', name: 'Полный' }
-                      ]}
-                      placeholder="Привод"
-                      allOptionLabel="Привод (все)"
-                      searchable={false}
-                    />
-                  </div>
-                )}
+                {/* 7. Body Type + Drive Type */}
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
+                  <SearchableSelect
+                    value={bodyType}
+                    onChange={(val) => setBodyType(val)}
+                    options={[
+                      { id: 'sedan', name: 'Седан' },
+                      { id: 'estate', name: 'Универсал' },
+                      { id: 'suv', name: 'Внедорожник' },
+                      { id: 'minivan', name: 'Минивэн' },
+                      { id: 'hatchback', name: 'Хэтчбек' },
+                      { id: 'coupe', name: 'Купе' },
+                      { id: 'liftback', name: 'Лифтбек' }
+                    ]}
+                    placeholder="Кузов"
+                    allOptionLabel="Кузов (все)"
+                    searchable={false}
+                  />
+                  <SearchableSelect
+                    value={driveType}
+                    onChange={(val) => setDriveType(val)}
+                    options={[
+                      { id: 'front', name: 'Передний' },
+                      { id: 'rear', name: 'Задний' },
+                      { id: 'full', name: 'Полный' }
+                    ]}
+                    placeholder="Привод"
+                    allOptionLabel="Привод (все)"
+                    searchable={false}
+                  />
+                </div>
 
                 {/* 8. Region + City */}
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
@@ -1769,13 +1393,6 @@ export default function App() {
                 <button
                   type="submit"
                   disabled={loading}
-                  className={
-                    seasonTheme === 'summer'
-                      ? 'season-summer-btn'
-                      : seasonTheme === 'autumn'
-                        ? 'season-autumn-btn'
-                        : ''
-                  }
                   style={{
                     flex: 1,
                     background: '#FFFFFF',
@@ -1784,11 +1401,8 @@ export default function App() {
                     border: 'none',
                     borderRadius: '8px',
                     padding: '12px',
-                    fontSize: '14px',
                     cursor: 'pointer',
-                    opacity: loading ? 0.7 : 1,
-                    position: 'relative',
-                    overflow: 'visible'
+                    opacity: loading ? 0.7 : 1
                   }}
                 >
                   {loading ? 'Сохранение...' : (editingSubId ? 'Сохранить изменения' : 'Сохранить фильтр')}
@@ -1801,25 +1415,15 @@ export default function App() {
                       setActiveNavTab('filters');
                     }}
                     style={{
-                      background: 'rgba(39, 39, 42, 0.75)',
-                      color: '#E4E4E7',
-                      fontWeight: 500,
-                      fontSize: '14px',
-                      border: '1px solid #3F3F46',
+                      background: '#27272A',
+                      color: '#FAFAFA',
+                      fontWeight: 600,
+                      border: 'none',
                       borderRadius: '8px',
                       padding: '12px 16px',
-                      cursor: 'pointer',
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      gap: '6px',
-                      flexShrink: 0
+                      cursor: 'pointer'
                     }}
                   >
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <line x1="18" y1="6" x2="6" y2="18" />
-                      <line x1="6" y1="6" x2="18" y2="18" />
-                    </svg>
                     Отмена
                   </button>
                 )}
@@ -1830,23 +1434,9 @@ export default function App() {
       ) : (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
           {subscriptionsLoading ? (
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', marginTop: '4px' }} aria-label="Загрузка фильтров">
-              {[0, 1, 2].map((idx) => (
-                <div key={idx} className="skeleton-card">
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                    <div className="skeleton-line" style={{ width: '52%', height: '16px' }} />
-                    <div className="skeleton-line" style={{ width: '20%', height: '14px' }} />
-                  </div>
-                  <div className="skeleton-line" style={{ width: '78%', height: '12px' }} />
-                  <div style={{ display: 'flex', gap: '8px', marginTop: '2px' }}>
-                    <div className="skeleton-line" style={{ width: '64px', height: '22px', borderRadius: '999px' }} />
-                    <div className="skeleton-line" style={{ width: '82px', height: '22px', borderRadius: '999px' }} />
-                  </div>
-                </div>
-              ))}
-            </div>
+            <p className="text-sm text-[#A1A1AA] text-center" style={{ marginTop: '32px' }}>Загрузка...</p>
           ) : subscriptions.length === 0 ? (
-            <p className="text-sm text-[#A1A1AA] text-center" style={{ marginTop: '32px' }}>Нет активных фильтров</p>
+            <p className="text-sm text-[#A1A1AA] text-center" style={{ marginTop: '32px' }}>Нет активных подписок</p>
           ) : (
             subscriptions.map((sub) => {
               const title = `${sub.brandName || 'Любая марка'} ${sub.modelName || ''} ${sub.generationName ? `(${sub.generationName})` : ''}`.trim();
@@ -1873,11 +1463,9 @@ export default function App() {
                 yearStr,
                 priceStr,
                 locationStr ? `📍 ${locationStr}` : null,
-                sub.engineType ? `двигатель: ${ENGINE_LABELS[sub.engineType] || sub.engineType}` : null,
-                sub.type === 'car' && sub.transmission ? `коробка: ${TRANSMISSION_LABELS[sub.transmission] || sub.transmission}` : null
+                sub.engineType ? `двигатель: ${sub.engineType}` : null,
+                sub.transmission ? `коробка: ${sub.transmission}` : null
               ].filter(Boolean).join(', ');
-
-              const isFilterActive = sub.isActive !== false;
 
               return (
                 <div
@@ -1889,71 +1477,18 @@ export default function App() {
                     padding: '12px 14px',
                     display: 'flex',
                     justifyContent: 'space-between',
-                    alignItems: 'center',
-                    gap: '10px',
-                    opacity: isFilterActive ? 1 : 0.65,
-                    transition: 'opacity 0.2s ease'
+                    alignItems: 'center'
                   }}
                 >
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: 0, flex: 1 }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
-                      <span style={{ color: '#FAFAFA', fontWeight: 500, fontSize: '14px', wordBreak: 'break-word' }}>
-                        {title}
-                      </span>
-                      {!isFilterActive && (
-                        <span style={{
-                          fontSize: '10px',
-                          fontWeight: 500,
-                          color: '#A1A1AA',
-                          background: '#27272A',
-                          padding: '2px 6px',
-                          borderRadius: '999px',
-                          lineHeight: 1.2
-                        }}>
-                          На паузе
-                        </span>
-                      )}
-                    </div>
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '4px', maxWidth: '75%' }}>
+                    <span style={{ color: '#FAFAFA', fontWeight: 500, fontSize: '14px', wordBreak: 'break-word' }}>
+                      {title}
+                    </span>
                     <span style={{ color: '#A1A1AA', fontSize: '12px', wordBreak: 'break-word' }}>
                       {details}
                     </span>
                   </div>
-                  <div style={{ display: 'flex', gap: '6px', alignItems: 'center', flexShrink: 0 }}>
-                    <button
-                      type="button"
-                      role="switch"
-                      aria-checked={isFilterActive}
-                      aria-label={isFilterActive ? 'Поставить фильтр на паузу' : 'Включить фильтр'}
-                      title={isFilterActive ? 'Поставить на паузу' : 'Включить'}
-                      onClick={() => handleToggleActive(sub)}
-                      style={{
-                        position: 'relative',
-                        width: '36px',
-                        height: '20px',
-                        borderRadius: '999px',
-                        border: 'none',
-                        background: isFilterActive ? '#6366F1' : '#3F3F46',
-                        cursor: 'pointer',
-                        padding: 0,
-                        transition: 'background 0.2s ease',
-                        flexShrink: 0,
-                        marginRight: '2px'
-                      }}
-                    >
-                      <span
-                        style={{
-                          position: 'absolute',
-                          top: '2px',
-                          left: '2px',
-                          width: '16px',
-                          height: '16px',
-                          borderRadius: '999px',
-                          background: '#FFFFFF',
-                          transform: isFilterActive ? 'translateX(16px)' : 'translateX(0)',
-                          transition: 'transform 0.2s ease'
-                        }}
-                      />
-                    </button>
+                  <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
                     <button
                       type="button"
                       onClick={() => handleEdit(sub)}
@@ -2067,9 +1602,7 @@ export default function App() {
           position: 'fixed',
           left: '16px',
           right: '16px',
-          bottom: isIOS
-            ? `calc(12px + max(env(safe-area-inset-bottom, 0px), ${safeBottomPx}px))`
-            : 'calc(12px + env(safe-area-inset-bottom, 8px))',
+          bottom: 'calc(12px + env(safe-area-inset-bottom, 8px))',
           maxWidth: '488px',
           margin: '0 auto',
           zIndex: 50,
