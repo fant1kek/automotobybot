@@ -1095,15 +1095,15 @@ export default function App() {
   const seasonTheme = useMemo(() => getSeasonTheme(), []);
 
   const bottomPadding = isIOS
-    ? `calc(112px + max(env(safe-area-inset-bottom, 0px), ${safeBottomPx}px))`
-    : '16px';
+    ? `calc(130px + max(env(safe-area-inset-bottom, 0px), ${safeBottomPx}px))`
+    : '110px';
 
   return (
     <div ref={scrollContainerRef} className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: `${safeTopPx}px 16px 16px 16px`, paddingBottom: bottomPadding, display: 'flex', flexDirection: 'column', gap: '16px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%' }}>
       <div
         className="top-safe-curtain"
         style={{
-          height: safeTopPx > 0 ? `${safeTopPx}px` : 'env(safe-area-inset-top, 0px)'
+          height: `${safeTopPx}px`
         }}
         aria-hidden="true"
       />
@@ -1111,7 +1111,7 @@ export default function App() {
         className={`app-header ${!isNavVisible ? 'header-hidden' : ''} ${seasonTheme ? `season-${seasonTheme}` : ''}`}
         style={{
           position: 'sticky',
-          top: safeTopPx > 0 ? `${safeTopPx}px` : 'env(safe-area-inset-top, 0px)'
+          top: `${safeTopPx}px`
         }}
       >
         {seasonTheme === 'winter' && (
