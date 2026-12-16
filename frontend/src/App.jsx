@@ -1115,45 +1115,89 @@ export default function App() {
         }}
       >
         {seasonTheme === 'winter' && (
-          <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 1 }}>
-            {[
-              { left: '4%', size: 7, dur: '4.4s', delay: '0s' },
-              { left: '11%', size: 6, dur: '5.2s', delay: '-1.4s' },
-              { left: '18%', size: 8, dur: '4.7s', delay: '-2.8s' },
-              { left: '25%', size: 6.5, dur: '5.6s', delay: '-0.7s' },
-              { left: '32%', size: 9, dur: '4.3s', delay: '-3.3s' },
-              { left: '39%', size: 7, dur: '5.1s', delay: '-1.9s' },
-              { left: '46%', size: 8, dur: '4.8s', delay: '-0.4s' },
-              { left: '53%', size: 6, dur: '5.7s', delay: '-2.2s' },
-              { left: '60%', size: 8.5, dur: '4.5s', delay: '-3.7s' },
-              { left: '67%', size: 7, dur: '5.0s', delay: '-1.1s' },
-              { left: '74%', size: 9, dur: '4.6s', delay: '-2.5s' },
-              { left: '81%', size: 6.5, dur: '5.4s', delay: '-0.9s' },
-              { left: '88%', size: 8, dur: '4.9s', delay: '-3.0s' },
-              { left: '95%', size: 7, dur: '5.3s', delay: '-1.7s' },
-            ].map((f, i) => (
-              <svg
-                key={i}
-                width={f.size}
-                height={f.size}
-                viewBox="0 0 12 12"
-                style={{
-                  position: 'absolute',
-                  top: '-10px',
-                  left: f.left,
-                  opacity: 0.85,
-                  animation: `particleFall ${f.dur} linear ${f.delay} infinite`,
-                }}
-              >
-                <path
-                  d="M6 0.5V11.5M1.2 3.2L10.8 8.8M10.8 3.2L1.2 8.8"
-                  stroke="#E0F2FE"
-                  strokeWidth="1.4"
-                  strokeLinecap="round"
-                />
-              </svg>
-            ))}
-          </div>
+          <>
+            <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 1 }}>
+              {[
+                { left: '4%', size: 7, dur: '4.4s', delay: '0s' },
+                { left: '11%', size: 6, dur: '5.2s', delay: '-1.4s' },
+                { left: '18%', size: 8, dur: '4.7s', delay: '-2.8s' },
+                { left: '25%', size: 6.5, dur: '5.6s', delay: '-0.7s' },
+                { left: '32%', size: 9, dur: '4.3s', delay: '-3.3s' },
+                { left: '39%', size: 7, dur: '5.1s', delay: '-1.9s' },
+                { left: '46%', size: 8, dur: '4.8s', delay: '-0.4s' },
+                { left: '53%', size: 6, dur: '5.7s', delay: '-2.2s' },
+                { left: '60%', size: 8.5, dur: '4.5s', delay: '-3.7s' },
+                { left: '67%', size: 7, dur: '5.0s', delay: '-1.1s' },
+                { left: '74%', size: 9, dur: '4.6s', delay: '-2.5s' },
+                { left: '81%', size: 6.5, dur: '5.4s', delay: '-0.9s' },
+                { left: '88%', size: 8, dur: '4.9s', delay: '-3.0s' },
+                { left: '95%', size: 7, dur: '5.3s', delay: '-1.7s' },
+              ].map((f, i) => (
+                <svg
+                  key={i}
+                  width={f.size}
+                  height={f.size}
+                  viewBox="0 0 12 12"
+                  style={{
+                    position: 'absolute',
+                    top: '-10px',
+                    left: f.left,
+                    opacity: 0.85,
+                    animation: `particleFall ${f.dur} linear ${f.delay} infinite`,
+                  }}
+                >
+                  <path
+                    d="M6 0.5V11.5M1.2 3.2L10.8 8.8M10.8 3.2L1.2 8.8"
+                    stroke="#E0F2FE"
+                    strokeWidth="1.4"
+                    strokeLinecap="round"
+                  />
+                </svg>
+              ))}
+            </div>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 44 44"
+              width="36"
+              height="36"
+              style={{
+                position: 'absolute',
+                right: '12px',
+                bottom: '2px',
+                pointerEvents: 'none',
+                zIndex: 2,
+                opacity: 0.95,
+                filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.3))'
+              }}
+            >
+              {/* Snowman body */}
+              <circle cx="22" cy="31" r="9" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="1" />
+              <circle cx="22" cy="20" r="7" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="1" />
+              <circle cx="22" cy="11" r="5.5" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="1" />
+              
+              {/* Buttons */}
+              <circle cx="22" cy="18.5" r="0.8" fill="#334155" />
+              <circle cx="22" cy="21" r="0.8" fill="#334155" />
+              <circle cx="22" cy="29.5" r="1" fill="#334155" />
+              <circle cx="22" cy="32.5" r="1" fill="#334155" />
+
+              {/* Eyes and smile */}
+              <circle cx="20.2" cy="10" r="0.7" fill="#1E293B" />
+              <circle cx="23.8" cy="10" r="0.7" fill="#1E293B" />
+              <path d="M20.5 12.5 Q22 13.5 23.5 12.5" stroke="#1E293B" strokeWidth="0.8" strokeLinecap="round" fill="none" />
+              
+              {/* Carrot nose */}
+              <path d="M22 11.2 L25 11.8 L22 12.2 Z" fill="#F97316" />
+
+              {/* Scarf */}
+              <path d="M17.5 15.2 Q22 17 26.5 15.2 L26 16.8 Q22 18.5 18 16.8 Z" fill="#EF4444" />
+              <path d="M23.5 16.8 L25 22.5 L23.5 23 L22 17.5 Z" fill="#EF4444" />
+
+              {/* Bucket / Hat */}
+              <path d="M19 5 L25 5 L24.2 2 L19.8 2 Z" fill="#3B82F6" />
+              <rect x="18" y="5.2" width="8" height="1.2" rx="0.6" fill="#1D4ED8" />
+            </svg>
+          </>
         )}
         {seasonTheme === 'spring' && (
           <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 1 }}>
@@ -1192,19 +1236,7 @@ export default function App() {
             ))}
           </div>
         )}
-        {seasonTheme === 'summer' && (
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 320 12"
-            preserveAspectRatio="none"
-            style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', height: '10px', pointerEvents: 'none', zIndex: 1, opacity: 0.75 }}
-          >
-            <path
-              d="M0,12 L4,4 L7,12 L11,6 L14,12 L19,3 L22,12 L27,5 L30,12 L36,4 L39,12 L45,6 L48,12 L54,3 L57,12 L63,5 L66,12 L72,4 L75,12 L81,6 L84,12 L90,3 L93,12 L99,5 L102,12 L108,4 L111,12 L117,6 L120,12 L126,3 L129,12 L135,5 L138,12 L144,4 L147,12 L153,6 L156,12 L162,3 L165,12 L171,5 L174,12 L180,4 L183,12 L189,6 L192,12 L198,3 L201,12 L207,5 L210,12 L216,4 L219,12 L225,6 L228,12 L234,3 L237,12 L243,5 L246,12 L252,4 L255,12 L261,6 L264,12 L270,3 L273,12 L279,5 L282,12 L288,4 L291,12 L297,6 L300,12 L306,3 L309,12 L315,5 L320,12 Z"
-              fill="rgba(34, 197, 94, 0.35)"
-            />
-          </svg>
-        )}
+        {seasonTheme === 'summer' && null}
         {seasonTheme === 'autumn' && (
           <div aria-hidden="true" style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 1 }}>
             {[
