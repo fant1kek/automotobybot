@@ -6,6 +6,11 @@ const User = require('./DB/userSchema');
 
 const bot = new Telegraf(process.env.TOKEN);
 
+const getWebAppUrl = () => {
+    const url = process.env.WEBAPP_URL || 'automotoby.pages.dev';
+    return url.startsWith('http') ? url : `https://${url}`;
+};
+
 const setupBot = async () => {
     bot.start(async (ctx) => {
         try {
@@ -34,9 +39,7 @@ const setupBot = async () => {
                 `3️⃣ Присылаю уведомление сразу, как только техника появляется в продаже.\n\n` +
                 `Жми на кнопку ниже, чтобы настроить подписки!`;
             
-            const webAppUrl = process.env.WEBAPP_URL?.startsWith('http')
-                ? process.env.WEBAPP_URL
-                : `https://${process.env.WEBAPP_URL || 'automotoby.pages.dev'}`;
+            const webAppUrl = getWebAppUrl();
 
             ctx.reply(welcomeText, {
                 parse_mode: 'HTML',
@@ -54,11 +57,13 @@ const setupBot = async () => {
     });
 
     try {
-        const webAppUrl = process.env.WEBAPP_URL?.startsWith('http')
-            ? process.env.WEBAPP_URL
-            : `https://${process.env.WEBAPP_URL || 'automotoby.pages.dev'}`;
-
-        await bot.api.setChatMenuButton({ menu_button: { type: 'web_app', text: 'Фильтры', web_app: { url: process.env.WEBAPP_URL || 'https://automotoby.online' } } });
+        await bot.telegram.setChatMenuButton({
+            menuButton: {
+                type: 'web_app',
+                text: 'Фильтры',
+                web_app: { url: getWebAppUrl() }
+            }
+        });
 
         await bot.telegram.setMyCommands([
             { command: 'start', description: 'Запустить бота и открыть фильтры' }
