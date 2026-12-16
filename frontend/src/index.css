@@ -25,6 +25,25 @@ html, body {
   overscroll-behavior: none;
 }
 
+.top-safe-curtain {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    #09090B 0%,
+    rgba(9, 9, 11, 0.85) 65%,
+    rgba(9, 9, 11, 0) 100%
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+}
+
 .app-header {
   position: sticky;
   top: 6px;

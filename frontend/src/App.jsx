@@ -11,6 +11,25 @@ const CAPACITY_OPTIONS = [
   ...Array.from({ length: 81 }, (_, i) => (1.0 + i * 0.1).toFixed(1))
 ];
 
+const MOTO_CAPACITY_OPTIONS = [
+  '50', '125', '250', '300', '400', '500', '600', '650',
+  '750', '800', '900', '1000', '1100', '1200', '1400', '1600', '1800', '2000'
+];
+
+const ENGINE_LABELS = {
+  gasoline: 'бензин',
+  petrol: 'бензин',
+  diesel: 'дизель',
+  electro: 'электро',
+  electric: 'электро',
+  hybrid: 'гибрид'
+};
+
+const TRANSMISSION_LABELS = {
+  automatic: 'автомат',
+  manual: 'механика'
+};
+
 const POPULAR_BRANDS = [
   'Audi', 'BMW', 'Mercedes-Benz', 'Volkswagen', 'Toyota',
   'Ford', 'Opel', 'Renault', 'Mazda', 'Nissan', 'Skoda', 'Volvo'
@@ -878,8 +897,10 @@ export default function App() {
     fetchSubscriptions();
   }, []);
 
-  const resetForm = () => {
-    setEditingSubId(null);
+  const resetForm = (keepEditing = false) => {
+    if (!keepEditing) {
+      setEditingSubId(null);
+    }
     setSelectedBrand('');
     setSelectedModel('');
     setSelectedGeneration('');
@@ -890,6 +911,7 @@ export default function App() {
     setYearTo('');
     setPriceFrom('');
     setPriceTo('');
+    setCurrency('USD');
     setCapacityFrom('');
     setCapacityTo('');
     setBodyType('');
@@ -909,14 +931,15 @@ export default function App() {
     setLoading(true);
 
     const initData = window.Telegram?.WebApp?.initData || '';
+    const isCar = tab === 'car';
     const payload = {
       type: tab,
       brandId: selectedBrand,
       brandName: selectedBrandName,
       modelId: selectedModel,
       modelName: selectedModelName,
-      generationId: selectedGeneration,
-      generationName: selectedGenerationName,
+      generationId: isCar ? selectedGeneration : '',
+      generationName: isCar ? selectedGenerationName : '',
       yearFrom: yearFrom ? Number(yearFrom) : null,
       yearTo: yearTo ? Number(yearTo) : null,
       priceFrom: priceFrom ? Number(priceFrom) : null,
@@ -924,15 +947,15 @@ export default function App() {
       currency: currency,
       capacityFrom: capacityFrom ? Number(capacityFrom) : null,
       capacityTo: capacityTo ? Number(capacityTo) : null,
-      bodyType: bodyType || null,
-      driveType: driveType || null,
+      bodyType: isCar ? (bodyType || null) : null,
+      driveType: isCar ? (driveType || null) : null,
       regions: regions,
       city: city || null,
       mileageTo: mileageTo ? Number(mileageTo) : null,
       condition: condition || null,
       sellerType: sellerType || 'all',
-      engineType: engine || null,
-      transmission: transmission || null
+      engineType: isCar ? (engine || null) : null,
+      transmission: isCar ? (transmission || null) : null
     };
 
     const url = editingSubId
@@ -975,6 +998,39 @@ export default function App() {
       .catch((err) => console.error('Error deleting subscription:', err));
   };
 
+  const handleToggleActive = (sub) => {
+    const nextActive = sub.isActive === false;
+    const targetId = sub.subId;
+    setSubscriptions((prev) =>
+      prev.map((item) => (item.subId === targetId ? { ...item, isActive: nextActive } : item))
+    );
+
+    const initData = window.Telegram?.WebApp?.initData || '';
+    fetch(`${API_BASE_URL}/api/subscriptions/${targetId}`, {
+      method: 'PUT',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-Telegram-Init-Data': initData
+      },
+      body: JSON.stringify({ isActive: nextActive })
+    })
+      .then((res) => {
+        if (!res.ok) throw new Error('Failed to toggle filter');
+        return res.json();
+      })
+      .then((updated) => {
+        setSubscriptions((prev) =>
+          prev.map((item) => (item.subId === targetId ? updated : item))
+        );
+      })
+      .catch((err) => {
+        console.error('Error toggling filter:', err);
+        setSubscriptions((prev) =>
+          prev.map((item) => (item.subId === targetId ? { ...item, isActive: !nextActive } : item))
+        );
+      });
+  };
+
   const handleEdit = (sub) => {
     setEditingSubId(sub.subId);
     if (sub.type) setTab(sub.type);
@@ -1001,16 +1057,18 @@ export default function App() {
     setEngine(sub.engineType || '');
     setTransmission(sub.transmission || '');
 
+    const isCar = sub.type !== 'moto';
     const hasAdvanced = Boolean(
-      sub.priceFrom || sub.capacityFrom || sub.capacityTo || sub.bodyType ||
-      sub.driveType || (sub.regions?.length > 0) || (sub.region ? sub.region : false) || sub.city || sub.mileageTo ||
+      sub.priceFrom || sub.capacityFrom || sub.capacityTo ||
+      (isCar && (sub.bodyType || sub.driveType)) ||
+      (sub.regions?.length > 0) || (sub.region ? sub.region : false) || sub.city || sub.mileageTo ||
       (sub.condition && sub.condition !== '') || (sub.sellerType && sub.sellerType !== 'all')
     );
     setIsAdvancedOpen(hasAdvanced);
     setActiveNavTab('create');
   };
 
-  const activeCount = subscriptions.length;
+  const activeCount = subscriptions.filter((sub) => sub.isActive !== false).length;
 
   const cityOptions = regions.length > 0
     ? Array.from(new Set(regions.flatMap(r => BELARUS_LOCATIONS[r] || [])))
@@ -1022,6 +1080,13 @@ export default function App() {
 
   return (
     <div ref={scrollContainerRef} className="app-container" style={{ maxWidth: '520px', margin: '0 auto', padding: `${safeTopPx}px 16px 16px 16px`, paddingBottom: bottomPadding, display: 'flex', flexDirection: 'column', gap: '16px', boxSizing: 'border-box', overflowX: 'hidden', width: '100%' }}>
+      <div
+        className="top-safe-curtain"
+        style={{
+          height: safeTopPx > 0 ? `${safeTopPx}px` : 'env(safe-area-inset-top, 0px)'
+        }}
+        aria-hidden="true"
+      />
       <header className={`app-header ${!isNavVisible ? 'header-hidden' : ''}`}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
           <div style={{
@@ -1044,10 +1109,12 @@ export default function App() {
           </div>
           <div>
             <h1 style={{ fontSize: '16px', fontWeight: 600, color: '#FAFAFA', margin: 0 }}>
-              {activeNavTab === 'filters' ? 'Мои уведомления' : (editingSubId ? 'Редактирование' : 'Новое отслеживание')}
+              {activeNavTab === 'filters' ? 'Мои фильтры' : (editingSubId ? 'Редактирование фильтра' : 'Новый фильтр')}
             </h1>
             <p style={{ fontSize: '12px', color: '#A1A1AA', margin: '2px 0 0' }}>
-              {activeNavTab === 'filters' ? `Активных фильтров: ${subscriptions.length}` : (editingSubId ? 'Измените параметры поиска' : 'Уведомления о свежих авто')}
+              {activeNavTab === 'filters'
+                ? `Активных фильтров: ${activeCount}`
+                : (tab === 'moto' ? 'Уведомления о свежих мото' : 'Уведомления о свежих авто')}
             </p>
           </div>
         </div>
@@ -1056,6 +1123,34 @@ export default function App() {
       {activeNavTab === 'create' ? (
         <>
           <div className="form-card" style={{ background: '#18181B', border: '1px solid #27272A', borderRadius: '12px', padding: '16px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '12px' }}>
+            <span style={{ fontSize: '12px', fontWeight: 500, color: editingSubId ? '#818CF8' : '#A1A1AA' }}>
+              {editingSubId ? 'Редактирование параметров' : 'Параметры фильтра'}
+            </span>
+            <button
+              type="button"
+              onClick={() => resetForm(true)}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '5px',
+                background: 'rgba(39, 39, 42, 0.6)',
+                border: '1px solid #27272A',
+                borderRadius: '8px',
+                padding: '5px 10px',
+                fontSize: '12px',
+                fontWeight: 500,
+                color: '#A1A1AA',
+                cursor: 'pointer'
+              }}
+            >
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                <path d="M3 3v5h5" />
+              </svg>
+              Сбросить
+            </button>
+          </div>
           {/* Tabs */}
           <div style={{ background: '#09090B', padding: '4px', borderRadius: '8px', display: 'flex', gap: '4px', marginBottom: '16px' }}>
             <button
@@ -1288,7 +1383,10 @@ export default function App() {
                   <SearchableSelect
                     value={capacityFrom}
                     onChange={(val) => setCapacityFrom(val)}
-                    options={CAPACITY_OPTIONS.map(cap => ({ id: String(cap), name: `${cap} л.` }))}
+                    options={(tab === 'moto' ? MOTO_CAPACITY_OPTIONS : CAPACITY_OPTIONS).map(cap => ({
+                      id: String(cap),
+                      name: tab === 'moto' ? `${cap} см³` : `${cap} л.`
+                    }))}
                     placeholder="Объем от"
                     allOptionLabel="Объем от (Любой)"
                     searchable={false}
@@ -1296,7 +1394,10 @@ export default function App() {
                   <SearchableSelect
                     value={capacityTo}
                     onChange={(val) => setCapacityTo(val)}
-                    options={CAPACITY_OPTIONS.map(cap => ({ id: String(cap), name: `${cap} л.` }))}
+                    options={(tab === 'moto' ? MOTO_CAPACITY_OPTIONS : CAPACITY_OPTIONS).map(cap => ({
+                      id: String(cap),
+                      name: tab === 'moto' ? `${cap} см³` : `${cap} л.`
+                    }))}
                     placeholder="Объем до"
                     allOptionLabel="Объем до (Любой)"
                     searchable={false}
@@ -1313,37 +1414,39 @@ export default function App() {
                   />
                 </div>
 
-                {/* 7. Body Type + Drive Type */}
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
-                  <SearchableSelect
-                    value={bodyType}
-                    onChange={(val) => setBodyType(val)}
-                    options={[
-                      { id: 'sedan', name: 'Седан' },
-                      { id: 'estate', name: 'Универсал' },
-                      { id: 'suv', name: 'Внедорожник' },
-                      { id: 'minivan', name: 'Минивэн' },
-                      { id: 'hatchback', name: 'Хэтчбек' },
-                      { id: 'coupe', name: 'Купе' },
-                      { id: 'liftback', name: 'Лифтбек' }
-                    ]}
-                    placeholder="Кузов"
-                    allOptionLabel="Кузов (все)"
-                    searchable={false}
-                  />
-                  <SearchableSelect
-                    value={driveType}
-                    onChange={(val) => setDriveType(val)}
-                    options={[
-                      { id: 'front', name: 'Передний' },
-                      { id: 'rear', name: 'Задний' },
-                      { id: 'full', name: 'Полный' }
-                    ]}
-                    placeholder="Привод"
-                    allOptionLabel="Привод (все)"
-                    searchable={false}
-                  />
-                </div>
+                {/* 7. Body Type + Drive Type (Car only) */}
+                {tab === 'car' && (
+                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
+                    <SearchableSelect
+                      value={bodyType}
+                      onChange={(val) => setBodyType(val)}
+                      options={[
+                        { id: 'sedan', name: 'Седан' },
+                        { id: 'estate', name: 'Универсал' },
+                        { id: 'suv', name: 'Внедорожник' },
+                        { id: 'minivan', name: 'Минивэн' },
+                        { id: 'hatchback', name: 'Хэтчбек' },
+                        { id: 'coupe', name: 'Купе' },
+                        { id: 'liftback', name: 'Лифтбек' }
+                      ]}
+                      placeholder="Кузов"
+                      allOptionLabel="Кузов (все)"
+                      searchable={false}
+                    />
+                    <SearchableSelect
+                      value={driveType}
+                      onChange={(val) => setDriveType(val)}
+                      options={[
+                        { id: 'front', name: 'Передний' },
+                        { id: 'rear', name: 'Задний' },
+                        { id: 'full', name: 'Полный' }
+                      ]}
+                      placeholder="Привод"
+                      allOptionLabel="Привод (все)"
+                      searchable={false}
+                    />
+                  </div>
+                )}
 
                 {/* 8. Region + City */}
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
@@ -1454,11 +1557,12 @@ export default function App() {
                     border: 'none',
                     borderRadius: '8px',
                     padding: '12px',
+                    fontSize: '14px',
                     cursor: 'pointer',
                     opacity: loading ? 0.7 : 1
                   }}
                 >
-                  {loading ? 'Сохранение...' : (editingSubId ? 'Сохранить изменения' : 'Сохранить отслеживание')}
+                  {loading ? 'Сохранение...' : (editingSubId ? 'Сохранить изменения' : 'Сохранить фильтр')}
                 </button>
                 {editingSubId && (
                   <button
@@ -1468,15 +1572,25 @@ export default function App() {
                       setActiveNavTab('filters');
                     }}
                     style={{
-                      background: '#27272A',
-                      color: '#FAFAFA',
-                      fontWeight: 600,
-                      border: 'none',
+                      background: 'rgba(39, 39, 42, 0.75)',
+                      color: '#E4E4E7',
+                      fontWeight: 500,
+                      fontSize: '14px',
+                      border: '1px solid #3F3F46',
                       borderRadius: '8px',
                       padding: '12px 16px',
-                      cursor: 'pointer'
+                      cursor: 'pointer',
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '6px',
+                      flexShrink: 0
                     }}
                   >
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18" />
+                      <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
                     Отмена
                   </button>
                 )}
@@ -1489,7 +1603,7 @@ export default function App() {
           {subscriptionsLoading ? (
             <p className="text-sm text-[#A1A1AA] text-center" style={{ marginTop: '32px' }}>Загрузка...</p>
           ) : subscriptions.length === 0 ? (
-            <p className="text-sm text-[#A1A1AA] text-center" style={{ marginTop: '32px' }}>Нет активных отслеживаний</p>
+            <p className="text-sm text-[#A1A1AA] text-center" style={{ marginTop: '32px' }}>Нет активных фильтров</p>
           ) : (
             subscriptions.map((sub) => {
               const title = `${sub.brandName || 'Любая марка'} ${sub.modelName || ''} ${sub.generationName ? `(${sub.generationName})` : ''}`.trim();
@@ -1516,9 +1630,11 @@ export default function App() {
                 yearStr,
                 priceStr,
                 locationStr ? `📍 ${locationStr}` : null,
-                sub.engineType ? `двигатель: ${sub.engineType}` : null,
-                sub.transmission ? `коробка: ${sub.transmission}` : null
+                sub.engineType ? `двигатель: ${ENGINE_LABELS[sub.engineType] || sub.engineType}` : null,
+                sub.type === 'car' && sub.transmission ? `коробка: ${TRANSMISSION_LABELS[sub.transmission] || sub.transmission}` : null
               ].filter(Boolean).join(', ');
+
+              const isFilterActive = sub.isActive !== false;
 
               return (
                 <div
@@ -1530,18 +1646,71 @@ export default function App() {
                     padding: '12px 14px',
                     display: 'flex',
                     justifyContent: 'space-between',
-                    alignItems: 'center'
+                    alignItems: 'center',
+                    gap: '10px',
+                    opacity: isFilterActive ? 1 : 0.65,
+                    transition: 'opacity 0.2s ease'
                   }}
                 >
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '4px', maxWidth: '75%' }}>
-                    <span style={{ color: '#FAFAFA', fontWeight: 500, fontSize: '14px', wordBreak: 'break-word' }}>
-                      {title}
-                    </span>
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: 0, flex: 1 }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
+                      <span style={{ color: '#FAFAFA', fontWeight: 500, fontSize: '14px', wordBreak: 'break-word' }}>
+                        {title}
+                      </span>
+                      {!isFilterActive && (
+                        <span style={{
+                          fontSize: '10px',
+                          fontWeight: 500,
+                          color: '#A1A1AA',
+                          background: '#27272A',
+                          padding: '2px 6px',
+                          borderRadius: '999px',
+                          lineHeight: 1.2
+                        }}>
+                          На паузе
+                        </span>
+                      )}
+                    </div>
                     <span style={{ color: '#A1A1AA', fontSize: '12px', wordBreak: 'break-word' }}>
                       {details}
                     </span>
                   </div>
-                  <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
+                  <div style={{ display: 'flex', gap: '6px', alignItems: 'center', flexShrink: 0 }}>
+                    <button
+                      type="button"
+                      role="switch"
+                      aria-checked={isFilterActive}
+                      aria-label={isFilterActive ? 'Поставить фильтр на паузу' : 'Включить фильтр'}
+                      title={isFilterActive ? 'Поставить на паузу' : 'Включить'}
+                      onClick={() => handleToggleActive(sub)}
+                      style={{
+                        position: 'relative',
+                        width: '36px',
+                        height: '20px',
+                        borderRadius: '999px',
+                        border: 'none',
+                        background: isFilterActive ? '#6366F1' : '#3F3F46',
+                        cursor: 'pointer',
+                        padding: 0,
+                        transition: 'background 0.2s ease',
+                        flexShrink: 0,
+                        marginRight: '2px'
+                      }}
+                    >
+                      <span
+                        style={{
+                          position: 'absolute',
+                          top: '2px',
+                          left: '2px',
+                          width: '16px',
+                          height: '16px',
+                          borderRadius: '999px',
+                          background: '#FFFFFF',
+                          transform: isFilterActive ? 'translateX(16px)' : 'translateX(0)',
+                          transition: 'transform 0.2s ease'
+                        }}
+                      />
+                    </button>
                     <button
                       type="button"
                       onClick={() => handleEdit(sub)}

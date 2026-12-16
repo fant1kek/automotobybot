@@ -74,7 +74,7 @@ async function getSubscriptions(req, res) {
 
 async function addSubscription(req, res) {
     try {
-        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, yearTo, engineType, transmission, price, priceFrom, currency, capacityFrom, capacityTo, bodyType, driveType, region, regions, city, mileageTo, condition, sellerType, type } = req.body;
+        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, yearTo, engineType, transmission, price, priceFrom, currency, capacityFrom, capacityTo, bodyType, driveType, region, regions, city, mileageTo, condition, sellerType, type, isActive } = req.body;
         
         let user = await User.findOne({ userId: req.telegramUserId });
         if (!user) {
@@ -112,6 +112,7 @@ async function addSubscription(req, res) {
             condition: condition || undefined,
             sellerType: sellerType || undefined,
             type: type || 'car',
+            isActive: isActive !== undefined ? Boolean(isActive) : true,
             updatedAt: new Date()
         };
 
@@ -151,7 +152,7 @@ async function deleteSubscription(req, res) {
 async function updateSubscription(req, res) {
     try {
         const { subId } = req.params;
-        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, yearTo, engineType, transmission, price, priceFrom, currency, capacityFrom, capacityTo, bodyType, driveType, region, regions, city, mileageTo, condition, sellerType, type } = req.body;
+        const { brandName, brandId, modelName, modelId, generationName, generationId, yearFrom, yearTo, engineType, transmission, price, priceFrom, currency, capacityFrom, capacityTo, bodyType, driveType, region, regions, city, mileageTo, condition, sellerType, type, isActive } = req.body;
 
         const user = await User.findOne({ userId: req.telegramUserId });
         if (!user) {
@@ -187,6 +188,7 @@ async function updateSubscription(req, res) {
         if (condition !== undefined) sub.condition = condition || undefined;
         if (sellerType !== undefined) sub.sellerType = sellerType || undefined;
         if (type !== undefined) sub.type = type;
+        if (isActive !== undefined) sub.isActive = Boolean(isActive);
         sub.updatedAt = new Date();
 
         await user.save();

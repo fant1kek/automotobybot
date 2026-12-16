@@ -3,12 +3,90 @@ const User = require('../DB/userSchema');
 const pLimit = require('p-limit');
 const limit = pLimit(15); 
 
-async function notification(newItem) {
+const REGION_CITIES = {
+    'брестская': ['брест', 'барановичи', 'пинск', 'кобрин', 'береза', 'лунинец', 'ивацевичи', 'пружаны', 'иваново', 'дрогичин', 'ганцевичи', 'жабинка', 'столин', 'микашевичи', 'белоозерск', 'малорита', 'ляховичи', 'каменец'],
+    'витебская': ['витебск', 'орша', 'новополоцк', 'полоцк', 'поставы', 'глубокое', 'лепель', 'новолукомль', 'городок', 'барань', 'толочин', 'браслав', 'чашники', 'миоры', 'сенно', 'верхнедвинск', 'дубровно', 'докшицы'],
+    'гомельская': ['гомель', 'мозырь', 'жлобин', 'светлогорск', 'речица', 'калинковичи', 'рогачев', 'добруш', 'житковичи', 'хойники', 'петриков', 'ельск', 'буда-кошелево', 'наровля', 'ветка', 'чечерск'],
+    'гродненская': ['гродно', 'лида', 'слоним', 'волковыск', 'сморгонь', 'новогрудок', 'ошмяны', 'мосты', 'щучин', 'скидель', 'березовка', 'островец', 'ивье', 'дятлово', 'свислочь'],
+    'минская': ['минск', 'борисов', 'солигорск', 'молодечно', 'жодино', 'слуцк', 'дзержинск', 'вилейка', 'марьина горка', 'столбцы', 'смолевичи', 'несвиж', 'заславль', 'логойск', 'березино', 'клецк', 'любань', 'старые дороги', 'воложин', 'узда', 'червень', 'копыль', 'крупки', 'мядель'],
+    'могилевская': ['могилев', 'бобруйск', 'горки', 'осиповичи', 'кричев', 'быхов', 'климовичи', 'шклов', 'костюковичи', 'чаусы', 'мстиславль', 'белыничи', 'кировск', 'чериков', 'славгород', 'кличев']
+};
+
+const ENGINE_SYNONYMS = {
+    petrol: ['petrol', 'gasoline', 'бензин'],
+    gasoline: ['petrol', 'gasoline', 'бензин'],
+    diesel: ['diesel', 'дизель'],
+    electric: ['electric', 'electro', 'электро'],
+    electro: ['electric', 'electro', 'электро'],
+    hybrid: ['hybrid', 'гибрид'],
+    'бензин': ['petrol', 'gasoline', 'бензин'],
+    'дизель': ['diesel', 'дизель'],
+    'электро': ['electric', 'electro', 'электро'],
+    'гибрид': ['hybrid', 'гибрид']
+};
+
+const TRANSMISSION_SYNONYMS = {
+    automatic: ['automatic', 'автоматическая', 'автомат'],
+    manual: ['manual', 'механическая', 'механика'],
+    'автоматическая': ['automatic', 'автоматическая', 'автомат'],
+    'автомат': ['automatic', 'автоматическая', 'автомат'],
+    'механическая': ['manual', 'механическая', 'механика'],
+    'механика': ['manual', 'механическая', 'механика']
+};
+
+const BODY_TYPE_SYNONYMS = {
+    sedan: ['sedan', 'седан'],
+    estate: ['estate', 'универсал'],
+    suv: ['suv', 'внедорожник'],
+    minivan: ['minivan', 'минивэн'],
+    hatchback: ['hatchback', 'хэтчбек'],
+    coupe: ['coupe', 'купе'],
+    liftback: ['liftback', 'лифтбек']
+};
+
+const DRIVE_TYPE_SYNONYMS = {
+    front: ['front', 'передний'],
+    rear: ['rear', 'задний'],
+    full: ['full', 'полный']
+};
+
+function normalizeItemType(rawType, fallbackType = 'car') {
+    const t = String(rawType || '').toLowerCase().trim();
+    if (t === 'moto' || t === 'motos') return 'moto';
+    if (t === 'car' || t === 'cars') return 'car';
+    return fallbackType === 'moto' ? 'moto' : 'car';
+}
+
+function normalizeCapacityToLiters(value) {
+    if (!value || value <= 0) return 0;
+    // Values > 20 are assumed to be in cm³ (e.g., 600 cm³ -> 0.6 L)
+    return value > 20 ? value / 1000 : value;
+}
+
+function matchesSynonymList(subValue, advertValue, synonymsMap) {
+    if (!subValue || subValue.trim() === '') return true;
+    if (!advertValue) return false;
+    const normSub = subValue.toLowerCase().trim();
+    const candidates = synonymsMap[normSub] || [normSub];
+    return candidates.some((c) => advertValue.includes(c) || c.includes(advertValue));
+}
+
+function inferRegionFromCity(advertCity) {
+    if (!advertCity) return '';
+    for (const [region, cities] of Object.entries(REGION_CITIES)) {
+        if (cities.some((c) => advertCity.includes(c))) {
+            return region;
+        }
+    }
+    return '';
+}
+
+async function notification(newItem, fallbackType = 'car') {
     let successCount = 0;
     let errorCount = 0;
 
     try {
-        const itemType = newItem.type || 'car';
+        const itemType = normalizeItemType(newItem.type, fallbackType);
         const brandId = Number(newItem.brandId) || 0;
         const modelId = Number(newItem.modelId) || 0;
         const price = Number(newItem.price) || 0;
@@ -16,7 +94,8 @@ async function notification(newItem) {
         const advertYear = Number(newItem.year) || 0;
         const advertEngineType = (newItem.engineType || '').toLowerCase().trim();
         const advertTransmission = (newItem.transmission || '').toLowerCase().trim();
-        const advertCapacity = newItem.engineCapacity ? parseFloat(String(newItem.engineCapacity).replace(',', '.')) : 0;
+        const rawAdvertCapacity = newItem.engineCapacity ? parseFloat(String(newItem.engineCapacity).replace(',', '.')) : 0;
+        const advertCapacity = normalizeCapacityToLiters(rawAdvertCapacity);
         const advertBodyType = (newItem.bodyType || '').toLowerCase().trim();
         const advertDriveType = (newItem.driveType || '').toLowerCase().trim();
         const advertRegion = (newItem.region || '').toLowerCase().trim();
@@ -28,16 +107,28 @@ async function notification(newItem) {
         const allUsers = await User.find({
             isBanned: false,
             isBlocked: false,
-            'subscriptions.type': itemType,
-            'subscriptions.brandId': brandId
+            subscriptions: {
+                $elemMatch: {
+                    type: itemType,
+                    isActive: { $ne: false },
+                    $or: [
+                        { brandId: brandId },
+                        { brandId: null },
+                        { brandId: 0 },
+                        { brandId: { $exists: false } }
+                    ]
+                }
+            }
         });
 
         const usersWithSubs = [];
         for (const user of allUsers) {
             const matchedSubs = (user.subscriptions || []).filter(sub => {
-                if (sub.type !== itemType || Number(sub.brandId) !== brandId) return false;
+                if (sub.isActive === false) return false;
+                if (sub.type !== itemType) return false;
+                if (sub.brandId && Number(sub.brandId) !== 0 && Number(sub.brandId) !== brandId) return false;
                 if (sub.modelId && Number(sub.modelId) !== 0 && Number(sub.modelId) !== modelId) return false;
-                if (sub.generationId && Number(sub.generationId) !== 0 && Number(sub.generationId) !== generationId) return false;
+                if (itemType === 'car' && sub.generationId && Number(sub.generationId) !== 0 && Number(sub.generationId) !== generationId) return false;
                 
                 const cur = (sub.currency || 'USD').toLowerCase();
                 const adPrice = newItem.prices?.[cur] ?? newItem.price;
@@ -49,26 +140,35 @@ async function notification(newItem) {
                 if (sub.yearFrom && Number(sub.yearFrom) !== 0 && advertYear > 0 && advertYear < Number(sub.yearFrom)) return false;
                 if (sub.yearTo && Number(sub.yearTo) !== 0 && advertYear > 0 && advertYear > Number(sub.yearTo)) return false;
 
-                // capacityFrom / capacityTo
-                if (sub.capacityFrom && Number(sub.capacityFrom) > 0 && advertCapacity > 0 && advertCapacity < Number(sub.capacityFrom)) return false;
-                if (sub.capacityTo && Number(sub.capacityTo) > 0 && advertCapacity > 0 && advertCapacity > Number(sub.capacityTo)) return false;
+                // capacityFrom / capacityTo (normalized to liters)
+                const subCapFrom = normalizeCapacityToLiters(Number(sub.capacityFrom) || 0);
+                const subCapTo = normalizeCapacityToLiters(Number(sub.capacityTo) || 0);
+                if (subCapFrom > 0 && advertCapacity > 0 && advertCapacity < subCapFrom) return false;
+                if (subCapTo > 0 && advertCapacity > 0 && advertCapacity > subCapTo) return false;
 
                 // mileageTo
                 if (sub.mileageTo && Number(sub.mileageTo) > 0 && advertMileage > 0 && advertMileage > Number(sub.mileageTo)) return false;
 
-                // bodyType
-                if (sub.bodyType && sub.bodyType.trim() !== '') {
-                    const subBody = sub.bodyType.toLowerCase().trim();
-                    if (advertBodyType && !advertBodyType.includes(subBody) && !subBody.includes(advertBodyType)) {
-                        return false;
+                // Car-only filters: bodyType, driveType, transmission
+                if (itemType === 'car') {
+                    if (sub.bodyType && sub.bodyType.trim() !== '') {
+                        if (advertBodyType && !matchesSynonymList(sub.bodyType, advertBodyType, BODY_TYPE_SYNONYMS)) {
+                            return false;
+                        }
                     }
-                }
 
-                // driveType
-                if (sub.driveType && sub.driveType.trim() !== '') {
-                    const subDrive = sub.driveType.toLowerCase().trim();
-                    if (advertDriveType && !advertDriveType.includes(subDrive) && !subDrive.includes(advertDriveType)) {
-                        return false;
+                    if (sub.driveType && sub.driveType.trim() !== '') {
+                        if (advertDriveType && !matchesSynonymList(sub.driveType, advertDriveType, DRIVE_TYPE_SYNONYMS)) {
+                            return false;
+                        }
+                    }
+
+                    if (sub.transmission && sub.transmission.trim() !== '') {
+                        const subTrans = sub.transmission.toLowerCase().trim();
+                        const allowedTrans = TRANSMISSION_SYNONYMS[subTrans] || [subTrans];
+                        if (!allowedTrans.includes(advertTransmission)) {
+                            return false;
+                        }
                     }
                 }
 
@@ -90,7 +190,7 @@ async function notification(newItem) {
                 const targetRegions = sub.regions?.length ? sub.regions : (sub.region ? [sub.region] : []);
                 if (targetRegions.length > 0) {
                     const normalizeRegion = (str) => str.toLowerCase().replace(/обл\.|область/g, '').trim();
-                    const normAdvertRegion = normalizeRegion(advertRegion);
+                    const normAdvertRegion = normalizeRegion(advertRegion) || inferRegionFromCity(advertCity);
                     const isMatch = targetRegions.some((r) => {
                         const normSubReg = normalizeRegion(r);
                         if (normSubReg === 'минская' && advertCity && advertCity.includes('минск')) {
@@ -114,34 +214,8 @@ async function notification(newItem) {
 
                 if (sub.engineType && sub.engineType.trim() !== '') {
                     const subEng = sub.engineType.toLowerCase().trim();
-                    const engMap = {
-                        'petrol': ['petrol', 'бензин'],
-                        'diesel': ['diesel', 'дизель'],
-                        'electric': ['electric', 'электро'],
-                        'hybrid': ['hybrid', 'гибрид'],
-                        'бензин': ['petrol', 'бензин'],
-                        'дизель': ['diesel', 'дизель'],
-                        'электро': ['electric', 'электро'],
-                        'гибрид': ['hybrid', 'гибрид']
-                    };
-                    const allowedEngines = engMap[subEng] || [subEng];
+                    const allowedEngines = ENGINE_SYNONYMS[subEng] || [subEng];
                     if (!allowedEngines.includes(advertEngineType)) {
-                        return false;
-                    }
-                }
-
-                if (sub.transmission && sub.transmission.trim() !== '') {
-                    const subTrans = sub.transmission.toLowerCase().trim();
-                    const transMap = {
-                        'automatic': ['automatic', 'автоматическая', 'автомат'],
-                        'manual': ['manual', 'механическая', 'механика'],
-                        'автоматическая': ['automatic', 'автоматическая', 'автомат'],
-                        'автомат': ['automatic', 'автоматическая', 'автомат'],
-                        'механическая': ['manual', 'механическая', 'механика'],
-                        'механика': ['manual', 'механическая', 'механика']
-                    };
-                    const allowedTrans = transMap[subTrans] || [subTrans];
-                    if (!allowedTrans.includes(advertTransmission)) {
                         return false;
                     }
                 }
@@ -156,12 +230,15 @@ async function notification(newItem) {
         if (!usersWithSubs.length) return;
 
         const icon = itemType === 'moto' ? '🏍' : '🚗';
-        const brand = `${newItem.brandName || ''} ${newItem.modelName || ''} ${newItem.generationName || ''}`.trim().toUpperCase();
+        const brand = `${newItem.brandName || ''} ${newItem.modelName || ''} ${itemType === 'car' ? (newItem.generationName || '') : ''}`.trim().toUpperCase();
+        const capacityLabel = newItem.engineCapacity
+            ? (itemType === 'moto' && rawAdvertCapacity > 20 ? `${Math.round(rawAdvertCapacity)} см³` : `${newItem.engineCapacity} л`)
+            : '';
         const specs = [
             newItem.year ? `${newItem.year} г.` : '',
-            newItem.engineCapacity ? `${newItem.engineCapacity} л` : '',
+            capacityLabel,
             newItem.engineType || '',
-            newItem.transmission || ''
+            itemType === 'car' ? (newItem.transmission || '') : ''
         ].filter(Boolean).join(', ');
 
         const sourceId = String(newItem.id || '');

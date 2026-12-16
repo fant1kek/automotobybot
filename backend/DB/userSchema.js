@@ -27,6 +27,7 @@ const carSubscriptionSchema = new mongoose.Schema({
     condition: String,
     sellerType: String,
     type: { type: String, enum: ['car', 'moto'], default: 'car' },
+    isActive: { type: Boolean, default: true },
     updatedAt: { type: Date, default: Date.now }
 });
 
