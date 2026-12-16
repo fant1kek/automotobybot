@@ -19,6 +19,10 @@ const motoSchema = new mongoose.Schema({
     engineType: String,
     engineCapacity: String,
     type: String,
+    region: String,
+    mileage: Number,
+    condition: String,
+    isCompany: Boolean,
     lastSeen: { 
         type: Date, 
         default: Date.now, 
